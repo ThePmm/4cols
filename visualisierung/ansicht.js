@@ -4,7 +4,11 @@
   const $ = id => document.getElementById(id);
   const first = Graph.decode(katalog[0]);
   const types = Graph.hexagon(first);
-  const number = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f");
+  const en = document.documentElement.lang === "en";
+  const number = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, en ? "," : "\u202f");
+  const extensions = n => en
+    ? n + (n === 1 ? " extension" : " extensions")
+    : n + (n === 1 ? " Füllung" : " Füllungen");
   const ink = "var(--ink)", paper = "var(--paper)";
   const palette = ["var(--blue)", "var(--gold)", "var(--green)", "var(--red)"];
 
@@ -32,7 +36,9 @@
     const r = Math.min(hero ? 28 : 24, radius * Graph.separation(pos) * .435);
     const ring = colors.slice(0, k).join("");
     const core = colors.slice(k).join("");
-    const desc = core ? "Innen " + core + "." : blocked ? "Keine Füllung." : "Kern noch leer.";
+    const desc = core ? (en ? "Interior " : "Innen ") + core + "."
+      : blocked ? (en ? "No extension." : "Keine Füllung.")
+      : (en ? "Interior uncolored." : "Kern noch leer.");
     target.setAttribute("aria-label", "Ring " + ring + ". " + desc);
     target.replaceChildren();
     const pic = svg(target, "g", {class: "appear"});
@@ -85,7 +91,17 @@
   }
 
   // Die drei Schritte des Beispiels zeigen dieselbe Zeichnung.
-  const steps = [
+  const steps = en ? [
+    ["The triangle needs a third color.",
+     "The ring alternates between 0 and 1. Every interior vertex touches both colors, leaving just 2 and 3 for the highlighted triangle.",
+     "Switch vertex 5"],
+    ["One vertex changes from 0 to 2.",
+     "The ring now reads 010121. The lower-right interior vertex can use color 0, so the triangle has three colors available.",
+     "Color the interior"],
+    ["All 21 edges join different colors.",
+     "The four interior vertices take colors 2, 3, 0 and 3. Of the 256 assignments, this is the only one that fits.",
+     "Start again"]
+  ] : [
     ["Das Dreieck blockiert.",
      "Am Rand wechseln sich 0 und 1 ab. Jeder innere Knoten sieht beide Farben. Für das markierte Dreieck bleiben nur 2 und 3.",
      "Ecke 5 wechseln"],
@@ -123,7 +139,9 @@
     solution = index;
     const choices = types.get(ring);
     const n = choices.length;
-    const msg = n === 0 ? "blockiert" : n === 1 ? "eine Füllung" : "Füllung " + (index + 1) + " von " + n;
+    const msg = en
+      ? (n === 0 ? "blocked" : n === 1 ? "one extension" : "extension " + (index + 1) + " of " + n)
+      : (n === 0 ? "blockiert" : n === 1 ? "eine Füllung" : "Füllung " + (index + 1) + " von " + n);
     $("ergebnis").textContent = ring + " · " + msg;
     $("andere").disabled = n < 2;
     buttons.forEach((button, word) => button.setAttribute("aria-pressed", String(word === ring)));
@@ -136,8 +154,7 @@
     b.className = "type";
     b.type = "button";
     b.dataset.n = choices.length;
-    const description = choices.length === 1 ? "eine Füllung" : choices.length + " Füllungen";
-    b.setAttribute("aria-label", ring + ", " + description);
+    b.setAttribute("aria-label", ring + ", " + extensions(choices.length));
     const icon = svg(b, "svg", {"aria-hidden": true, viewBox: "0 0 54 54"});
     hex.forEach(([x, y], j) => {
       svg(icon, "circle", {cx: 27 + 20 * x, cy: 27 + 20 * y, r: 6, fill: palette[ring[j]],
@@ -173,8 +190,11 @@
     $("vorher").disabled = id === 1;
     $("nachher").disabled = id === katalog.length;
     groups.forEach(({button}, size) => button.setAttribute("aria-pressed", String(size === k)));
-    $("auswahl").textContent = "Nr. " + number(id) + " · Ring " + k + " · " + (adj.length - k) + " innere Knoten";
-    $("anzahl").textContent = number(extendible) + " von " + number(words) + " Randtypen lassen sich fortsetzen.";
+    $("auswahl").textContent = (en ? "No. " : "Nr. ") + number(id) + " · Ring " + k + " · " +
+      (adj.length - k) + (en ? " interior vertices" : " innere Knoten");
+    $("anzahl").textContent = en
+      ? number(extendible) + " of " + number(words) + " boundary types extend."
+      : number(extendible) + " von " + number(words) + " Randtypen lassen sich fortsetzen.";
     $("anteil").textContent = "≥ 1 / " + number(2 ** (k - 1) - 1);
     diagram($("zeichnung"), disk, Graph.color(disk));
   }
@@ -183,7 +203,9 @@
     group.button = b;
     b.className = "bar";
     b.type = "button";
-    b.setAttribute("aria-label", "Ringlänge " + k + ", " + group.count + (group.count === 1 ? " Kern" : " Kerne"));
+    b.setAttribute("aria-label", en
+      ? "Ring length " + k + ", " + number(group.count) + (group.count === 1 ? " configuration" : " configurations")
+      : "Ringlänge " + k + ", " + number(group.count) + (group.count === 1 ? " Kern" : " Kerne"));
     for (const [name, value] of [["size", k], ["mark", ""], ["value", number(group.count)]]) {
       const item = document.createElement("span");
       item.className = name;

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>4cols</title>
+  <path d="M20 5 35 20 20 35 5 20ZM5 20H35" stroke="#15243c" stroke-width="2.5" fill="none"/>
+  <circle cx="20" cy="6" r="6" fill="#254bd1"/>
+  <circle cx="34" cy="20" r="6" fill="#ffc84a"/>
+  <circle cx="20" cy="34" r="6" fill="#047b5d"/>
+  <circle cx="6" cy="20" r="6" fill="#cc3a4b"/>
+</svg>

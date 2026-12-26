@@ -1,18 +1,20 @@
 # 4cols – A Computational Exploration of the Four-Color Theorem
 
-[English](README.md) · **Deutsch**
+[English](README.md) · **Deutsch** · [Projektseite](https://thepmm.github.io/4cols/) · [Atlas öffnen](https://thepmm.github.io/4cols/visualisierung/)
 
 Ein rechnergestützter Beweisansatz mit lokaler Zählung, Kempe-Klassen und
 unabhängig nachprüfbaren Zertifikaten.
 
 > **Zur Entstehung des Projekts**
 >
-> Ich habe 4cols gemeinsam mit **Claude Opus 5.6 (Anthropic)** und
-> **OpenAI Codex (auf Basis von GPT-6)** entwickelt. Die KI-Modelle haben
-> wesentliche Teile der mathematischen Argumentation erarbeitet, Programme
-> geschrieben und getestet, Rechnungen ausgeführt und das Manuskript
-> mitverfasst. Der [Forschungsbericht](bericht/index.html) dokumentiert
-> auch die frühere Arbeit mit Claude Fable 5.2 und weiteren KI-Agenten.
+> Ich habe zunächst **Claude Fable 5.2** (Anthropic) mit der Entwicklung von
+> 4cols beauftragt. **Claude Opus 5.6** (Anthropic) und **OpenAI Codex**
+> (auf Basis von GPT-6) führten die Arbeit fort. Ich war der Auftraggeber.
+>
+> Die KI-Modelle erarbeiteten die mathematischen Argumente, schrieben und
+> testeten die Programme, führten die Rechnungen aus und verfassten das Manuskript.
+> Der [Forschungsbericht](https://thepmm.github.io/4cols/bericht/) dokumentiert
+> auch die Beiträge von zehn weiteren KI-Agenten.
 
 Eine unabhängige fachliche Begutachtung und eine Formalisierung in einem
 Beweisassistenten stehen aus. Das Projekt beansprucht keine wissenschaftliche
@@ -28,9 +30,9 @@ entfernt, den Rest färbt und dann die Lücke wieder füllen will?
 Anteil passender Färbungen an. Das Projekt dokumentiert auch die Wege,
 die in eine Sackgasse führten.
 
-[![Ein Farbwechsel an Ecke 5 löst die Blockade im Sechserring.](figures/v23_farbwechsel.svg)](visualisierung/index.html)
+[![Ein Farbwechsel an Ecke 5 löst die Blockade im Sechserring.](figures/v23_farbwechsel.svg)](https://thepmm.github.io/4cols/visualisierung/)
 
-**[Interaktiver Atlas](visualisierung/index.html)** ·
+**[Interaktiver Atlas](https://thepmm.github.io/4cols/visualisierung/)** ·
 [Beweis als PDF](beweis/Vierfarbenbeweis.pdf) ·
 [Beweis als Markdown](beweis/Beweis.md) ·
 [Prüfanleitung](beweis/LESEN.md) ·
@@ -41,10 +43,9 @@ hat jeder innere Knoten Nachbarn der Farben 0 und 1. Für das Dreieck
 bleiben nur zwei Farben. Wechselt Ecke 5 von 0 auf 2, wird unten rechts
 im Inneren die Farbe 0 frei.
 
-Für den Atlas das Projekt herunterladen und `visualisierung/index.html`
-im Browser öffnen. Er funktioniert offline. Probiere die 31 Randtypen des
-Sechserrings aus oder wähle einen der 6 929 Kerne. GitHub zeigt bei einer
-HTML-Datei den Quelltext.
+Probiere die 31 Randtypen des Sechserrings aus oder wähle einen der 6 929
+Kerne. Der Atlas funktioniert auch offline. Dazu das Projekt herunterladen
+und `visualisierung/index.html` im Browser öffnen.
 
 ## Das Ergebnis
 
@@ -111,7 +112,7 @@ der Speicherbedarf. Bei Erfolg steht in `mein-lauf.json` der Eintrag
 
 ## Das Forschungsprotokoll
 
-- [Bericht mit Abbildungen](bericht/index.html) zu V1 bis V20 und einem Nachtrag zu V21 bis V23, lokal im Browser lesbar.
+- [Bericht mit Abbildungen](https://thepmm.github.io/4cols/bericht/) zu V1 bis V20 mit einem Nachtrag zu V21 bis V23, lokal als `bericht/index.html` lesbar.
 - [V21 und die Regelsuche](notes/v21.md), [offene Fragen](notes/fortsetzung.md), [V22 und Dualitätslemma](notes/v22.md), [V23 und Zählzertifikate](notes/v23.md).
 - [Befehle, Abhängigkeiten und Gegenproben](notes/reproduktion.md), [Prüfer fastred](src/fastred/README.md), [Literatur](notes/literatur.md).
 - [Herkunft der externen Daten](src/discharge/data/QUELLEN.md) und [historische Suchläufe](results/v23_work/README.md).

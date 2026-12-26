@@ -1,19 +1,52 @@
 # Änderungsnachweis
 
-## 26. Dezember 2026 · Englischer Titel, Zusammenarbeit mit KI und Lizenzen
+## 26. Dezember 2026 · GitHub Pages und Rollen bei der Entwicklung
+
+- Der Auftraggeber bat zuerst **Claude Fable 5.2** (Anthropic), 4cols zu
+  entwickeln. **Claude Opus 5.6** (Anthropic) und **OpenAI Codex** (auf
+  Basis von GPT-6) führten die Arbeit fort. Die KI-Modelle erarbeiteten
+  die mathematischen Argumente, programmierten die Prüfungen, führten die
+  Rechnungen aus und verfassten die Texte. Die beiden READMEs, der Bericht,
+  das Manuskript, beide Prüfanleitungen und der Atlas machen diese Rollen
+  deutlich. Der Bericht dokumentiert auch zehn weitere KI-Agenten.
+- Die [englische Startseite](index.html) zeigt dieselbe Konfiguration als
+  Karte und als Graph. Die Seite bestimmt die Nachbarschaften aus den
+  gemeinsamen Grenzen der zehn Flächen. Ein Farbwechsel an Region 5
+  wechselt zwischen einer eindeutigen und einer unmöglichen Füllung.
+  Ohne JavaScript bleiben die farbige Karte und alle Verweise sichtbar.
+- Der Atlas ist auf [Englisch](visualisierung/en.html) und
+  [Deutsch](visualisierung/index.html) verfügbar. Beide Fassungen nutzen
+  dieselbe Programmlogik und denselben Katalog. Die bisherigen Adressen
+  bleiben erhalten. Die Startseite, die Atlasfassungen, das Manuskript
+  und der Bericht sind miteinander verlinkt.
+- GitHub Pages kann die statischen Dateien direkt aus dem Projektverzeichnis
+  ausliefern. Die leere Datei `.nojekyll` lässt den Jekyll-Schritt entfallen.
+  Ein [Vorschaubild](site/preview.png) ergänzt die Angaben zum Teilen der
+  Website. Zum lokalen Lesen genügt das Öffnen der Datei `index.html`.
+- Die [Druckfassung](beweis/Vierfarbenbeweis.pdf) und die zwei
+  eigenständigen Prüfpakete wurden neu gebaut. Im PDF änderte sich
+  nur die erste Seite. Prüfroutinen und mathematische Daten blieben
+  unverändert.
+
+**Kontrolle.** Die [neuen Tests](src/test_seiten.py) vergleichen die Karte
+mit den 21 Kanten der ersten Konfiguration, zählen die beiden Fälle direkt
+nach und prüfen die lokalen Verweise und Sprachfassungen. Alle 28 Tests mit
+pytest bestanden. Die Katalogprüfung und der Test aller 6 929 Zeichnungen
+bestanden ebenfalls. Die interaktiven Elemente wurden mit simuliertem
+Browser-DOM unter dem Pfad `/4cols/` geprüft. Ein vollständiger Layouttest in
+Chromium und WebKit war in der Testumgebung nicht möglich.
+
+## 26. Dezember 2026 · Englischer Titel, KI-Hinweise und Lizenzen
 
 - **4cols – A Computational Exploration of the Four-Color Theorem** ist
-  der Projekttitel. Die [englische README](README.md) ist die Startseite.
+  der Projekttitel. Die [englische README](README.md) ist der Einstieg im Repository.
   Die [deutsche Fassung](README.de.md) bleibt direkt erreichbar. Beide
   zeigen den Sechserring mit [englischer](figures/v23_farbwechsel.en.svg)
   bzw. [deutscher](figures/v23_farbwechsel.svg) Beschriftung.
-- Beide READMEs nennen die gemeinsame Entwicklung mit **Claude Opus 5.6**
-  (Anthropic) und **OpenAI Codex** (auf Basis von GPT-6) gleich am Anfang.
-  Die Modelle haben wesentliche Teile der Argumentation erarbeitet, Code
-  geschrieben und getestet, Rechnungen ausgeführt und Texte verfasst.
-  Der [Bericht](bericht/index.html) hält auch den früheren Einsatz von
-  Claude Fable 5.2 und zehn weiteren KI-Agenten fest.
-- Der Hinweis zur Zusammenarbeit steht auch im [Atlas](visualisierung/index.html),
+- Die beiden READMEs geben Auskunft über den Einsatz von KI. Der
+  [Bericht](bericht/index.html) nennt auch die zehn weiteren KI-Agenten.
+  Die spätere Präzisierung der Rollen ist oben vermerkt.
+- Der Hinweis auf den KI-Einsatz steht auch im [Atlas](visualisierung/index.html),
   im [Manuskript](beweis/Beweis.md) und in beiden Prüfanleitungen.
   Der deutsche Titel *Vier Farben durch lokale Zählung* bleibt der Titel
   der Ausarbeitung. Im [PDF](beweis/Vierfarbenbeweis.pdf) haben sich nur
@@ -137,5 +170,5 @@ gepackten und ungepackten Quellarchiv wurde geprüft.
 
 Die Rechnungen ersetzen keine externe mathematische Begutachtung.
 Die damals noch offene Lizenzfrage wurde in der oben beschriebenen
-Überarbeitung geklärt. Es wurde weder ein Git-Repository im Projekt angelegt
-noch etwas veröffentlicht.
+Überarbeitung geklärt. Das Git-Repository und die Veröffentlichung auf
+GitHub folgten nach dieser ersten Prüfung.

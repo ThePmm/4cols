@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4cols – A Computational Exploration of the Four-Color Theorem</title>
+  <meta name="description" content="Change one region of a map, explore 6,929 configurations and check a computational approach to the Four-Color Theorem.">
+  <meta name="theme-color" content="#faf8f2">
+  <meta property="og:title" content="4cols – A Computational Exploration of the Four-Color Theorem">
+  <meta property="og:description" content="Can you finish a map if its boundary is already colored? Explore the atlas, read the argument and run the checks.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thepmm.github.io/4cols/">
+  <meta property="og:image" content="https://thepmm.github.io/4cols/site/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A four-color map of six outer regions surrounding four inner regions.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site/home.css">
+  <script src="visualisierung/graph.js" defer></script>
+  <script src="site/home.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol viewBox="0 0 24 24" id="arrow"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol viewBox="0 0 24 24" id="external"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol viewBox="0 0 24 24" id="swap"><path d="M3 8h17l-4-4m5 12H4l4 4"/></symbol>
+  </defs>
+</svg>
+<header class="wrap topbar">
+  <a class="brand" href="#top" aria-label="4cols home"><img src="site/mark.svg" alt="" width="40" height="40">4cols</a>
+  <nav aria-label="Main">
+    <a href="visualisierung/en.html">Atlas</a>
+    <a href="beweis/index.html" hreflang="de">Proof</a>
+    <a href="bericht/index.html" hreflang="de">Research log</a>
+    <a href="#verify">Verify</a>
+    <a class="github" href="https://github.com/ThePmm/4cols">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  </nav>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="title">
+    <div class="intro">
+      <p class="eyebrow">A computational exploration of</p>
+      <h1 id="title">The Four-Color<br><em>Theorem.</em></h1>
+      <p class="lead">Four colors suffice for any planar map. But if the outer regions are already colored, can you always fill the middle?</p>
+      <div class="actions">
+        <a class="button" href="visualisierung/en.html">Explore the atlas <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="text-link" href="beweis/index.html" hreflang="de" aria-label="Read the proof in German">Read the proof <span class="lang">DE</span></a>
+      </div>
+      <p class="credit">I first asked Claude Fable 5.2 to develop 4cols. Claude Opus 5.6 and OpenAI Codex (GPT-6) continued the work. <a href="#credits">About the project</a></p>
+    </div>
+
+    <figure class="experiment" aria-label="Interactive example from configuration 1">
+      <svg id="diagram" viewBox="-256 -248 512 496" role="img" aria-labelledby="map-title map-description">
+        <title id="map-title">A map with six outer regions and four inner regions</title>
+        <desc id="map-description">Clockwise from the upper left, the outer colors are 0, 1, 0, 1, 2, 1. There is exactly one way to color the center.</desc>
+        <defs>
+          <clipPath id="disc"><circle r="202"/></clipPath>
+          <pattern id="open" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+            <rect width="9" height="9" fill="#f1eee6"/>
+            <path d="M0 0V9" stroke="#b2b5c0" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <circle r="227" stroke="#a9afbd" stroke-dasharray="2 5" fill="none"/>
+        <g class="indices" text-anchor="middle">
+          <g transform="translate(-196.59 -113.5)"><circle r="16"/><text y="5">1</text></g>
+          <g transform="translate(0 -227)"><circle r="16"/><text y="5">2</text></g>
+          <g transform="translate(196.59 -113.5)"><circle r="16"/><text y="5">3</text></g>
+          <g transform="translate(196.59 113.5)"><circle r="16"/><text y="5">4</text></g>
+          <g transform="translate(0 227)" class="target"><circle r="15"/><text y="5">5</text></g>
+          <g transform="translate(-196.59 113.5)"><circle r="16"/><text y="5">6</text></g>
+        </g>
+        <!-- Consecutive regions share an identical side. The first six form the boundary. -->
+        <g id="regions" clip-path="url(#disc)" stroke-linejoin="round">
+          <polygon data-color="0" points="-248,0 -124,-215 -64,-110 -92,-28 -129,0"/>
+          <polygon data-color="1" points="-124,-215 124,-215 65,-112 22,-94 -64,-110"/>
+          <polygon data-color="0" points="124,-215 248,0 129,0 65,-112"/>
+          <polygon data-color="1" points="248,0 124,215 64,110 92,28 129,0"/>
+          <polygon class="target" data-color="2" points="124,215 -124,215 -65,112 -22,94 64,110"/>
+          <polygon data-color="1" points="-124,215 -248,0 -129,0 -65,112"/>
+          <polygon data-color="2" points="-64,-110 22,-94 13,-8 -13,8 -92,-28"/>
+          <polygon data-color="3" points="22,-94 65,-112 129,0 92,28 13,-8"/>
+          <polygon data-color="0" points="13,-8 92,28 64,110 -22,94 -13,8"/>
+          <polygon data-color="3" points="-13,8 -22,94 -65,112 -129,0 -92,-28"/>
+        </g>
+        <g id="network" text-anchor="middle"></g>
+      </svg>
+      <figcaption>
+        <div class="tools" hidden>
+          <div role="group" aria-label="Drawing style" class="segmented">
+            <button type="button" aria-pressed="true" id="show-map">Map</button>
+            <button type="button" aria-pressed="false" id="show-graph">Graph</button>
+          </div>
+          <button id="switch" type="button" aria-controls="diagram result"><svg class="icon" aria-hidden="true"><use href="#swap"/></svg><span>Switch region 5</span></button>
+        </div>
+        <p id="result" aria-live="polite" aria-atomic="true">Exactly one coloring fits the center.</p>
+        <noscript><p>With region 5 blue, the center cannot be filled. <a href="figures/v23_farbwechsel.en.svg">Compare both colorings</a>.</p></noscript>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap paths" aria-label="Explore the project">
+    <a href="visualisierung/en.html#atlas">
+      <span class="path-label">
+        <svg class="motif" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M22 4 38 13v18l-16 9-16-9V13ZM6 13l32 18M6 31l16-27 16 27Z"/>
+          <circle cx="6" cy="13" r="4" fill="var(--blue)"/><circle cx="22" cy="4" r="4" fill="var(--gold)"/>
+          <circle cx="38" cy="13" r="4" fill="var(--green)"/><circle cx="6" cy="31" r="4" fill="var(--red)"/>
+          <circle cx="38" cy="31" r="4" fill="var(--blue)"/><circle cx="22" cy="40" r="4" fill="var(--green)"/>
+        </svg>
+        Interactive atlas
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </span>
+      <h2>6,929 configurations</h2>
+      <p>Pick a ring length and explore the graph inside each boundary.</p>
+    </a>
+    <a href="beweis/index.html" hreflang="de">
+      <span class="path-label">
+        <svg class="motif" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="m6 9 21-5 7 30-21 5Z" fill="var(--gold)"/>
+          <path d="M13 7h24v32H13Z" fill="var(--paper)"/>
+          <path d="M18 15h14m-14 5h14m-14 5h9m-9 5h7"/><circle cx="33" cy="33" r="5" fill="var(--blue)"/>
+        </svg>
+        Proof · German
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </span>
+      <h2>A local counting argument</h2>
+      <p>Follow the 20-page manuscript from one hexagon to the general case.</p>
+    </a>
+    <a href="bericht/index.html" hreflang="de">
+      <span class="path-label">
+        <svg class="motif" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M5 36h34M8 32V22h6v10m5 0V13h6v19m5 0V6h6v26"/>
+          <path d="M19 32V13h6v19" fill="var(--green)"/><path d="M30 32V6h6v26" fill="var(--red)"/>
+        </svg>
+        Research log · German
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </span>
+      <h2>23 experiments</h2>
+      <p>Trace the ideas that worked, the dead ends and the questions still open.</p>
+    </a>
+  </section>
+
+  <section class="dark" id="verify" aria-labelledby="verify-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Reproduce the computation</p>
+        <h2 id="verify-title">Check the numbers.</h2>
+        <p>The search produced 6,929 configurations. One program checks why a smallest counterexample would have to contain one of them. A second checks how often the missing colors can be filled in.</p>
+        <details>
+          <summary>How often does a coloring extend?</summary>
+          <p>Swap two colors on a connected component formed by those colors. Colorings reachable from one another through these switches form a <strong>Kempe class</strong>.</p>
+          <p>For each listed configuration with a boundary of length <i>k</i>, the proposed proof gives a lower bound of <strong>1 / (2<sup>k−1</sup> − 1)</strong> on the fraction of colorings in each class that extend without any changes. The complete run checked 14,560,499,834 inequalities using integer arithmetic.</p>
+        </details>
+        <div class="refs">
+          <a href="beweis/prueflauf.json">Full run <span>JSON</span></a>
+          <a href="beweis/Vierfarbenbeweis.pdf" hreflang="de">Manuscript <span>PDF · DE</span></a>
+        </div>
+      </div>
+      <div class="sample">
+        <h3>Try three examples offline</h3>
+        <p><a href="https://github.com/ThePmm/4cols/archive/refs/heads/main.zip">Download the source</a> and unzip it. From the project folder, run these commands with Python 3.10 or later and a C++17 compiler.</p>
+        <div class="shell">
+          <pre><code id="commands">python3 beweis/klein.py
+python3 beweis/pruefen.py --nummer 1 7 797</code></pre>
+          <button type="button" id="copy" hidden>Copy</button>
+        </div>
+        <p class="small" id="copy-message" role="status"></p>
+        <a class="text-link" href="https://github.com/ThePmm/4cols/blob/main/beweis/README.md">Full verification guide <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap split credits" id="credits" aria-labelledby="credits-title">
+    <div>
+      <p class="eyebrow">About the project</p>
+      <h2 id="credits-title">Who developed 4cols?</h2>
+    </div>
+    <div>
+      <p>I commissioned 4cols. I first asked <strong>Claude Fable 5.2</strong> (Anthropic) to develop it. <strong>Claude Opus 5.6</strong> (Anthropic) and <strong>OpenAI Codex</strong> (based on GPT-6) continued the work.</p>
+      <p>The AI models worked out the mathematical arguments, wrote and tested the code, ran the computations and wrote the manuscript. The <a href="bericht/index.html" hreflang="de">research log</a> also documents the contributions of ten additional AI agents.</p>
+      <p>The argument builds on <a href="beweis/index.html#s19" hreflang="de">earlier work in graph coloring</a>. The proposed proof awaits independent mathematical review and formal verification in a proof assistant. The project makes no claim of priority.</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#top" aria-label="4cols, back to top"><img src="site/mark.svg" alt="" width="32" height="32">4cols</a>
+  <p>© 2026 4cols contributors</p>
+  <nav aria-label="Project links">
+    <a href="https://github.com/ThePmm/4cols/blob/main/LICENSE">Code · MIT</a>
+    <a href="https://github.com/ThePmm/4cols/blob/main/LICENSE-CONTENT.md">Content · CC BY 4.0</a>
+    <a href="https://github.com/ThePmm/4cols/blob/main/README.de.md" lang="de" hreflang="de">Deutsch</a>
+  </nav>
+</footer>
+</body>
+</html>

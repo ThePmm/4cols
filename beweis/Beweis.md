@@ -3,7 +3,7 @@
 **Ein rechnergestützter Beweis des Vierfarbensatzes**  
 Projekt 4cols · Versuch 23 · Dezember 2026
 
-**Zur Entstehung.** Ich habe 4cols gemeinsam mit **Claude Opus 5.6** (Anthropic) und **OpenAI Codex** (auf Basis von GPT-6) entwickelt. Die KI-Modelle haben wesentliche Teile der Argumentation erarbeitet, Programme geschrieben, Rechnungen ausgeführt und den Text mitverfasst.
+Ich beauftragte zunächst **Claude Fable 5.2** (Anthropic) mit der Entwicklung von 4cols. **Claude Opus 5.6** und **OpenAI Codex** (GPT-6) führten die Arbeit fort. Die Modelle erarbeiteten die Argumentation, schrieben die Programme, führten die Rechnungen aus und verfassten den Text.
 
 > **Vierfarbensatz.** Jeder endliche, schleifenlose planare Graph besitzt eine Knotenfärbung mit höchstens vier Farben, in der die Enden jeder Kante verschiedene Farben haben.
 

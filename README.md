@@ -1,26 +1,30 @@
 # 4cols – A Computational Exploration of the Four-Color Theorem
 
-**English** · [Deutsch](README.de.md)
+**English** · [Deutsch](README.de.md) · [Project website](https://thepmm.github.io/4cols/) · [Explore the atlas](https://thepmm.github.io/4cols/visualisierung/en.html)
 
 A reproducible computer-assisted proof approach based on local counting,
 Kempe classes and independently checkable certificates.
 
-> **How we developed 4cols**
+> **Who developed 4cols?**
 >
-> I developed 4cols together with **Claude Opus 5.6 (Anthropic)** and
-> **OpenAI Codex (based on GPT-6)**. The AI models made substantial
-> contributions to the mathematical arguments, wrote and tested code,
-> ran computations and helped write the manuscript. The [research report](bericht/index.html)
-> also records the earlier work with Claude Fable 5.2 and additional AI agents.
+> I first asked **Claude Fable 5.2** (Anthropic) to develop 4cols.
+> **Claude Opus 5.6** (Anthropic) and **OpenAI Codex** (based on GPT-6)
+> continued the work. My role was to commission the project.
+>
+> The AI models worked out the mathematical arguments, wrote and tested
+> the code, ran the computations and wrote the manuscript.
+> The [research report](https://thepmm.github.io/4cols/bericht/) also
+> documents the contributions of ten additional AI agents.
 
 The project has yet to undergo independent mathematical review or formal
 verification in a proof assistant. It makes no claim of priority.
 
 [Manuscript](beweis/Beweis.md) · [PDF](beweis/Vierfarbenbeweis.pdf) ·
-[Interactive atlas](visualisierung/index.html) · [Verification results](beweis/prueflauf.json) ·
+[Read online](https://thepmm.github.io/4cols/beweis/) · [Verification results](beweis/prueflauf.json) ·
 [Change log](AENDERUNGEN.md)
 
-The manuscript, atlas, research notes and command-line messages are in German.
+The website and [interactive atlas](https://thepmm.github.io/4cols/visualisierung/en.html)
+are available in English. The manuscript, research notes and command-line messages are in German.
 See [Reproduce the computation](#reproduce-the-computation) for instructions in English.
 
 ## Can the coloring be extended?
@@ -36,8 +40,9 @@ Read the six boundary vertices clockwise from the upper left. With boundary
 That leaves just two colors for a triangle. Switching vertex 5 from 0 to 2
 frees color 0 for the lower-right interior vertex.
 
-To try it, download the project and open `visualisierung/index.html` in
-a browser. The atlas runs offline. It checks all 256 assignments to the
+Try the [interactive map](https://thepmm.github.io/4cols/) or download
+the project and open `index.html` in a browser. The [English atlas](visualisierung/en.html)
+also runs offline. It checks all 256 assignments to the
 four interior vertices for each of the 31 boundary types and lets you
 explore all 6,929 configurations.
 

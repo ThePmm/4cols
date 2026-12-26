@@ -2,10 +2,13 @@
 
 **English verification guide** · [Deutsche Anleitung](LESEN.md)
 
-> I developed 4cols together with **Claude Opus 5.6 (Anthropic)** and
-> **OpenAI Codex (based on GPT-6)**. These AI models contributed substantially
-> to the mathematics, wrote and tested programs, ran computations and helped
-> write the manuscript. Independent mathematical review is still pending.
+> I first asked **Claude Fable 5.2** (Anthropic) to develop 4cols.
+> **Claude Opus 5.6** (Anthropic) and **OpenAI Codex** (based on GPT-6)
+> continued the work. My role was to commission the project.
+>
+> The AI models worked out the mathematical arguments, wrote and tested
+> the code, ran the computations and wrote the manuscript.
+> Independent mathematical review is still pending.
 
 The verifier checks the counting certificates and local case analysis for
 the proposed proof. Both ZIP editions include the programs and input data.

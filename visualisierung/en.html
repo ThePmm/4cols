@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore all 31 boundary types of the six-vertex ring and the 6,929 configurations in the 4cols project.">
+  <title>Four colors, one switch · 4cols atlas</title>
+  <link rel="icon" href="../site/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="de" href="index.html">
+  <link rel="stylesheet" href="stil.css">
+  <noscript>
+    <style>
+      .hero .story, .example, .lab, .atlas-grid, .bound, #randtypen .lead, #atlas .lead { display: none; }
+      .hero { display: block; }
+    </style>
+  </noscript>
+  <script defer src="daten.js"></script>
+  <script defer src="graph.js"></script>
+  <script defer src="ansicht.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="../index.html" aria-label="4cols home">
+    <img src="../site/mark.svg" width="38" height="38" alt="">
+    4cols
+  </a>
+  <nav aria-label="Contents">
+    <a href="#randtypen">Boundaries</a>
+    <a href="#atlas">Atlas</a>
+    <a href="../beweis/Vierfarbenbeweis.pdf" hreflang="de">Proof <span aria-hidden="true">↗</span></a>
+    <a href="index.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+  </nav>
+</header>
+<main id="anfang">
+  <noscript>
+    <p class="wrap">Enable JavaScript for the interactive examples. The diagram below shows how changing one color makes the interior possible to fill.</p>
+    <img src="../figures/v23_farbwechsel.en.svg" alt="Changing vertex 5 from 0 to 2 turns the blocked boundary 010101 into 010121, with interior colors 2303.">
+  </noscript>
+  <section class="wrap hero" aria-labelledby="titel">
+    <div class="intro">
+      <p class="label"><span>01</span> A six-vertex ring</p>
+      <h1 id="titel">Four colors, <br><em>one switch.</em></h1>
+      <p class="lead">Each edge must connect vertices of different colors. Can you fill the gap in the middle?</p>
+      <p class="credit">I first asked Claude Fable 5.2 to develop 4cols. Claude Opus 5.6 and OpenAI Codex (GPT-6) continued the work.</p>
+    </div>
+    <figure class="example">
+      <svg id="beispiel" viewBox="0 0 540 540" role="img" aria-label="A ring of six vertices with four interior vertices"></svg>
+      <figcaption>Large digits stand for colors. Read clockwise from vertex 1.</figcaption>
+    </figure>
+    <div class="story">
+      <div class="steps" role="group" aria-label="Choose a step">
+        <button type="button" aria-pressed="true">1 · Ring</button>
+        <button type="button" aria-pressed="false">2 · Switch</button>
+        <button type="button" aria-pressed="false">3 · Fill</button>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="schritt">The triangle needs a third color.</h2>
+        <p id="erklaerung">The ring alternates between 0 and 1. Every interior vertex touches both colors, leaving just 2 and 3 for the highlighted triangle.</p>
+      </div>
+      <button class="primary" type="button" id="weiter">Switch vertex 5 <span aria-hidden="true">→</span></button>
+    </div>
+    <details>
+      <summary>Why is the switch at vertex 5 allowed?</summary>
+      <p>After removing the four interior vertices from an icosahedron, the ring and two exterior vertices remain. The drawing omits those two exterior vertices. In the remaining graph, vertex 5 has three neighbors colored 1, 1 and 3. If we keep only colors 0 and 2, vertex 5 is a connected component by itself. Swapping two colors on a whole component is called a <strong>Kempe switch</strong>.</p>
+    </details>
+  </section>
+
+  <section id="randtypen" class="night" aria-labelledby="typtitel">
+    <div class="wrap">
+      <p class="label"><span>02</span> The boundaries of configuration 1</p>
+      <h2 id="typtitel">Which boundaries work?</h2>
+      <p class="lead">If we can rename the colors, 31 boundary types remain. Choose one. For each type, the atlas tests all 256 ways to assign colors to the four interior vertices.</p>
+      <div class="lab">
+        <div>
+          <div id="typen" role="group" aria-label="31 boundary types and their numbers of extensions"></div>
+          <p class="key"><span><b>0</b> blocked</span><span><b>1</b> one extension</span><span><b>2</b> two extensions</span></p>
+        </div>
+        <figure class="detail">
+          <svg id="typbild" viewBox="0 0 480 480" role="img" aria-label="Selected boundary type"></svg>
+          <figcaption id="ergebnis" aria-live="polite" aria-atomic="true"></figcaption>
+          <button type="button" class="outline" id="andere">Show the other extension</button>
+        </figure>
+      </div>
+      <details>
+        <summary>16 of the 31 types extend. How many colorings is that?</summary>
+        <p>Counting one representative of each type gives 24 extensions in total. The boundary types occur with different frequencies in the remaining graph. Of its 312 colorings, 192 extend directly. Some have two extensions, giving 240 colorings of the full icosahedron.</p>
+        <p>Choosing a different boundary type starts a new case. Whether you can reach it by Kempe switches in the remaining graph is a separate question.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="atlas" class="wrap" aria-labelledby="atlastitel">
+    <p class="label"><span>03</span> Configurations from experiment 19</p>
+    <h2 id="atlastitel">Atlas of 6,929 configurations</h2>
+    <p class="lead">Choose a ring length or enter a configuration number. The thick outer edges form the ring. The vertices inside it form the core.</p>
+    <div class="atlas-grid">
+      <div class="distribution">
+        <div class="bar-heading"><span>Ring length</span><span>Configurations</span></div>
+        <div id="balken" role="group" aria-label="Choose a ring length by configuration count"></div>
+        <p>The most common ring length is 14. Only one configuration has a ring of length 6.</p>
+      </div>
+      <figure class="explorer">
+        <form id="wahl">
+          <button type="button" class="arrow" id="vorher" aria-label="Previous configuration">←</button>
+          <label for="nummer">No.</label>
+          <input type="number" id="nummer" min="1" max="6929" required value="797" inputmode="numeric">
+          <button type="submit" class="outline">Show</button>
+          <button type="button" class="arrow" id="nachher" aria-label="Next configuration">→</button>
+        </form>
+        <svg id="zeichnung" viewBox="0 0 480 480" role="img" aria-label="One coloring of the selected configuration"></svg>
+        <figcaption aria-live="polite" aria-atomic="true">
+          <p class="metric" id="auswahl"></p>
+          <p id="anzahl"></p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="bound">
+      <div>
+        <p class="label">Lower bound per Kempe class</p>
+        <p class="formula" id="anteil" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3>What does the bound mean?</h3>
+        <p>Colorings of the remaining graph reachable from one another by Kempe switches form a class. For a listed core with ring length <i>k</i>, the calculation gives a lower bound of <strong>1 / (2<sup>k−1</sup> − 1)</strong> on the fraction of colorings in every such class that extend directly.</p>
+        <p>Each coloring counts once, even if it has several extensions. The proportion of boundary types that extend answers a different question.</p>
+      </div>
+    </div>
+    <details>
+      <summary>Where do the numbers and drawings come from?</summary>
+      <p>The <a href="../results/v19_work/s5_kopf.conf">adjacency lists</a> give the edges and ring lengths. The <a href="../beweis/parameter.tsv">parameter table</a> gives the number of boundary types that extend. Your browser places every interior vertex at the average position of its neighbors and finds a four-coloring.</p>
+      <p>The <a href="https://github.com/ThePmm/4cols/blob/main/beweis/README.md">verification guide</a> explains how to reproduce the counts and the local case analysis independently of the atlas.</p>
+    </details>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="../index.html">4cols home</a>
+  <a href="../beweis/index.html" hreflang="de">Read the proof (DE) ↗</a>
+  <a href="../bericht/index.html" hreflang="de">Research log (DE) ↗</a>
+  <a href="#anfang">Back to top ↑</a>
+</footer>
+</body>
+</html>

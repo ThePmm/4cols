@@ -133,7 +133,7 @@ def webversion():
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vier Farben durch lokale Zählung · 4cols</title>
 <style>{style}</style></head><body>
-<header><div><a href="#s0" class="logo"><i></i><i></i><i></i><i></i><strong>4COLS</strong> / VERSUCH 23</a>
+<header><div><a href="https://thepmm.github.io/4cols/" class="logo" aria-label="4cols, zur Projektseite"><i></i><i></i><i></i><i></i><strong>4COLS</strong> / VERSUCH 23</a>
 <div class="links"><a href="#demo">Beispiel</a><a href="Vierfarbenbeweis.pdf">PDF</a><a href="#s18">Nachprüfen</a></div></div></header>
 <div id="seite"><aside><details open><summary>Inhalt</summary>
 <nav>{"".join(nav)}</nav></details></aside>

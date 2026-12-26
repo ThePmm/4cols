@@ -2,10 +2,12 @@
 
 [English guide](README.md) · **Deutsch**
 
-Ich habe 4cols gemeinsam mit **Claude Opus 5.6 (Anthropic)** und
-**OpenAI Codex (auf Basis von GPT-6)** entwickelt. Die KI-Modelle haben
-wesentliche Teile der Argumentation erarbeitet, Programme geschrieben
-und getestet, Rechnungen ausgeführt und das Manuskript mitverfasst.
+Ich habe zunächst **Claude Fable 5.2** (Anthropic) mit der Entwicklung von
+4cols beauftragt. **Claude Opus 5.6** (Anthropic) und **OpenAI Codex**
+(auf Basis von GPT-6) führten die Arbeit fort. Ich war der Auftraggeber.
+
+Die KI-Modelle erarbeiteten die mathematischen Argumente, schrieben und
+testeten die Programme, führten die Rechnungen aus und verfassten das Manuskript.
 Eine unabhängige mathematische Begutachtung steht aus.
 
 Im Projekt zuerst `cd beweis` ausführen. Im entpackten ZIP direkt in das Verzeichnis

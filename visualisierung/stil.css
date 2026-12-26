@@ -47,12 +47,7 @@ nav a, footer a, .brand { display: inline-flex; align-items: center; min-height:
 nav a, footer a { font-weight: 550; font-size: .9rem; }
 nav a span { margin-left: .4em; }
 .brand { gap: .5rem; font-weight: 800; font-size: 1.55rem; letter-spacing: -.06em; }
-.brand svg { width: 1.42em; height: 1.42em; }
-.ink { stroke: var(--ink); }
-.f0 { fill: var(--blue); }
-.f1 { fill: var(--gold); }
-.f2 { fill: var(--green); }
-.f3 { fill: var(--red); }
+.brand img { width: 1.42em; height: 1.42em; margin: 0; }
 section { padding-block: clamp(3.25rem, 6.5vw, 5.4rem); }
 .label {
   color: var(--muted);
@@ -173,7 +168,6 @@ input { width: 5.5rem; padding: .2rem .5rem; height: 44px; border-radius: 7px; b
 .bound .label { margin: 0; }
 .formula { font: 400 clamp(2.4rem,5vw,4.3rem)/1 var(--serif); color: var(--blue); letter-spacing: -.045em; }
 footer { padding-block: 1.6rem; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 0 1rem; }
-footer strong { font-size: 1.2rem; }
 @media (max-width: 1080px) {
   .wrap { width: 91%; }
   .hero { grid-template-columns: 1fr 1fr; }
@@ -233,8 +227,13 @@ footer strong { font-size: 1.2rem; }
   .brand { font-size: 1.16rem; }
   nav a { font-size: .8rem; }
   .label { font-size: .65rem; }
-  footer strong { display: none; }
   .steps button { font-size: .87rem; }
+}
+@media (max-width: 420px) {
+  header { flex-direction: column; padding-block: .4rem; }
+  nav { width: 100%; justify-content: space-between; }
+  nav a { font-size: .87rem; }
+  #wahl { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: no-preference) {
   button { transition: background-color .16s, border-color .16s, color .16s; }
