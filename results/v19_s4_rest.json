@@ -1,0 +1,109 @@
+{
+ "rules": "results/v19_work/s4/rules",
+ "kmax": 15,
+ "degrees": {
+  "8": {
+   "degree": 8,
+   "kmax": 15,
+   "seconds": 262.1,
+   "cpu_seconds": 1286.4,
+   "tasks": 470,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 4220,
+    "R": 337,
+    "S": 360,
+    "H": 3524,
+    "O": 0
+   }
+  },
+  "9": {
+   "degree": 9,
+   "kmax": 15,
+   "seconds": 78.2,
+   "cpu_seconds": 359.1,
+   "tasks": 132,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 1265,
+    "R": 85,
+    "S": 206,
+    "H": 975,
+    "O": 0
+   }
+  },
+  "10": {
+   "degree": 10,
+   "kmax": 15,
+   "seconds": 46.7,
+   "cpu_seconds": 119.4,
+   "tasks": 41,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 427,
+    "R": 3,
+    "S": 108,
+    "H": 317,
+    "O": 0
+   }
+  },
+  "11": {
+   "degree": 11,
+   "kmax": 15,
+   "seconds": 45.4,
+   "cpu_seconds": 51.4,
+   "tasks": 10,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 91,
+    "R": 0,
+    "S": 21,
+    "H": 71,
+    "O": 0
+   }
+  },
+  "5": {
+   "degree": 5,
+   "kmax": 15,
+   "seconds": 4.6,
+   "cpu_seconds": 3.5,
+   "tasks": 4,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 32,
+    "R": 4,
+    "S": 14,
+    "H": 15,
+    "O": 0
+   }
+  },
+  "6": {
+   "degree": 6,
+   "kmax": 15,
+   "seconds": 4.9,
+   "cpu_seconds": 4.7,
+   "tasks": 23,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 247,
+    "R": 23,
+    "S": 42,
+    "H": 183,
+    "O": 0
+   }
+  }
+ },
+ "bound12": 5
+}

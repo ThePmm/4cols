@@ -1,0 +1,100 @@
+{
+ "k_ring": 9,
+ "type_oracle": {
+  "candidates": 10506,
+  "new_tests": 113,
+  "types_removed": 198
+ },
+ "big_upfront": {},
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.3846153846153847,
+   "support_small_types": 8,
+   "support_pairs": 35,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 0.1,
+   "twin_classes": 141,
+   "aggregated_pair_columns": 76,
+   "new_pair_templates": 90,
+   "pairs_removed": 2986,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 47,
+   "oracle_seconds": 0.4
+  },
+  {
+   "round": 1,
+   "optimum": 0.29394812680115273,
+   "support_small_types": 14,
+   "support_pairs": 51,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 0.1,
+   "twin_classes": 194,
+   "aggregated_pair_columns": 139,
+   "new_pair_templates": 33,
+   "pairs_removed": 1022,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 31,
+   "oracle_seconds": 0.2
+  },
+  {
+   "round": 2,
+   "optimum": 0.2857142857142857,
+   "support_small_types": 4,
+   "support_pairs": 12,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 0.1,
+   "twin_classes": 223,
+   "aggregated_pair_columns": 174,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 0,
+   "oracle_seconds": 0.0
+  }
+ ],
+ "final_optimum": 0.2857142857142857,
+ "allowed": {
+  "small_types": 3054,
+  "pairs": 842868,
+  "big_types": {}
+ },
+ "pair_templates": 123,
+ "big_templates": 0,
+ "soundness_checks_pairs": 156,
+ "soundness_checks_big": 0,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,6,7,7)",
+    "weight": 0.2857142857142857
+   },
+   {
+    "label": "(5; 5,5,7,7,6)",
+    "weight": 0.2857142857142857
+   },
+   {
+    "label": "(7; 5,5,7,5,6,5,7)",
+    "weight": 0.2857142857142857
+   },
+   {
+    "label": "(6; 5,5,7,5,5,7)",
+    "weight": 0.14285714285714285
+   }
+  ],
+  "y": {},
+  "pairs": 12,
+  "big_types": []
+ },
+ "seconds": 1.3,
+ "variant": "nobig"
+}

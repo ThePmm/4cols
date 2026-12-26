@@ -1,0 +1,94 @@
+{
+ "k_ring": 11,
+ "type_oracle": {
+  "candidates": 7087,
+  "new_tests": 0,
+  "types_removed": 0
+ },
+ "big_upfront": {
+  "candidates": 56,
+  "new_tests": 0,
+  "new_templates": 10,
+  "types_removed": 0
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.14285714285714285,
+   "support_small_types": 2,
+   "support_pairs": 3,
+   "support_big_types": 1,
+   "y_total": 0.0,
+   "lp_seconds": 28.0,
+   "twin_classes": 6810,
+   "aggregated_pair_columns": 16825,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 0,
+   "oracle_seconds": 0.0
+  }
+ ],
+ "final_optimum": 0.14285714285714285,
+ "allowed": {
+  "small_types": 3007,
+  "pairs": 813234,
+  "big_types": {
+   "8": 8096,
+   "9": 28968,
+   "10": 104919,
+   "11": 381303
+  }
+ },
+ "pair_templates": 12,
+ "big_templates": 16,
+ "soundness_checks_pairs": 20,
+ "soundness_checks_big": 0,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,6,8+,6)",
+    "weight": 0.2857142857142857
+   },
+   {
+    "label": "(6; 5,5,8+,5,5,8+)",
+    "weight": 0.14285714285714285
+   }
+  ],
+  "y": {},
+  "pairs": 3,
+  "big_types": [
+   {
+    "label": "(8; 6,5,6,5,6,5,6,5)",
+    "D": 8,
+    "word": [
+     6,
+     5,
+     6,
+     5,
+     6,
+     5,
+     6,
+     5
+    ],
+    "weight": 0.07142857142857142,
+    "candidates_tested": 4,
+    "candidates_beyond_ring": 24,
+    "smallest_ring_beyond": 12
+   }
+  ]
+ },
+ "seconds": 29.2,
+ "stage": "a",
+ "variant": "own",
+ "exact": true,
+ "passes_last_solve": 2,
+ "refined_types": 498,
+ "types_with_copies": 0,
+ "big_types_in_lp": 13557,
+ "lp_rows": 31165,
+ "lp_columns": 81573,
+ "v14_optimum": 0.16707346181387
+}

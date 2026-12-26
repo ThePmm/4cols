@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="858.96pt" height="278.322pt" viewBox="0 0 858.96 278.322" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T00:32:52.518842</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 278.322 
+L 858.96 278.322 
+L 858.96 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 140.12 240.322 
+L 368.213333 240.322 
+L 368.213333 74.682 
+L 140.12 74.682 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 140.12 240.322 
+L 140.12 74.682 
+" clip-path="url(#pa4e63a03f7)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="140.12" y="253.342" transform="rotate(-0 140.12 253.342)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 210.302564 240.322 
+L 210.302564 74.682 
+" clip-path="url(#pa4e63a03f7)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="210.302564" y="253.342" transform="rotate(-0 210.302564 253.342)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 280.485128 240.322 
+L 280.485128 74.682 
+" clip-path="url(#pa4e63a03f7)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="280.485128" y="253.342" transform="rotate(-0 280.485128 253.342)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 350.667692 240.322 
+L 350.667692 74.682 
+" clip-path="url(#pa4e63a03f7)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="350.667692" y="253.342" transform="rotate(-0 350.667692 253.342)">6</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="254.166667" y="268.992" transform="rotate(-0 254.166667 268.992)">Anzahl Mengen bis auf Diedersymmetrie</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(8.82 90.322343)">von einem Graphen realisiert</text>
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(39.00125 102.252343)">(Suche mit Ring bis 7)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(38.640312 134.352114)">nicht realisiert, enthält</text>
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(16.23875 146.282114)">aber eine realisierte Menge</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(34.7575 172.416886)">Pseudo-Gegenbeispiel</text>
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(61.430937 184.346886)">(disjunkt zu einer</text>
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(52.168437 196.276886)">realisierten Menge)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="136.62" y="228.306657" transform="rotate(-0 136.62 228.306657)">übrige</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 140.12 82.211091 
+L 315.57641 82.211091 
+L 315.57641 100.703595 
+L 140.12 100.703595 
+z
+" clip-path="url(#pa4e63a03f7)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 140.12 126.240862 
+L 140.12 126.240862 
+L 140.12 144.733366 
+L 140.12 144.733366 
+z
+" clip-path="url(#pa4e63a03f7)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 140.12 170.270634 
+L 175.211282 170.270634 
+L 175.211282 188.763138 
+L 140.12 188.763138 
+z
+" clip-path="url(#pa4e63a03f7)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 140.12 214.300405 
+L 140.12 214.300405 
+L 140.12 232.792909 
+L 140.12 232.792909 
+z
+" clip-path="url(#pa4e63a03f7)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 140.12 240.322 
+L 140.12 74.682 
+" style="fill: none; stroke: #e6e6e6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 140.12 240.322 
+L 368.213333 240.322 
+" style="fill: none; stroke: #e6e6e6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="320.840103" y="94.967593" transform="rotate(-0 320.840103 94.967593)">5</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="145.383692" y="138.997364" transform="rotate(-0 145.383692 138.997364)">0</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="180.474974" y="183.027136" transform="rotate(-0 180.474974 183.027136)">1</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="145.383692" y="227.056907" transform="rotate(-0 145.383692 227.056907)">0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="140.12" y="68.682" transform="rotate(-0 140.12 68.682)">Ring k = 4: 6 konsistente Mengen</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 381.893333 240.322 
+L 609.986667 240.322 
+L 609.986667 74.682 
+L 381.893333 74.682 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <path d="M 381.893333 240.322 
+L 381.893333 74.682 
+" clip-path="url(#p30bb182ed8)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="381.893333" y="253.342" transform="rotate(-0 381.893333 253.342)">0</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_15">
+      <path d="M 440.378803 240.322 
+L 440.378803 74.682 
+" clip-path="url(#p30bb182ed8)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="440.378803" y="253.342" transform="rotate(-0 440.378803 253.342)">8</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_17">
+      <path d="M 498.864274 240.322 
+L 498.864274 74.682 
+" clip-path="url(#p30bb182ed8)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="498.864274" y="253.342" transform="rotate(-0 498.864274 253.342)">16</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_19">
+      <path d="M 557.349744 240.322 
+L 557.349744 74.682 
+" clip-path="url(#p30bb182ed8)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="557.349744" y="253.342" transform="rotate(-0 557.349744 253.342)">24</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="495.94" y="268.992" transform="rotate(-0 495.94 268.992)">Anzahl Mengen bis auf Diedersymmetrie</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_21"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22"/>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24"/>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 381.893333 82.211091 
+L 557.349744 82.211091 
+L 557.349744 100.703595 
+L 381.893333 100.703595 
+z
+" clip-path="url(#p30bb182ed8)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 381.893333 126.240862 
+L 396.514701 126.240862 
+L 396.514701 144.733366 
+L 381.893333 144.733366 
+z
+" clip-path="url(#p30bb182ed8)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 381.893333 170.270634 
+L 403.825385 170.270634 
+L 403.825385 188.763138 
+L 381.893333 188.763138 
+z
+" clip-path="url(#p30bb182ed8)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 381.893333 214.300405 
+L 381.893333 214.300405 
+L 381.893333 232.792909 
+L 381.893333 232.792909 
+z
+" clip-path="url(#p30bb182ed8)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 381.893333 240.322 
+L 381.893333 74.682 
+" style="fill: none; stroke: #e6e6e6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 381.893333 240.322 
+L 609.986667 240.322 
+" style="fill: none; stroke: #e6e6e6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="562.613436" y="94.967593" transform="rotate(-0 562.613436 94.967593)">24</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="401.778393" y="138.997364" transform="rotate(-0 401.778393 138.997364)">2</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="409.089077" y="183.027136" transform="rotate(-0 409.089077 183.027136)">3</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="387.157026" y="227.056907" transform="rotate(-0 387.157026 227.056907)">0</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="381.893333" y="68.682" transform="rotate(-0 381.893333 68.682)">Ring k = 5: 29 konsistente Mengen</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_16">
+    <path d="M 623.666667 240.322 
+L 851.76 240.322 
+L 851.76 74.682 
+L 623.666667 74.682 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_9">
+     <g id="line2d_25">
+      <path d="M 623.666667 240.322 
+L 623.666667 74.682 
+" clip-path="url(#p19210ff3b2)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26"/>
+     <g id="text_25">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="623.666667" y="253.342" transform="rotate(-0 623.666667 253.342)">0</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_27">
+      <path d="M 683.307175 240.322 
+L 683.307175 74.682 
+" clip-path="url(#p19210ff3b2)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28"/>
+     <g id="text_26">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="683.307175" y="253.342" transform="rotate(-0 683.307175 253.342)">40'000</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_29">
+      <path d="M 742.947683 240.322 
+L 742.947683 74.682 
+" clip-path="url(#p19210ff3b2)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30"/>
+     <g id="text_27">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="742.947683" y="253.342" transform="rotate(-0 742.947683 253.342)">80'000</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_31">
+      <path d="M 802.58819 240.322 
+L 802.58819 74.682 
+" clip-path="url(#p19210ff3b2)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32"/>
+     <g id="text_28">
+      <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="802.58819" y="253.342" transform="rotate(-0 802.58819 253.342)">120'000</text>
+     </g>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="737.713333" y="268.992" transform="rotate(-0 737.713333 268.992)">Anzahl Mengen bis auf Diedersymmetrie</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_9">
+     <g id="line2d_33"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_34"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_35"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_36"/>
+    </g>
+   </g>
+   <g id="patch_17">
+    <path d="M 623.666667 82.211091 
+L 631.507902 82.211091 
+L 631.507902 100.703595 
+L 623.666667 100.703595 
+z
+" clip-path="url(#p19210ff3b2)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 623.666667 126.240862 
+L 799.123077 126.240862 
+L 799.123077 144.733366 
+L 623.666667 144.733366 
+z
+" clip-path="url(#p19210ff3b2)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 623.666667 170.270634 
+L 624.194485 170.270634 
+L 624.194485 188.763138 
+L 623.666667 188.763138 
+z
+" clip-path="url(#p19210ff3b2)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 623.666667 214.300405 
+L 637.516684 214.300405 
+L 637.516684 232.792909 
+L 623.666667 232.792909 
+z
+" clip-path="url(#p19210ff3b2)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 623.666667 240.322 
+L 623.666667 74.682 
+" style="fill: none; stroke: #e6e6e6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 623.666667 240.322 
+L 851.76 240.322 
+" style="fill: none; stroke: #e6e6e6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="636.771595" y="94.967593" transform="rotate(-0 636.771595 94.967593)">5'259</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="804.386769" y="138.997364" transform="rotate(-0 804.386769 138.997364)">117'676</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="629.458177" y="183.027136" transform="rotate(-0 629.458177 183.027136)">354</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="642.780376" y="227.056907" transform="rotate(-0 642.780376 227.056907)">9'289</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="623.666667" y="68.682" transform="rotate(-0 623.666667 68.682)">Ring k = 6: 132'578 konsistente Mengen</text>
+   </g>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="7.2" y="18.9" transform="rotate(-0 7.2 18.9)">Kempe-konsistente Mengen von Ringfärbungen: echte Graphen gegen Pseudo-Objekte</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa4e63a03f7">
+   <rect x="140.12" y="74.682" width="228.093333" height="165.64"/>
+  </clipPath>
+  <clipPath id="p30bb182ed8">
+   <rect x="381.893333" y="74.682" width="228.093333" height="165.64"/>
+  </clipPath>
+  <clipPath id="p19210ff3b2">
+   <rect x="623.666667" y="74.682" width="228.093333" height="165.64"/>
+  </clipPath>
+ </defs>
+</svg>

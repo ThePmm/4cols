@@ -1,0 +1,56 @@
+{
+ "n<=20, ohne Symmetrie": {
+  "klassen": 26,
+  "gerade": 17,
+  "anteil": 0.6538461538461539,
+  "p_gegen_1/2": 0.16863754391670227
+ },
+ "n<=20, mit Symmetrie": {
+  "klassen": 88,
+  "gerade": 75,
+  "anteil": 0.8522727272727273,
+  "p_gegen_1/2": 9.326266045667502e-12
+ },
+ "21..24, ohne Symmetrie": {
+  "klassen": 992,
+  "gerade": 661,
+  "anteil": 0.6663306451612904,
+  "p_gegen_1/2": 5.379660818534578e-26
+ },
+ "21..24, mit Symmetrie": {
+  "klassen": 148,
+  "gerade": 114,
+  "anteil": 0.7702702702702703,
+  "p_gegen_1/2": 2.6919558942194405e-11
+ },
+ "26..30, ohne Symmetrie": {
+  "klassen": 1189,
+  "gerade": 713,
+  "anteil": 0.599663582842725,
+  "p_gegen_1/2": 6.580383021234208e-12
+ },
+ "26..30, mit Symmetrie": {
+  "klassen": 8,
+  "gerade": 8,
+  "anteil": 1.0,
+  "p_gegen_1/2": 0.0078125
+ },
+ "32..40, ohne Symmetrie": {
+  "klassen": 1999,
+  "gerade": 1114,
+  "anteil": 0.5572786393196598,
+  "p_gegen_1/2": 3.3105547231995715e-07
+ },
+ "32..40, mit Symmetrie": {
+  "klassen": 1,
+  "gerade": 1,
+  "anteil": 1.0,
+  "p_gegen_1/2": 1.0
+ },
+ "42..60, ohne Symmetrie": {
+  "klassen": 4000,
+  "gerade": 2033,
+  "anteil": 0.50825,
+  "p_gegen_1/2": 0.3040714704340591
+ }
+}

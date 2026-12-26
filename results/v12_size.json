@@ -1,0 +1,19 @@
+[
+ {
+  "D": 8,
+  "types": 3252,
+  "states": 21504,
+  "pair_patterns_estimate": 903168,
+  "built": {
+   "types": 3252,
+   "states": 21504,
+   "pair_patterns": 903840
+  }
+ },
+ {
+  "D": 9,
+  "types": 63344,
+  "states": 487500,
+  "pair_patterns_estimate": 190125000
+ }
+]

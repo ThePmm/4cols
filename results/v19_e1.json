@@ -1,0 +1,58 @@
+{
+ "rules": "results/v19_work/e1/rules",
+ "kmax": 15,
+ "degrees": {
+  "9": {
+   "degree": 9,
+   "kmax": 15,
+   "seconds": 139.5,
+   "cpu_seconds": 941.7,
+   "tasks": 138,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 1350,
+    "R": 118,
+    "S": 202,
+    "H": 1031,
+    "O": 0
+   }
+  },
+  "10": {
+   "degree": 10,
+   "kmax": 15,
+   "seconds": 97.7,
+   "cpu_seconds": 254.6,
+   "tasks": 41,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 428,
+    "R": 3,
+    "S": 108,
+    "H": 318,
+    "O": 0
+   }
+  },
+  "11": {
+   "degree": 11,
+   "kmax": 15,
+   "seconds": 158.7,
+   "cpu_seconds": 176.8,
+   "tasks": 10,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 90,
+    "R": 0,
+    "S": 20,
+    "H": 71,
+    "O": 0
+   }
+  }
+ },
+ "bound12": 5
+}

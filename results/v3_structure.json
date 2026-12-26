@@ -1,0 +1,122 @@
+{
+ "K": 9,
+ "polygons": {
+  "4": {
+   "polygon_sets": 1,
+   "all_polygon_sets_minimal": true,
+   "equal_to_sets_of_min_size": true,
+   "min_size": 2,
+   "psi": [
+    48
+   ]
+  },
+  "5": {
+   "polygon_sets": 1,
+   "all_polygon_sets_minimal": true,
+   "equal_to_sets_of_min_size": true,
+   "min_size": 4,
+   "psi": [
+    96
+   ]
+  },
+  "6": {
+   "polygon_sets": 3,
+   "all_polygon_sets_minimal": true,
+   "equal_to_sets_of_min_size": true,
+   "min_size": 8,
+   "psi": [
+    192
+   ]
+  },
+  "7": {
+   "polygon_sets": 4,
+   "all_polygon_sets_minimal": true,
+   "equal_to_sets_of_min_size": true,
+   "min_size": 16,
+   "psi": [
+    384
+   ]
+  },
+  "8": {
+   "polygon_sets": 12,
+   "all_polygon_sets_minimal": true,
+   "equal_to_sets_of_min_size": true,
+   "min_size": 32,
+   "psi": [
+    768
+   ]
+  },
+  "9": {
+   "polygon_sets": 27,
+   "all_polygon_sets_minimal": true,
+   "equal_to_sets_of_min_size": true,
+   "min_size": 64,
+   "psi": [
+    1536
+   ]
+  }
+ },
+ "configs": [
+  {
+   "name": "Knoten Grad 4",
+   "k": 4,
+   "phi_size": 3,
+   "is_minimal_set": true,
+   "contains_minimal_set": true
+  },
+  {
+   "name": "Knoten Grad 5",
+   "k": 5,
+   "phi_size": 5,
+   "is_minimal_set": true,
+   "contains_minimal_set": true
+  },
+  {
+   "name": "Knoten Grad 6",
+   "k": 6,
+   "phi_size": 11,
+   "is_minimal_set": true,
+   "contains_minimal_set": true
+  },
+  {
+   "name": "Kante 5-5",
+   "k": 6,
+   "phi_size": 13,
+   "is_minimal_set": true,
+   "contains_minimal_set": true
+  },
+  {
+   "name": "Kante 5-6",
+   "k": 7,
+   "phi_size": 26,
+   "is_minimal_set": true,
+   "contains_minimal_set": null
+  },
+  {
+   "name": "Dreieck 5-5-5",
+   "k": 6,
+   "phi_size": 14,
+   "is_minimal_set": true,
+   "contains_minimal_set": true
+  },
+  {
+   "name": "Birkhoff-Diamant (Raute 5-5-5-5)",
+   "k": 6,
+   "phi_size": 16,
+   "is_minimal_set": true,
+   "contains_minimal_set": true
+  }
+ ],
+ "consistent_enumeration_check": {
+  "4": {
+   "brute_force": 9,
+   "sequential_equal": true,
+   "parallel_equal": true
+  },
+  "5": {
+   "brute_force": 153,
+   "sequential_equal": true,
+   "parallel_equal": true
+  }
+ }
+}

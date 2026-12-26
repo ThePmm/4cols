@@ -1,0 +1,115 @@
+{
+ "entries": 272,
+ "entries_L42": 87,
+ "L42_is_prefix": true,
+ "rules_without_invert": [
+  81,
+  90
+ ],
+ "degrees": {
+  "5": {
+   "read_without_error": true,
+   "outlets": 12,
+   "outlets_L42": 12,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "6": {
+   "read_without_error": true,
+   "outlets": 24,
+   "outlets_L42": 24,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "7": {
+   "read_without_error": true,
+   "outlets": 480,
+   "outlets_L42": 143,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "8": {
+   "read_without_error": true,
+   "outlets": 86,
+   "outlets_L42": 72,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "9": {
+   "read_without_error": true,
+   "outlets": 84,
+   "outlets_L42": 65,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "10": {
+   "read_without_error": true,
+   "outlets": 84,
+   "outlets_L42": 65,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "11": {
+   "read_without_error": true,
+   "outlets": 84,
+   "outlets_L42": 65,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  },
+  "12": {
+   "read_without_error": true,
+   "outlets": 84,
+   "outlets_L42": 65,
+   "L42_outlets_contained": true,
+   "T_violations": [],
+   "mirror_equal_for_rules_without_invert": {
+    "81": true,
+    "-81": true,
+    "90": true,
+    "-90": true
+   }
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "verworfen": 269,
+ "stichprobe": 16,
+ "offene_faelle_nach_zahl_zufuehrender_neuer_regeln": {
+  "2": 18,
+  "3": 7
+ },
+ "rows": [
+  {
+   "regel": "Quelle=7, Senke=7, v2=7, v3=5+, v4=6, v6=5, v7=9+, v8=5, v15=6",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=7, v3=5, v4=6, v6=5+, v8=5, v15=8+, v16=6",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=7, v3=5, v4=5+, v5=7+, v6=7+, v7=5, v8=5+, v9=5, v10=5, v21=5",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=7, v3=5+, v4=6+, v5=7+, v6=6, v7=9+, v8=5+, v10=5",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=6, v4=6+, v5=6+, v6=6, v7=5, v8=5+, v9=5+, v10=6+, v11=5, v12=6+",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=6, v4=7+, v5=6, v6=6, v7=6, v8=5, v9=5+, v11=7+",
+   "ergebnis": "9 offen",
+   "faelle": [
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    }
+   ]
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=7, v4=7+, v5=6, v6=5+, v7=5, v9=5, v11=5, v15=6+",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=7, v3=7, v4=5+, v5=5, v6=6, v7=5, v8=7+, v9=5, v12=5+, v13=7+, v15=5+, v16=7+",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=5+, v4=6, v5=7+, v6=6+, v7=8+, v8=6, v12=6+",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=6, v4=7+, v5=6, v6=7+, v9=5, v15=5+, v16=6",
+   "ergebnis": "6 offen",
+   "faelle": [
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 3,
+     "neue_regeln_ab": 0
+    }
+   ]
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=7, v3=6, v4=6, v5=6+, v6=6, v7=5, v8=5+, v9=5+, v10=5, v11=6+, v15=5+, v16=6",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=8, Senke=7, v2=7, v3=5, v4=5+, v6=6+, v7=8+, v8=6+, v10=6+",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=6, v4=6, v5=5+, v6=7+, v7=6, v8=5, v9=5",
+   "ergebnis": "10 offen",
+   "faelle": [
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    },
+    {
+     "ladung": 1,
+     "neue_regeln_zu": 2,
+     "neue_regeln_ab": 0
+    }
+   ]
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6, v3=6, v4=7+, v5=5, v6=6+, v7=6+, v8=5+, v9=5+, v10=6+, v11=7+, v15=5",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=6+, v3=5+, v4=7+, v5=5, v6=9+, v15=5+, v16=7+",
+   "ergebnis": "Grenze",
+   "faelle": []
+  },
+  {
+   "regel": "Quelle=7, Senke=7, v2=5+, v3=6, v4=5+, v5=6, v6=6, v7=5, v9=5, v12=6+, v13=5",
+   "ergebnis": "Grenze",
+   "faelle": []
+  }
+ ]
+}

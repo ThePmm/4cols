@@ -1,0 +1,73 @@
+{
+ "outlets": {
+  "5": {
+   "count": 12,
+   "equal": true
+  },
+  "6": {
+   "count": 24,
+   "equal": true
+  },
+  "7": {
+   "count": 143,
+   "equal": true
+  },
+  "8": {
+   "count": 72,
+   "equal": true
+  },
+  "9": {
+   "count": 65,
+   "equal": true
+  },
+  "10": {
+   "count": 65,
+   "equal": true
+  },
+  "11": {
+   "count": 65,
+   "equal": true
+  }
+ },
+ "sizes": [
+  14,
+  20,
+  30,
+  45,
+  60,
+  90,
+  130,
+  200,
+  300
+ ],
+ "per_size": 25,
+ "stats": {
+  "triangulations": 225,
+  "vertices": 22225,
+  "positive": 9704,
+  "stirred": 108,
+  "flips": 10500,
+  "positive_checked": 9704
+ },
+ "degrees": {
+  "5": 10978,
+  "6": 6020,
+  "7": 3154,
+  "8": 1387,
+  "9": 492,
+  "10": 121,
+  "11": 55,
+  "12": 18
+ },
+ "positive_by_degree": {
+  "5": 2995,
+  "6": 3479,
+  "7": 2332,
+  "8": 758,
+  "9": 133,
+  "10": 6,
+  "11": 1
+ },
+ "seconds": 11.2,
+ "passed": true
+}

@@ -1,0 +1,68 @@
+{
+ "exhaustive": {
+  "max_ops": 18,
+  "k_cap": 8,
+  "vectors": 128257,
+  "violations": 0,
+  "per_ring": {
+   "3": {
+    "count": 71,
+    "min": "1",
+    "equal_1": 71,
+    "smallest_above_1": "None"
+   },
+   "4": {
+    "count": 788,
+    "min": "1",
+    "equal_1": 152,
+    "smallest_above_1": "178/173"
+   },
+   "5": {
+    "count": 4895,
+    "min": "1",
+    "equal_1": 282,
+    "smallest_above_1": "348/343"
+   },
+   "6": {
+    "count": 9648,
+    "min": "1",
+    "equal_1": 500,
+    "smallest_above_1": "92/87"
+   },
+   "7": {
+    "count": 54011,
+    "min": "1",
+    "equal_1": 1434,
+    "smallest_above_1": "92/87"
+   },
+   "8": {
+    "count": 58844,
+    "min": "1",
+    "equal_1": 2033,
+    "smallest_above_1": "92/87"
+   }
+  }
+ },
+ "random": {
+  "runs": 3000,
+  "ops": 300,
+  "k_cap": 9,
+  "c_steps": 445543,
+  "min_mu": 1.0,
+  "c_step_effect": {
+   "down": 127315,
+   "up": 89627,
+   "same": 228601
+  }
+ },
+ "beam": {
+  "k_cap": 8,
+  "width": 400,
+  "rounds": 40,
+  "lowest_mu": "1",
+  "smallest_above_1": [
+   "22/17",
+   4
+  ]
+ }
+}

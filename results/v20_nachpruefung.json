@@ -1,0 +1,64 @@
+{
+ "rules": "results/v20_work/s9/rules",
+ "discharge": {
+  "5": {
+   "exit": 0,
+   "verified": true,
+   "lines": 67,
+   "last_output": "present verified."
+  },
+  "6": {
+   "exit": 0,
+   "verified": true,
+   "lines": 497,
+   "last_output": "present verified."
+  },
+  "8": {
+   "exit": 0,
+   "verified": true,
+   "lines": 8585,
+   "last_output": "present verified."
+  },
+  "9": {
+   "exit": 0,
+   "verified": true,
+   "lines": 2587,
+   "last_output": "present verified."
+  },
+  "10": {
+   "exit": 0,
+   "verified": true,
+   "lines": 837,
+   "last_output": "present verified."
+  },
+  "11": {
+   "exit": 0,
+   "verified": true,
+   "lines": 173,
+   "last_output": "present verified."
+  },
+  "12": {
+   "exit": 0,
+   "verified": true,
+   "lines": 3,
+   "last_output": "present verified."
+  }
+ },
+ "negative_degree8_with_L42": {
+  "exit": 112,
+  "verified": false,
+  "lines": 8585,
+  "last_output": "Incorrect hubcap upper bound on line 112"
+ },
+ "reduce": {
+  "program": "steinberger_reduce.c, unver\u00e4ndert",
+  "configurations": 2870,
+  "processed": 2870,
+  "d_reducible": 2870,
+  "ring_equal": 2870,
+  "extension_count_equal": 2870,
+  "max_ring": 14,
+  "failures": [],
+  "seconds": 36.1
+ }
+}

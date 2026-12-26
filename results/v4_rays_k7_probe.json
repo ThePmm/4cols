@@ -1,0 +1,7 @@
+{
+ "k": 7,
+ "finished": false,
+ "time_limit": 150.0,
+ "system": "k = 7: 77 Gleichungen (Rang 55), Unterraum der Dimension 36, 259 verschiedene Ungleichungen",
+ "last_progress": "Ungleichung 57/259: 529 Strahlen"
+}

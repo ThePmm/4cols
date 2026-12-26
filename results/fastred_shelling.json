@@ -1,0 +1,20 @@
+{
+ "rsst_633": {
+  "shelling_ops_failed": 160,
+  "excess": {
+   "1": 615,
+   "2": 15,
+   "3": 2,
+   "4": 1
+  }
+ },
+ "steinberger_2822": {
+  "shelling_ops_failed": 1460,
+  "excess": {
+   "1": 2802,
+   "2": 14,
+   "3": 5,
+   "4": 1
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "k_ring": 12,
+ "type_oracle": {
+  "candidates": 7335,
+  "new_tests": 0,
+  "types_removed": 0
+ },
+ "big_upfront": {
+  "candidates": 161,
+  "new_tests": 0,
+  "new_templates": 19,
+  "types_removed": 0
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.10526315789473684,
+   "support_small_types": 7,
+   "support_pairs": 25,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 290.0,
+   "twin_classes": 22045,
+   "aggregated_pair_columns": 35781,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 6,
+   "oracle_seconds": 0.1
+  }
+ ],
+ "final_optimum": 0.10526315789473684,
+ "allowed": {
+  "small_types": 3002,
+  "pairs": 806957,
+  "big_types": {
+   "8": 8069,
+   "9": 28898,
+   "10": 104744,
+   "11": 381255
+  }
+ },
+ "pair_templates": 16,
+ "big_templates": 35,
+ "soundness_checks_pairs": 16,
+ "soundness_checks_big": 0,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,7,7,7)",
+    "weight": 0.3157894736842105
+   },
+   {
+    "label": "(7; 5,5,7,5,5,7,7)",
+    "weight": 0.21052631578947367
+   },
+   {
+    "label": "(5; 5,5,6,7,7)",
+    "weight": 0.10526315789473684
+   },
+   {
+    "label": "(5; 5,5,7,7,6)",
+    "weight": 0.10526315789473684
+   },
+   {
+    "label": "(7; 5,6,5,7,7,7,7)",
+    "weight": 0.10526315789473684
+   },
+   {
+    "label": "(7; 5,7,5,7,5,7,7)",
+    "weight": 0.10526315789473684
+   },
+   {
+    "label": "(6; 5,5,7,5,5,7)",
+    "weight": 0.05263157894736842
+   }
+  ],
+  "y": {},
+  "pairs": 25,
+  "big_types": []
+ },
+ "seconds": 291.8,
+ "stage": "b",
+ "variant": "own",
+ "exact": true,
+ "passes_last_solve": 2,
+ "refined_types": 508,
+ "types_with_copies": 29,
+ "big_types_in_lp": 13147,
+ "lp_rows": 97044,
+ "lp_columns": 227685,
+ "v14_optimum": 0.15879828326180256
+}

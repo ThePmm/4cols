@@ -1,0 +1,19 @@
+{
+ "klassen": 552,
+ "knoten_grad4": 1548,
+ "min_F4": 0.5,
+ "knoten_grad5": 3175,
+ "F5_gleich_1/4": 155,
+ "max_Z_durch_Y": [
+  1.5,
+  "frei",
+  9,
+  {
+   "d": 5,
+   "wenige": 2.0,
+   "vier": 6,
+   "sackgasse": 3,
+   "max_treffer": 2
+  }
+ ]
+}

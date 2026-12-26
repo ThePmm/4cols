@@ -1,0 +1,78 @@
+<article id="demo" aria-labelledby="testtitel">
+  <h3 id="testtitel">Alle Randfärbungen selbst prüfen</h3>
+  <p>Wähle einen der 31 Randtypen. Die Zeichnung prüft die 256 Farbzuweisungen an die vier inneren Knoten und zeigt die passenden. Das äussere Knotenpaar des Ikosaeders ist hier weggelassen.</p>
+  <div class="example">
+    <svg id="patch" viewBox="0 0 304 320" role="img" aria-label="Sechserring und vier innere Knoten"></svg>
+    <div class="panel">
+      <label for="ring">Rand ab links oben im Uhrzeigersinn</label>
+      <select id="ring" aria-label="Randfolge"></select>
+      <div id="stand" aria-live="polite"></div>
+      <button id="switch" type="button">Ecke 5 wechseln</button>
+      <button id="next" type="button">Andere Fortsetzung</button>
+    </div>
+  </div>
+  <p id="check"></p><noscript>Für die interaktive Zeichnung wird JavaScript benötigt. Die statische Fassung des Beispiels steht auf der ersten Seite.</noscript>
+</article>
+<script>
+(()=>{
+ const limits=[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[0,6],[0,9],[1,6],[1,7],[2,7],[3,7],[3,8],[4,8],[4,9],[5,9],[6,7],[6,8],[6,9],[7,8],[8,9]];
+ const coords=[[39,95],[152,30],[265,95],[265,225],[152,290],[39,225],[119,117],[194,131],[185,203],[110,189]];
+ const colors=['#1965A3','#F9C747','#128169','#C1454E'];
+ const records=new Map();
+ function list(t){
+   if(t.length===6){
+     if(t[5]===t[0])return;
+     const good=[];
+     for(let n=0;n<256;n++){
+       const c=t.concat([n&3,n>>2&3,n>>4&3,n>>6&3]);
+       if(limits.every(([u,v])=>c[u]!==c[v]))good.push(c);
+     }
+     records.set(t.join(''),good);return;
+   }
+   for(let j=0;j<=Math.min(3,1+Math.max(...t));j++){
+     if(j!==t[t.length-1])list(t.concat([j]));
+   }
+ }
+ list([0]);
+ const $=id=>document.getElementById(id);
+ const sel=$('ring'), plot=$('patch');
+ for(const [t] of records){
+   const opt=document.createElement('option');opt.textContent=t;opt.value=t;sel.appendChild(opt);
+ }
+ let j=0;
+ function draw(tag,attrs,txt){
+   const s=document.createElementNS('http://www.w3.org/2000/svg',tag);
+   for(const [key,v] of Object.entries(attrs))s.setAttribute(key,v);
+   if(txt!==undefined)s.textContent=txt;
+   plot.appendChild(s);
+ }
+ function show(){
+   const t=sel.value, series=records.get(t), n=series.length, c=series[j]||t.split('').map(Number);
+   plot.replaceChildren();
+   for(const [u,v] of limits){
+     const weak=!n && (u>=6||v>=6);
+     draw('line',{x1:coords[u][0],y1:coords[u][1],x2:coords[v][0],y2:coords[v][1],
+                 stroke:weak?'#b0c4cd':(v<6?'#10736c':u>=6?'#18334b':'#96abb8'),
+                 'stroke-width':weak?1.5:2.4,'stroke-dasharray':weak?'5 4':'none'});
+   }
+   coords.forEach(([x,y],i)=>{
+     const z=c[i];
+     if(i===4 && t==='010121') draw('circle',{cx:x,cy:y,r:25,fill:'#fff',stroke:'#18334b','stroke-width':2});
+     draw('circle',{cx:x,cy:y,r:19,fill:colors[z]||'#ecf2f4',stroke:'#fff','stroke-width':2});
+     draw('text',{x,y:y+6,'text-anchor':'middle',fill:z===1||z===undefined?'#18334b':'#fff','font-weight':'bold','font-size':17},z===undefined?'·':z);
+   });
+   const msg=n?(n===1?'Eine Fortsetzung':'Fortsetzung '+(j+1)+' von '+n):'Keine Fortsetzung';
+   $('stand').textContent=msg;
+   plot.setAttribute('aria-label','Randfolge '+t+'. '+msg+(n?'. Innere Farben '+c.slice(6).join(', '):''));
+   $('switch').textContent=t==='010101'?'Ecke 5 wechseln':t==='010121'?'Wechsel rückgängig':'Zum Beispiel 010101';
+   $('next').disabled=n<2;
+ }
+ sel.value='010101';
+ sel.addEventListener('change',()=>{j=0;show()});
+ $('switch').addEventListener('click',()=>{sel.value=sel.value==='010101'?'010121':'010101';j=0;show()});
+ $('next').addEventListener('click',()=>{const n=records.get(sel.value).length;if(n){j=(j+1)%n;show()}});
+ const extendible=[...records.values()].filter(v=>v.length>0).length;
+ $('check').textContent=extendible+' der '+records.size+' Randtypen erlauben mindestens eine Fortsetzung. Die Häufigkeit der Typen im Restgraphen ist dabei noch unberücksichtigt.';
+ show();
+})();
+</script>

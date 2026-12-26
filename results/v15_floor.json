@@ -1,0 +1,716 @@
+{
+ "node_limit": 300000,
+ "selftest": {
+  "refound": 6,
+  "refused": 6,
+  "sizes": [
+   14,
+   24,
+   20,
+   14,
+   18,
+   16
+  ]
+ },
+ "cases": {
+  "own_K9": {
+   "optimum": 0.2593250444049734,
+   "twelve_over_optimum": 46.27397260273972,
+   "support_types": 37,
+   "support_pairs": 171,
+   "roots": [
+    {
+     "root": "(7; 5,5,5,6,6,5,7)",
+     "allowed_types": 37,
+     "status": "exhausted",
+     "nodes": 425,
+     "largest_patch": 37,
+     "complete_radius": 2,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,5,7,5,6,6)",
+     "allowed_types": 36,
+     "status": "exhausted",
+     "nodes": 20,
+     "largest_patch": 11,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,6,5,6,5,6)",
+     "allowed_types": 35,
+     "status": "exhausted",
+     "nodes": 520,
+     "largest_patch": 33,
+     "complete_radius": 2,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,6,5,6,5,7)",
+     "allowed_types": 34,
+     "status": "exhausted",
+     "nodes": 154,
+     "largest_patch": 21,
+     "complete_radius": 1,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,6,6,5,6,6)",
+     "allowed_types": 33,
+     "status": "exhausted",
+     "nodes": 350,
+     "largest_patch": 19,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,7,5,6,5,6)",
+     "allowed_types": 32,
+     "status": "exhausted",
+     "nodes": 20,
+     "largest_patch": 10,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,7,5,6,5,7)",
+     "allowed_types": 31,
+     "status": "exhausted",
+     "nodes": 102,
+     "largest_patch": 22,
+     "complete_radius": 1,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,6,6,7)",
+     "allowed_types": 30,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,6,7,6)",
+     "allowed_types": 29,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,6,7,7)",
+     "allowed_types": 28,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,5,7)",
+     "allowed_types": 27,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,6,6)",
+     "allowed_types": 26,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,6,7)",
+     "allowed_types": 25,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,6)",
+     "allowed_types": 24,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,6,6,6,7)",
+     "allowed_types": 23,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,6,6,7,6)",
+     "allowed_types": 22,
+     "status": "exhausted",
+     "nodes": 4,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,6,7,6,6)",
+     "allowed_types": 21,
+     "status": "exhausted",
+     "nodes": 3,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,7,6,6,6)",
+     "allowed_types": 20,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,7,6,6,7)",
+     "allowed_types": 19,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 6,6,6,6,6)",
+     "allowed_types": 18,
+     "status": "exhausted",
+     "nodes": 59,
+     "largest_patch": 11,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 6,6,6,6,7)",
+     "allowed_types": 17,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 6,6,7,6,7)",
+     "allowed_types": 16,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,5,6,6,6,6)",
+     "allowed_types": 15,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,5,6,6,6,7)",
+     "allowed_types": 14,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,5,7,5,5,7)",
+     "allowed_types": 13,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,5,7,6,6,6)",
+     "allowed_types": 12,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,5,7,6,6,7)",
+     "allowed_types": 11,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,5,6,6,6)",
+     "allowed_types": 10,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,5,6,6,7)",
+     "allowed_types": 9,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,5,7,5,7)",
+     "allowed_types": 8,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,5,7,6,6)",
+     "allowed_types": 7,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,6,6,5,7)",
+     "allowed_types": 6,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,6,6,6,6)",
+     "allowed_types": 5,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,6,6,6,7)",
+     "allowed_types": 4,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,6,6,7,5,7)",
+     "allowed_types": 3,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,7,5,7,6,6)",
+     "allowed_types": 2,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(6; 5,7,6,6,6,6)",
+     "allowed_types": 1,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 7,
+     "complete_radius": 0,
+     "seconds": 0.0
+    }
+   ],
+   "n_max": 47,
+   "types_left": 0,
+   "realisations_found": 0,
+   "no_realisation_up_to_n_max": true
+  },
+  "own_K12": {
+   "optimum": 0.10526315789473684,
+   "twelve_over_optimum": 114.0,
+   "support_types": 7,
+   "support_pairs": 25,
+   "roots": [
+    {
+     "root": "(6; 5,5,7,5,5,7)",
+     "allowed_types": 7,
+     "status": "exhausted",
+     "nodes": 5069,
+     "largest_patch": 59,
+     "complete_radius": 3,
+     "seconds": 0.2
+    },
+    {
+     "root": "(5; 5,5,6,7,7)",
+     "allowed_types": 6,
+     "status": "exhausted",
+     "nodes": 11,
+     "largest_patch": 9,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,6)",
+     "allowed_types": 5,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,7)",
+     "allowed_types": 4,
+     "status": "exhausted",
+     "nodes": 1518,
+     "largest_patch": 28,
+     "complete_radius": 1,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,7,5,5,7,7)",
+     "allowed_types": 3,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,6,5,7,7,7,7)",
+     "allowed_types": 2,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,7,5,7,5,7,7)",
+     "allowed_types": 1,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    }
+   ],
+   "n_max": 114,
+   "types_left": 0,
+   "realisations_found": 0,
+   "no_realisation_up_to_n_max": true
+  },
+  "own_K16": {
+   "optimum": 0.10526315789473684,
+   "twelve_over_optimum": 114.0,
+   "support_types": 7,
+   "support_pairs": 25,
+   "roots": [
+    {
+     "root": "(6; 5,5,7,5,5,7)",
+     "allowed_types": 7,
+     "status": "exhausted",
+     "nodes": 5069,
+     "largest_patch": 59,
+     "complete_radius": 3,
+     "seconds": 0.1
+    },
+    {
+     "root": "(5; 5,5,6,7,7)",
+     "allowed_types": 6,
+     "status": "exhausted",
+     "nodes": 11,
+     "largest_patch": 9,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,6)",
+     "allowed_types": 5,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,7)",
+     "allowed_types": 4,
+     "status": "exhausted",
+     "nodes": 1518,
+     "largest_patch": 28,
+     "complete_radius": 1,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,7,5,5,7,7)",
+     "allowed_types": 3,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,6,5,7,7,7,7)",
+     "allowed_types": 2,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,7,5,7,5,7,7)",
+     "allowed_types": 1,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    }
+   ],
+   "n_max": 114,
+   "types_left": 0,
+   "realisations_found": 0,
+   "no_realisation_up_to_n_max": true
+  },
+  "pub_K9": {
+   "optimum": 0.10101010101010106,
+   "twelve_over_optimum": 118.79999999999994,
+   "support_types": 10,
+   "support_pairs": 42,
+   "roots": [
+    {
+     "root": "(6; 5,5,7,5,5,7)",
+     "allowed_types": 10,
+     "status": "exhausted",
+     "nodes": 5202,
+     "largest_patch": 59,
+     "complete_radius": 3,
+     "seconds": 0.1
+    },
+    {
+     "root": "(7; 5,5,5,7,5,5,7)",
+     "allowed_types": 9,
+     "status": "exhausted",
+     "nodes": 307,
+     "largest_patch": 19,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,7,5,5,7,7)",
+     "allowed_types": 8,
+     "status": "exhausted",
+     "nodes": 1713,
+     "largest_patch": 32,
+     "complete_radius": 1,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,6,5,7,7,7,7)",
+     "allowed_types": 7,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,7,5,7,5,7,7)",
+     "allowed_types": 6,
+     "status": "exhausted",
+     "nodes": 4,
+     "largest_patch": 9,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,6,7,7)",
+     "allowed_types": 5,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,5,7)",
+     "allowed_types": 4,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,6)",
+     "allowed_types": 3,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,7)",
+     "allowed_types": 2,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,7,7,7,7)",
+     "allowed_types": 1,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    }
+   ],
+   "n_max": 119,
+   "types_left": 0,
+   "realisations_found": 0,
+   "no_realisation_up_to_n_max": true
+  },
+  "pub_K16": {
+   "optimum": 0.10101010101010108,
+   "twelve_over_optimum": 118.79999999999993,
+   "support_types": 10,
+   "support_pairs": 42,
+   "roots": [
+    {
+     "root": "(6; 5,5,7,5,5,7)",
+     "allowed_types": 10,
+     "status": "exhausted",
+     "nodes": 5202,
+     "largest_patch": 59,
+     "complete_radius": 3,
+     "seconds": 0.1
+    },
+    {
+     "root": "(7; 5,5,5,7,5,5,7)",
+     "allowed_types": 9,
+     "status": "exhausted",
+     "nodes": 307,
+     "largest_patch": 19,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,5,7,5,5,7,7)",
+     "allowed_types": 8,
+     "status": "exhausted",
+     "nodes": 1713,
+     "largest_patch": 32,
+     "complete_radius": 1,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,6,5,7,7,7,7)",
+     "allowed_types": 7,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 8,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(7; 5,7,5,7,5,7,7)",
+     "allowed_types": 6,
+     "status": "exhausted",
+     "nodes": 4,
+     "largest_patch": 9,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,6,7,7)",
+     "allowed_types": 5,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,5,7)",
+     "allowed_types": 4,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,6)",
+     "allowed_types": 3,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,5,7,7,7)",
+     "allowed_types": 2,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    },
+    {
+     "root": "(5; 5,7,7,7,7)",
+     "allowed_types": 1,
+     "status": "exhausted",
+     "nodes": 1,
+     "largest_patch": 6,
+     "complete_radius": 0,
+     "seconds": 0.0
+    }
+   ],
+   "n_max": 119,
+   "types_left": 0,
+   "realisations_found": 0,
+   "no_realisation_up_to_n_max": true
+  }
+ }
+}

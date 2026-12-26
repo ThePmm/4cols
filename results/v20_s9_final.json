@@ -1,0 +1,428 @@
+{
+ "referenz": "discharge.c unver\u00e4ndert",
+ "runde2": {
+  "L1": 12680,
+  "L1_tested": 24727,
+  "L1_rings": {
+   "6": 1,
+   "7": 1,
+   "8": 7,
+   "9": 22,
+   "10": 80,
+   "11": 288,
+   "12": 1153,
+   "13": 3485,
+   "14": 7643
+  },
+  "8": {
+   "closed": true,
+   "lines": 8585,
+   "count": {
+    "C": 4291,
+    "R": 338,
+    "S": 336,
+    "H": 3618
+   },
+   "max_level": 11,
+   "max_symmetries": 18,
+   "seconds_search": 109.8,
+   "cpu_seconds_search": 843.3,
+   "tasks": 457,
+   "seconds_search_all_tries": 109.8,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 4291,
+      "R": 338,
+      "S": 336,
+      "H": 3618
+     },
+     "fits": true
+    }
+   ],
+   "used": 2266,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 7.8,
+    "configurations": 2266
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 4292,
+    "seconds": 96.5
+   }
+  },
+  "5": {
+   "closed": true,
+   "lines": 67,
+   "count": {
+    "C": 32,
+    "R": 4,
+    "S": 14,
+    "H": 15
+   },
+   "max_level": 4,
+   "max_symmetries": 7,
+   "seconds_search": 1.6,
+   "cpu_seconds_search": 0.8,
+   "tasks": 4,
+   "seconds_search_all_tries": 1.6,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 32,
+      "R": 4,
+      "S": 14,
+      "H": 15
+     },
+     "fits": true
+    }
+   ],
+   "used": 8,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.0,
+    "configurations": 8
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 33,
+    "seconds": 0.4
+   }
+  },
+  "6": {
+   "closed": true,
+   "lines": 497,
+   "count": {
+    "C": 247,
+    "R": 23,
+    "S": 42,
+    "H": 183
+   },
+   "max_level": 8,
+   "max_symmetries": 14,
+   "seconds_search": 1.8,
+   "cpu_seconds_search": 1.7,
+   "tasks": 23,
+   "seconds_search_all_tries": 1.8,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 247,
+      "R": 23,
+      "S": 42,
+      "H": 183
+     },
+     "fits": true
+    }
+   ],
+   "used": 42,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.0,
+    "configurations": 42
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 248,
+    "seconds": 0.6
+   }
+  },
+  "9": {
+   "closed": true,
+   "lines": 2587,
+   "count": {
+    "C": 1292,
+    "R": 84,
+    "S": 202,
+    "H": 1007
+   },
+   "max_level": 15,
+   "max_symmetries": 13,
+   "seconds_search": 16.1,
+   "cpu_seconds_search": 101.6,
+   "tasks": 133,
+   "seconds_search_all_tries": 16.1,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 1292,
+      "R": 84,
+      "S": 202,
+      "H": 1007
+     },
+     "fits": true
+    }
+   ],
+   "used": 598,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 2.4,
+    "configurations": 598
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 1293,
+    "seconds": 41.0
+   }
+  },
+  "10": {
+   "closed": true,
+   "lines": 837,
+   "count": {
+    "C": 417,
+    "R": 3,
+    "S": 103,
+    "H": 312
+   },
+   "max_level": 15,
+   "max_symmetries": 6,
+   "seconds_search": 26.7,
+   "cpu_seconds_search": 63.3,
+   "tasks": 44,
+   "seconds_search_all_tries": 26.7,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 417,
+      "R": 3,
+      "S": 103,
+      "H": 312
+     },
+     "fits": true
+    }
+   ],
+   "used": 159,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.7,
+    "configurations": 159
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 418,
+    "seconds": 18.8
+   }
+  },
+  "11": {
+   "closed": true,
+   "lines": 173,
+   "count": {
+    "C": 85,
+    "R": 0,
+    "S": 19,
+    "H": 67
+   },
+   "max_level": 14,
+   "max_symmetries": 5,
+   "seconds_search": 37.5,
+   "cpu_seconds_search": 40.2,
+   "tasks": 9,
+   "seconds_search_all_tries": 37.5,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 85,
+      "R": 0,
+      "S": 19,
+      "H": 67
+     },
+     "fits": true
+    }
+   ],
+   "used": 46,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.2,
+    "configurations": 46
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 86,
+    "seconds": 4.2
+   }
+  },
+  "12": {
+   "closed": true,
+   "lines": 3,
+   "count": {
+    "C": 0,
+    "R": 0,
+    "S": 0,
+    "H": 1
+   },
+   "max_level": 0,
+   "max_symmetries": 0,
+   "seconds_search": 0.6,
+   "cpu_seconds_search": 0.6,
+   "tasks": 0,
+   "seconds_search_all_tries": 0.6,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 0,
+      "R": 0,
+      "S": 0,
+      "H": 1
+     },
+     "fits": true
+    }
+   ],
+   "used": 9,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.0,
+    "configurations": 9
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 1,
+    "seconds": 0.6
+   }
+  },
+  "U_prime": 2870
+ },
+ "vergleich": {
+  "U_prime": 2870,
+  "U_prime_distinct": 2870,
+  "U_2822": 2822,
+  "U_2822_distinct": 2822,
+  "common": 914,
+  "U_2822_in_L1": 2065,
+  "rings_U_prime": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 11,
+   "10": 35,
+   "11": 121,
+   "12": 405,
+   "13": 953,
+   "14": 1338
+  },
+  "rings_U_2822": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 15,
+   "10": 58,
+   "11": 184,
+   "12": 473,
+   "13": 740,
+   "14": 745,
+   "15": 439,
+   "16": 161
+  },
+  "rings_common": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 11,
+   "10": 33,
+   "11": 102,
+   "12": 239,
+   "13": 320,
+   "14": 202
+  },
+  "inner_U_prime": {
+   "4": 2,
+   "5": 4,
+   "6": 12,
+   "7": 37,
+   "8": 154,
+   "9": 618,
+   "10": 1312,
+   "11": 598,
+   "12": 122,
+   "13": 11
+  },
+  "inner_U_2822": {
+   "4": 2,
+   "5": 4,
+   "6": 15,
+   "7": 63,
+   "8": 252,
+   "9": 635,
+   "10": 877,
+   "11": 683,
+   "12": 256,
+   "13": 34,
+   "14": 1
+  },
+  "max_degree_U_prime": 11,
+  "max_degree_U_2822": 11
+ },
+ "einzelpruefung": {
+  "configurations": 2870,
+  "fastred_checked": 2870,
+  "fastred_reducible": 2870,
+  "naive_checked": 0,
+  "naive_reducible": 0,
+  "naive_agrees": 0,
+  "naive_by_ring": {},
+  "seconds_fastred": 31.3,
+  "seconds_naive": 0,
+  "max_seconds_naive": 0
+ },
+ "fenster": {
+  "outlets": 69,
+  "outlet_positions_in_window": true,
+  "check_bound_spoke1": true,
+  "skeleton_tests_spoke1": 56,
+  "touched_positions": [
+   1,
+   2,
+   3,
+   11,
+   12,
+   13,
+   14,
+   23,
+   24,
+   25,
+   26,
+   36,
+   37
+  ],
+  "image_positions": [
+   1,
+   2,
+   3,
+   11,
+   12,
+   13,
+   14,
+   23,
+   24,
+   25,
+   26,
+   36,
+   37
+  ],
+  "touched_in_window": true,
+  "images_in_window": true,
+  "hub_in_image": false,
+  "passed": true
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "k_ring": 12,
+ "type_oracle": {
+  "candidates": 11434,
+  "new_tests": 22,
+  "untestable": 0,
+  "types_forbidden_only_by_published": 0
+ },
+ "forbidden_types": 248,
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.3043478260869565,
+   "support_types": 7,
+   "support_pairs": 23,
+   "allowed_types": 3004,
+   "allowed_pairs": 830918,
+   "lp_seconds": 9.64,
+   "new_templates": 216,
+   "pairs_removed": 4028,
+   "new_tests": 90,
+   "support_pairs_hit": 15,
+   "oracle_seconds": 1.06
+  },
+  {
+   "round": 1,
+   "optimum": 0.2857142857142858,
+   "support_types": 4,
+   "support_pairs": 10,
+   "allowed_types": 3004,
+   "allowed_pairs": 826890,
+   "lp_seconds": 13.15,
+   "new_templates": 70,
+   "pairs_removed": 540,
+   "new_tests": 38,
+   "support_pairs_hit": 5,
+   "oracle_seconds": 0.31
+  },
+  {
+   "round": 2,
+   "optimum": 0.25561312607944736,
+   "support_types": 29,
+   "support_pairs": 120,
+   "allowed_types": 3004,
+   "allowed_pairs": 826350,
+   "lp_seconds": 16.77,
+   "new_templates": 1389,
+   "pairs_removed": 8723,
+   "new_tests": 578,
+   "support_pairs_hit": 76,
+   "oracle_seconds": 4.22
+  },
+  {
+   "round": 3,
+   "optimum": 0.19246482069904675,
+   "support_types": 55,
+   "support_pairs": 243,
+   "allowed_types": 3004,
+   "allowed_pairs": 817627,
+   "lp_seconds": 34.77,
+   "new_templates": 1054,
+   "pairs_removed": 8860,
+   "new_tests": 608,
+   "support_pairs_hit": 110,
+   "oracle_seconds": 3.57
+  },
+  {
+   "round": 4,
+   "optimum": 0.16694282575912706,
+   "support_types": 55,
+   "support_pairs": 250,
+   "allowed_types": 3004,
+   "allowed_pairs": 808767,
+   "lp_seconds": 36.37,
+   "new_templates": 254,
+   "pairs_removed": 1780,
+   "new_tests": 154,
+   "support_pairs_hit": 47,
+   "oracle_seconds": 1.0
+  },
+  {
+   "round": 5,
+   "optimum": 0.16666666666666666,
+   "support_types": 1,
+   "support_pairs": 2,
+   "allowed_types": 3004,
+   "allowed_pairs": 806987,
+   "lp_seconds": 27.66,
+   "new_templates": 0,
+   "pairs_removed": 0,
+   "new_tests": 0,
+   "support_pairs_hit": 0,
+   "oracle_seconds": 0.01
+  }
+ ],
+ "templates": 2983,
+ "soundness_checks": 5561,
+ "untestable": 0,
+ "seconds": 148.7,
+ "oracle": "fastred",
+ "published": false,
+ "final_optimum": 0.16666666666666666,
+ "final_support_types": [
+  {
+   "label": "(5; 5,5,8+,5,8+)",
+   "weight": 0.3333333333333333
+  }
+ ],
+ "final_support_y": 0.6666666666666666,
+ "final_support_pairs": [
+  {
+   "du": 5,
+   "dv": 5,
+   "U": [
+    5,
+    8,
+    5,
+    8
+   ],
+   "V": [
+    5,
+    8
+   ],
+   "weight": 0.3333333333333333,
+   "big_neighbours": 3,
+   "small_core": 5,
+   "candidates_within_bound": 2,
+   "candidates_beyond_bound": 0,
+   "smallest_ring_beyond_bound": null
+  },
+  {
+   "du": 5,
+   "dv": 5,
+   "U": [
+    8,
+    5,
+    5,
+    8
+   ],
+   "V": [
+    5,
+    5
+   ],
+   "weight": 0.3333333333333333,
+   "big_neighbours": 2,
+   "small_core": 6,
+   "candidates_within_bound": 9,
+   "candidates_beyond_bound": 0,
+   "smallest_ring_beyond_bound": null
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "rules": "discharge/v19_regeln_ring15",
+ "entries": 272,
+ "outlets": {
+  "5": {
+   "count": 12,
+   "equal": true,
+   "count_L42": 12
+  },
+  "6": {
+   "count": 24,
+   "equal": true,
+   "count_L42": 24
+  },
+  "7": {
+   "count": 480,
+   "equal": true,
+   "count_L42": 143
+  },
+  "8": {
+   "count": 86,
+   "equal": true,
+   "count_L42": 72
+  },
+  "9": {
+   "count": 84,
+   "equal": true,
+   "count_L42": 65
+  },
+  "10": {
+   "count": 84,
+   "equal": true,
+   "count_L42": 65
+  },
+  "11": {
+   "count": 84,
+   "equal": true,
+   "count_L42": 65
+  },
+  "12": {
+   "count": 84,
+   "equal": true,
+   "count_L42": 65
+  }
+ },
+ "sizes": [
+  14,
+  20,
+  30,
+  45,
+  60,
+  90,
+  130,
+  200,
+  300
+ ],
+ "configurations": {
+  "file": "../results/v19_work/s5/final/U_prime.conf",
+  "count": 6929
+ },
+ "stats": {
+  "triangulations": 225,
+  "vertices": 22225,
+  "sum_fail": 0,
+  "cartwheel_mismatch": 0,
+  "changed_by_new_rules": 264,
+  "positive": 9693,
+  "positive_L42": 9696,
+  "stirred": 108,
+  "flips": 10500,
+  "positive_checked": 9693
+ },
+ "seconds": 80.1,
+ "passed": true
+}

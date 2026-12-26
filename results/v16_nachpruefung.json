@@ -1,0 +1,28 @@
+{
+ "own": {
+  "lower_bound": "1/41",
+  "stars": 10,
+  "connected_sets": 8123,
+  "stars_with_incomplete_enumeration": 0,
+  "disks_tested": 5321,
+  "d_reducible": 0,
+  "big_types": 2,
+  "big_disks_tested": 576,
+  "big_d_reducible": 0,
+  "hits": [],
+  "distinct_disks": 1448
+ },
+ "pub": {
+  "lower_bound": "8/285",
+  "stars": 22,
+  "connected_sets": 13742,
+  "stars_with_incomplete_enumeration": 0,
+  "disks_tested": 9526,
+  "d_reducible": 0,
+  "big_types": 7,
+  "big_disks_tested": 2117,
+  "big_d_reducible": 0,
+  "hits": [],
+  "distinct_disks": 3411
+ }
+}

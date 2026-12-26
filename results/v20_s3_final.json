@@ -1,0 +1,56 @@
+{
+ "kopie_test": {
+  "grade": {
+   "5": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "6": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "7": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "8": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "9": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "10": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "11": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   },
+   "12": {
+    "original": true,
+    "kopie": true,
+    "ausgabe_gleich": true,
+    "outlets_gleich": true
+   }
+  },
+  "bestanden": true,
+  "diff": "nur '#define MAXOUTLETS 500' -> 2000"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "degrees": {
+  "5": 24,
+  "8": 6
+ },
+ "value": "1/6",
+ "runs": [
+  {
+   "label": "nur Grad 5",
+   "max_size": 8,
+   "tested": 2056,
+   "d_reducible": 0,
+   "skipped": 270,
+   "smallest": []
+  },
+  {
+   "label": "mit Grad 8",
+   "max_size": 7,
+   "tested": 10542,
+   "d_reducible": 312,
+   "skipped": 6024,
+   "smallest": [
+    [
+     "9",
+     "6",
+     "(5, 5, 5, 5, 5, 8)"
+    ],
+    [
+     "9",
+     "7",
+     "(5, 5, 5, 5, 5, 5, 8)"
+    ],
+    [
+     "10",
+     "7",
+     "(5, 5, 5, 5, 5, 5, 8)"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "rules": "src/discharge/v19_regeln_ring15",
+ "new_entries": 185,
+ "without_invert": [
+  90
+ ],
+ "not_symmetric_without_invert": [],
+ "symmetric_with_invert": [],
+ "overlap_with_mirror": [
+  187,
+  271
+ ],
+ "sides_missing": [],
+ "passed": true
+}

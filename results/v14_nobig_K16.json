@@ -1,0 +1,54 @@
+{
+ "k_ring": 16,
+ "type_oracle": {
+  "candidates": 7101,
+  "new_tests": 0,
+  "types_removed": 0
+ },
+ "big_upfront": {},
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.16666666666666666,
+   "support_small_types": 1,
+   "support_pairs": 2,
+   "support_big_types": 0,
+   "y_total": 0.6666666666666666,
+   "lp_seconds": 0.1,
+   "twin_classes": 490,
+   "aggregated_pair_columns": 696,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 0,
+   "oracle_seconds": 0.0
+  }
+ ],
+ "final_optimum": 0.16666666666666666,
+ "allowed": {
+  "small_types": 3004,
+  "pairs": 812290,
+  "big_types": {}
+ },
+ "pair_templates": 893,
+ "big_templates": 0,
+ "soundness_checks_pairs": 1108,
+ "soundness_checks_big": 0,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,8+,5,8+)",
+    "weight": 0.3333333333333333
+   }
+  ],
+  "y": {
+   "5|5,5": 0.6666666666666666
+  },
+  "pairs": 2,
+  "big_types": []
+ },
+ "seconds": 0.3,
+ "variant": "nobig"
+}

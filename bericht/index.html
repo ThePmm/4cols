@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suche nach einem neuen Beweis des Vierfarbensatzes</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #ffffff;
+    --ink: #191919;
+    --ink-2: #5c5c5c;
+    --rule: #e2e2e2;
+    --wash: #f5f7fa;
+    --blue: #257de0;
+    --yellow: #f2a600;
+    --aqua: #00b894;
+    --red: #ec4647;
+    --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+  }
+  .karte { display: block; width: 100%; height: clamp(150px, 24vw, 300px); object-fit: cover; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  .spalte { max-width: 43rem; }
+  header.kopf { padding: 44px 0 8px; }
+  h1 {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: clamp(2rem, 4.6vw, 3.3rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+    max-width: 17em;
+  }
+  .lead { font-size: 1.28rem; line-height: 1.5; margin: 0 0 14px; max-width: 36rem; }
+  .meta { font-family: var(--sans); font-size: 0.86rem; color: var(--ink-2); margin: 0; max-width: 40rem; }
+  nav.inhalt { font-family: var(--sans); font-size: 0.92rem; margin: 30px 0 0; padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  nav.inhalt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+  a { color: #1757ac; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 2px; }
+  nav.inhalt a { text-decoration: none; }
+  nav.inhalt a:hover { text-decoration: underline; }
+  section { padding: 54px 0 0; }
+  h2 { font-family: var(--sans); font-weight: 700; font-size: 1.7rem; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 18px; }
+  h3 { font-family: var(--sans); font-weight: 600; font-size: 1.22rem; line-height: 1.3; margin: 0 0 14px; display: flex; align-items: baseline; gap: 12px; }
+  h3 .nr { flex: none; font-size: 0.82rem; font-weight: 700; color: #fff; background: var(--ink); padding: 3px 8px 2px; border-radius: 3px; position: relative; top: -2px; }
+  h4 { font-family: var(--sans); font-weight: 600; font-size: 1rem; margin: 26px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 16px; padding-left: 1.3em; }
+  li { margin-bottom: 7px; }
+  code { font-family: var(--mono); font-size: 0.86em; background: var(--wash); padding: 1px 5px; border-radius: 3px; }
+  sup { line-height: 0; }
+  .teil { font-family: var(--sans); font-weight: 700; font-size: 1.7rem; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .teil + p { color: var(--ink-2); }
+  article.versuch { padding: 34px 0 6px; border-top: 1px solid var(--rule); margin-top: 30px; }
+  dl.steckbrief { display: grid; grid-template-columns: 6.2rem 1fr; gap: 4px 20px; margin: 0 0 18px; max-width: 49rem; }
+  dl.steckbrief dt { font-family: var(--sans); font-weight: 600; font-size: 0.9rem; color: var(--ink-2); padding-top: 4px; }
+  dl.steckbrief dd { margin: 0 0 10px; }
+  dl.steckbrief dd > :last-child { margin-bottom: 0; }
+  @media (max-width: 640px) { dl.steckbrief { grid-template-columns: 1fr; } dl.steckbrief dt { padding-top: 8px; } }
+  figure { margin: 26px 0 30px; }
+  figure img { display: block; max-width: 100%; height: auto; }
+  figure.schmal img { max-width: min(100%, 760px); }
+  figure.mittel img { max-width: min(100%, 900px); }
+  figcaption { font-family: var(--sans); font-size: 0.86rem; line-height: 1.45; color: var(--ink-2); margin-top: 10px; max-width: 46rem; }
+  .tabelle { overflow-x: auto; margin: 6px 0 22px; }
+  table { border-collapse: collapse; font-family: var(--sans); font-size: 0.9rem; line-height: 1.4; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 600; color: var(--ink-2); border-bottom: 1px solid var(--ink); white-space: nowrap; }
+  td.z, th.z { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.nr { font-weight: 700; white-space: nowrap; }
+  .befund { background: var(--wash); border-left: 4px solid var(--blue); padding: 20px 24px 6px; margin: 8px 0 26px; max-width: 49rem; }
+  .befund h4 { margin-top: 0; }
+  .formel { font-family: var(--sans); font-size: 1.05rem; margin: 4px 0 16px; padding-left: 1.3em; }
+  footer { margin-top: 70px; padding: 26px 0 60px; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 0.86rem; color: var(--ink-2); }
+</style>
+</head>
+<body>
+
+<img class="karte" src="../figures/hero_karte.svg" alt="Zufällige Landkarte mit 150 Ländern, gefärbt mit vier Farben. Benachbarte Länder tragen verschiedene Farben.">
+
+<div class="wrap">
+
+<header class="kopf">
+  <h1>Suche nach einem neuen Beweis des Vierfarbensatzes</h1>
+  <p class="lead">Aus der Suche entstand eine rechnergestützte Beweisvariante in der Tradition von Robertson, Sanders, Seymour, Thomas und Steinberger. Der Bericht zeigt zwanzig Versuche. Der <a href="#nachtrag">Nachtrag zu V21 bis V23</a> führt von den offenen Fällen zur geprüften Zählschranke.</p>
+  <p class="spalte"><strong>Zur Entstehung.</strong> Ich habe 4cols gemeinsam mit den KI-Modellen Claude Opus 5.6 (Anthropic) und OpenAI Codex (auf Basis von GPT-6) entwickelt. Die Modelle haben wesentliche Teile der mathematischen Argumentation erarbeitet, Programme geschrieben und getestet, Rechnungen ausgeführt und Texte verfasst.</p>
+  <p class="meta">Die Rechnungen und den Text der Grundfassung vom 24. Dezember 2026 erstellten laut Projektprotokoll Claude (zunächst Fable 5.2, später Opus 5.6) und zehn weitere KI-Agenten. Der Nachtrag vom 26. Dezember entstand mit Codex. Eine externe Begutachtung steht aus. Die Karte oben hat 150 Länder und 390 Grenzen.</p>
+  <p class="spalte"><a href="../visualisierung/index.html">Sechserring und Atlas ausprobieren</a> · <a href="../beweis/index.html">Beweis lesen</a> · <a href="../beweis/Vierfarbenbeweis.pdf">PDF</a></p>
+  <nav class="inhalt" aria-label="Inhalt">
+    <ul>
+      <li><a href="#kurz">Ergebnis in Kürze</a></li>
+      <li><a href="#stand">Stand der Forschung</a></li>
+      <li><a href="#sprache">Begriffe</a></li>
+      <li><a href="#teil1">Reduktion und Unvermeidbarkeit</a></li>
+      <li><a href="#teil2">Der Rand als Zustand</a></li>
+      <li><a href="#teil3">Zählen</a></li>
+      <li><a href="#teil4">Bausteine eines Rechnerbeweises</a></li>
+      <li><a href="#teil5">Eine eigene unvermeidbare Menge</a></li>
+      <li><a href="#fazit">Was ein Beweis leisten müsste</a></li>
+      <li><a href="#nachtrag">V21 bis V23</a></li>
+      <li><a href="#repro">Reproduktion und Grenzen</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="kurz">
+  <h2>Ergebnis in Kürze</h2>
+  <div class="spalte">
+    <ol>
+      <li><strong>Die Versuche V1 bis V16 ergeben keinen Beweis.</strong> Jeder dieser Versuche ersetzt die ebenen Graphen durch eine grössere Klasse von Objekten, die sich leichter beschreiben lässt. In jeder dieser Klassen gibt es Pseudo-Gegenbeispiele. Das sind Objekte, die alle geprüften Bedingungen erfüllen und trotzdem nicht färbbar wären.</li>
+      <li><strong>Alle Versuche scheitern am selben Schritt.</strong> Wird ein Dreieck aussen angesetzt, bleibt jede geprüfte Eigenschaft erhalten. Wird eine Ecke geschlossen, kann sie verloren gehen.</li>
+      <li><strong>Der auffälligste Befund ist eine Ungleichung, die den Satz verschärfen würde.</strong> In allen Rechnungen setzt sich mindestens der Anteil 2<sup>3−d</sup> der 4-Färbungen von T − v auf einen Knoten v vom Grad d fort. Für d = 3 und d = 4 ist das beweisbar. Für d = 5 ist es eine Vermutung, die Dvořák und Lidický 2022 veröffentlicht haben. Die Form für beliebigen Grad wurde in der Literatur nicht gefunden.</li>
+      <li><strong>Mehrere bekannte Resultate entstanden als Nebenprodukt aus eigenem Code.</strong> Dazu gehören die Reduzierbarkeit des Birkhoff-Diamanten, der Fritsch-Graph als kleinstes Gegenbeispiel zu Kempes Verfahren, die Sätze von Wernicke und Franklin als Lösungen eines linearen Programms und die 12 und 208 Extremstrahlen des Kempe-Kegels.</li>
+      <li><strong>Die Forschung hat 2026 selbst einen neuen Beweis geliefert.</strong> Laut Recherche erschien im März 2026 ein weiterer computergestützter Beweis mit 8202 Konfigurationen. Ein Beweis ohne Computer ist nicht bekannt.</li>
+      <li><strong>Ein LP mit Reduzierbarkeits-Orakel misst den Abstand zu einem eigenen Rechnerbeweis.</strong> Das Optimum fällt mit jeder Verfeinerung des Modells von 5/13 über 1/6 auf 2/19. Bei 0 wäre die Unvermeidbarkeit bewiesen. Das feinste gerechnete Modell erreicht diesen Wert nicht. Sein Optimum liegt zwischen 1/41 und 2/19, weil es die Umgebung von Knoten vom Grad 8 nicht kennt.</li>
+      <li><strong>Mit dem Verfahren von Robertson et al. entsteht eine zweite unvermeidbare Menge.</strong> Ein eigener Prüfer erzeugt zu den 42 Regeln von Steinberger eine Liste aus 6044 D-reduzierbaren Konfigurationen und die Fallunterscheidung dazu. Die veröffentlichten Programme bestätigen beide Teile. Das ist eine Variante des Beweises von Steinberger mit denselben Regeln.</li>
+      <li><strong>Mit 93 eigenen Regeln genügen Konfigurationen mit Ring bis 15.</strong> Die Liste von Steinberger braucht Ring 16. Eine Suche über Gegenbeispiele ergänzt seine 42 Regeln um 93 weitere. Damit entsteht eine unvermeidbare Menge aus 6929 D-reduzierbaren Konfigurationen mit Ring bis 15. Die Gegenproben zu Regeln und Liste sind in <a href="#v19">V19</a> dokumentiert. Die Beweisvariante baut auf der Theorie der Originalarbeiten auf. Eine fachliche Begutachtung steht aus.</li>
+    </ol>
+  </div>
+
+  <h4>Die zwanzig Versuche</h4>
+  <div class="tabelle">
+    <table>
+      <thead>
+        <tr><th>Nr.</th><th>Ansatz</th><th>Was herauskam</th><th>Woran er scheitert</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="nr"><a href="#v1">V1</a></td><td>Kempes Verfahren von 1879 ausführen</td><td>Der Doppeltausch scheitert in rund 10 % der Fälle. Kleinste Instanz mit 9 Knoten.</td><td>Zwei Kettentausche stören einander.</td></tr>
+        <tr><td class="nr"><a href="#v2">V2</a></td><td>Alle kleinen Konfigurationen auf Reduzierbarkeit prüfen</td><td>2115 von 3210 sind D-reduzierbar.</td><td>Reduzierbar heisst nicht unvermeidbar.</td></tr>
+        <tr><td class="nr"><a href="#v5">V5</a></td><td>Discharging-Regeln per LP erzeugen</td><td>Das LP beweist die Sätze von Wernicke und Franklin.</td><td>Mit reduzierbaren Konfigurationen bleibt das Optimum bei 5/13.</td></tr>
+        <tr><td class="nr"><a href="#v6">V6</a></td><td>Discharging durch den Separator-Satz ersetzen</td><td>98 % der dicken Scheiben sind als Ganzes reduzierbar.</td><td>Nötig wäre eine Aussage über unendlich viele Scheiben.</td></tr>
+        <tr><td class="nr"><a href="#v3">V3</a></td><td>Induktive Invariante über Ringfärbungen suchen</td><td>46 minimale Mengen stehen für 33133 erreichbare.</td><td>Jeder einfache Kandidat geht beim Schliessen einer Ecke verloren.</td></tr>
+        <tr><td class="nr"><a href="#v4">V4</a></td><td>Färbungen zählen und per LP reduzieren</td><td>Literaturwerte bestätigt. Keine zusätzliche Konfiguration wird reduzierbar.</td><td>Der Kegel enthält dieselben Pseudo-Gegenbeispiele.</td></tr>
+        <tr><td class="nr"><a href="#v9">V9</a></td><td>Den Kegel der echten Zählvektoren von innen annähern</td><td>Echte Graphen nähern sich einem Pseudo-Gegenbeispiel beliebig gut an.</td><td>Für das Einfügen einer Sehne gibt es keine quantitative Schranke.</td></tr>
+        <tr><td class="nr"><a href="#v7">V7</a></td><td>Anzahl der Färbungen messen</td><td>Der fortsetzbare Anteil fällt nie unter 2<sup>3−d</sup>.</td><td>Für Grad 5 fehlt die Kontrolle der Kempe-Sackgassen.</td></tr>
+        <tr><td class="nr"><a href="#v8">V8</a></td><td>Den Befund aus V7 unabhängig prüfen und einordnen</td><td>128257 Zählvektoren ohne Verletzung. Grad 5 ist eine bekannte Vermutung.</td><td>Die Ungleichung folgt nicht aus den Kempe-Bedingungen.</td></tr>
+        <tr><td class="nr"><a href="#v10">V10</a></td><td>Die Ungleichung als Induktionsvoraussetzung testen</td><td>Der Schritt von Ring 5 auf 4 gelingt.</td><td>Ab Ring 6 erfüllen Mischungen die Voraussetzung und verletzen die Folgerung.</td></tr>
+        <tr><td class="nr"><a href="#v11">V11</a></td><td>Die Ungleichung Kante für Kante beweisen</td><td>Der erste Schritt hält die Schranke 1/2.</td><td>Jeder weitere Schritt verletzt sie, mit Verhältnissen bis 1/17.</td></tr>
+        <tr><td class="nr"><a href="#v13">V13</a></td><td>Reduzierbarkeit bis Ring 18 rechnen</td><td>Zwei benachbarte Knoten vom Grad 6 in flacher Umgebung sind D-reduzierbar.</td><td>Reduzierbare Konfigurationen sind kein Engpass. Die Unvermeidbarkeit bleibt offen.</td></tr>
+        <tr><td class="nr"><a href="#v12">V12</a></td><td>LP mit Paarmustern und Reduzierbarkeits-Orakel koppeln</td><td>Das Optimum fällt von 5/13 auf 1/6.</td><td>Das Modell kennt den genauen Grad grosser Knoten nicht.</td></tr>
+        <tr><td class="nr"><a href="#v14">V14</a></td><td>Naben vom Grad 8 bis 11 mit genauem Grad führen</td><td>Das Optimum fällt auf rund 0,151, mit veröffentlichten Listen auf 1/9.</td><td>Die Lösungen sind nur entlang einzelner Kanten konsistent.</td></tr>
+        <tr><td class="nr"><a href="#v15">V15</a></td><td>Konsistenz über ganze Sterne verlangen</td><td>Das Optimum fällt auf 2/19, mit veröffentlichten Listen auf 10/99.</td><td>Mit Orakel auf ganzen Sternen ist die Rechnung nicht konvergiert.</td></tr>
+        <tr><td class="nr"><a href="#v16">V16</a></td><td>Prüfen, ob das Stern-Modell die Null erreichen kann</td><td>Lösungen mit Nachbarn vom Grad 8 überstehen das Stern-Orakel mit dem Wert 1/41.</td><td>Das Modell kennt die Umgebung grosser Knoten nicht. Es erreicht die Null nicht.</td></tr>
+        <tr><td class="nr"><a href="#v17">V17</a></td><td>Unvermeidbarkeit nach Robertson et al. automatisch beweisen</td><td>Der Prüfer schliesst alle Nabengrade und findet eine eigene Liste aus 6044 D-reduzierbaren Konfigurationen.</td><td>Regeln und Theorie stammen aus der Literatur.</td></tr>
+        <tr><td class="nr"><a href="#v18">V18</a></td><td>Die eigene Liste mit den veröffentlichten Programmen prüfen</td><td>Beide Programme bestätigen Liste und Fallunterscheidung.</td><td>Mit denselben Regeln ist Ring 16 nötig. Eine kleinere Ringschranke braucht neue Regeln.</td></tr>
+        <tr><td class="nr"><a href="#v19">V19</a></td><td>Eigene Regeln für eine Menge mit Ring bis 15 suchen</td><td>Mit 93 zusätzlichen Regeln schliessen alle Nabengrade. Die Liste hat 6929 D-reduzierbare Konfigurationen mit Ring bis 15.</td><td>Keine neue Beweisidee. Theorie aus der Literatur, keine Prüfung durch Fachleute.</td></tr>
+        <tr><td class="nr"><a href="#v20">V20</a></td><td>Dieselbe Suche für Ring bis 14</td><td>Alle Nabengrade ausser 7 schliessen mit 279 zusätzlichen Regeln.</td><td>Beim Nabengrad 7 überlasten die Regeln gemeinsame Nachbarn. Keine unvermeidbare Menge.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="stand">
+  <h2>Stand der Forschung</h2>
+  <div class="spalte">
+    <p>Der Vierfarbensatz sagt, dass sich jede Landkarte mit vier Farben so färben lässt, dass benachbarte Länder verschiedene Farben tragen. Die hier betrachteten Beweise verwenden zwei Schritte. Sie schliessen bestimmte Konfigurationen in einem kleinsten Gegenbeispiel aus und zeigen, dass ein solches Gegenbeispiel eine davon enthalten müsste. Die grossen Fallunterscheidungen erfolgen am Computer.</p>
+  </div>
+  <div class="tabelle">
+    <table>
+      <thead><tr><th>Beweis</th><th class="z">Konfigurationen</th><th class="z">Regeln</th><th>Anmerkung</th></tr></thead>
+      <tbody>
+        <tr><td>Appel und Haken, 1976</td><td class="z">rund 1480</td><td class="z">487</td><td>Die Angaben zur Grösse der Menge schwanken zwischen 1476 und 1482.</td></tr>
+        <tr><td>Robertson, Sanders, Seymour, Thomas, 1997</td><td class="z">633</td><td class="z">32</td><td>Ring bis 14</td></tr>
+        <tr><td>Gonthier und Werner, 2005</td><td class="z">–</td><td class="z">–</td><td>Formalisierung in Coq</td></tr>
+        <tr><td>Steinberger, 2010</td><td class="z">2822</td><td class="z">42</td><td>nur D-reduzierbare Konfigurationen, Ring bis 16</td></tr>
+        <tr><td>Inoue, Kawarabayashi, Miyashita, Mohar, Thomassen, Thorup, 2026</td><td class="z">8202</td><td class="z">84</td><td>nur D-reduzierbare, Ring bis 18, Regeln mit Spiegelbildern gezählt</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="spalte">
+    <p>In einer <a href="https://arxiv.org/abs/2610.39753">Folgearbeit vom Oktober 2026</a> geben Inoue und Koautoren für die Berechnung einer Vierfärbung lineare Laufzeit an. Die Beschleunigung betrifft die Ausführung der Kempe-Änderungen.</p>
+    <p>Ein möglicher Weg zu einem Beweis ohne Computer führt über die Vermutung von Kronheimer und Mrowka. Sie setzt die Dimension einer Instanton-Homologie mit der Anzahl der Tait-Färbungen gleich. Die Recherche fand bis Dezember 2026 keinen anerkannten Beweis dieser Vermutung.</p>
+    <p>Drei der eigenen Ansätze haben Vorläufer. Cohen und Miller rechneten schon 1987 mit Fortsetzungszahlen statt mit Mengen. Dvořák und Lidický beschrieben 2022 die Kegel dieser Zählvektoren. Discharging-Regeln per LP gibt es für verwandte Färbungsprobleme. Der Bericht behauptet deshalb an keiner Stelle Neuheit. Wo die Recherche nichts fand, steht das als «nicht gefunden».</p>
+    <p>Die Angaben stammen aus einer Web-Recherche zweier Sub-Agenten. Quellen und der Grad der Prüfung stehen in <a href="../notes/literatur.md">notes/literatur.md</a>.</p>
+  </div>
+</section>
+
+<section id="sprache">
+  <h2>Begriffe</h2>
+  <div class="spalte">
+    <p>Alle Versuche benutzen dieselbe Beschreibung. Statt einer Landkarte wird der Graph betrachtet, dessen Knoten die Länder sind. Es genügt, Triangulierungen zu färben, also ebene Graphen, in denen jede Fläche ein Dreieck ist.</p>
+    <ul>
+      <li>Eine <strong>Fast-Triangulierung</strong> ist ein ebener Graph, dessen Aussenfläche von einem Kreis berandet wird und dessen innere Flächen Dreiecke sind. Der Kreis heisst <strong>Ring</strong>, seine Länge ist k.</li>
+      <li>Ein <strong>Ringtyp</strong> ist eine Färbung des Rings mit vier Farben, wobei Umbenennen der Farben nicht zählt. Für k = 4 bis 9 gibt es 4, 10, 31, 91, 274 und 820 Typen.</li>
+      <li>Die <strong>Fortsetzungsmenge</strong> Φ(G) enthält die Ringtypen, die sich zu einer Färbung von G fortsetzen lassen. Der <strong>Zählvektor</strong> N<sub>G</sub> gibt zu jedem Typ die Anzahl der Fortsetzungen an.</li>
+      <li>Jede Fast-Triangulierung entsteht aus einem Dreieck durch zwei Schritte. Der <strong>E-Schritt</strong> setzt ein Dreieck mit neuem Ringknoten an. Der <strong>C-Schritt</strong> schliesst eine Ecke und macht ihren Knoten zu einem inneren Knoten.</li>
+      <li>Jede Menge Φ(G) ist <strong>Kempe-konsistent</strong>. Das heisst, sie ist unter den Umfärbungen abgeschlossen, die Kempe-Ketten erlauben.</li>
+      <li>Ein <strong>Pseudo-Gegenbeispiel</strong> ist eine Kempe-konsistente Menge, die zur Fortsetzungsmenge eines echten Graphen disjunkt ist. Gäbe es einen Graphen mit dieser Menge, wäre der Satz falsch.</li>
+      <li>Eine Konfiguration heisst <strong>D-reduzierbar</strong>, wenn keine nichtleere Kempe-konsistente Menge ihre Fortsetzungsmenge vermeidet. Sie kann dann in keinem kleinsten Gegenbeispiel vorkommen.</li>
+    </ul>
+    <p>In dieser Sprache lautet der Satz so: Vom Dreieck aus entsteht durch E- und C-Schritte nie die leere Menge.</p>
+  </div>
+  <figure class="mittel">
+    <img src="../figures/v0_operatoren.svg" alt="Drei Zeichnungen. Links ein Fünfeck mit einem inneren Knoten. In der Mitte ist aussen ein Dreieck mit einem neuen Ringknoten angesetzt. Rechts ist eine Ecke durch eine neue Kante geschlossen, ihr Knoten liegt jetzt innen.">
+    <figcaption>Die beiden Schritte, aus denen jede Fast-Triangulierung entsteht. Die Bibliothek <code>src/ringlib.py</code> rechnet beide Schritte direkt auf Fortsetzungsmengen und Zählvektoren, ohne den Graphen zu kennen. 300 Zufallsgraphen bestätigen die Tabellen gegen Brute-Force.</figcaption>
+  </figure>
+</section>
+
+<section id="teil1">
+  <p class="teil">Teil 1. Reduktion und Unvermeidbarkeit</p>
+  <p class="spalte">Diese vier Versuche folgen dem Plan der bekannten Beweise und prüfen, ob sich einer der beiden Teile abkürzen lässt.</p>
+
+  <article class="versuch" id="v1">
+    <h3><span class="nr">V1</span> Kempes Fehlschluss messen</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Kempes Beweis von 1879 entfernt einen Knoten vom Grad höchstens 5, färbt den Rest und setzt den Knoten wieder ein. Tragen fünf Nachbarn alle vier Farben, macht er zwei Kettentausche nacheinander. Der Versuch führt das Verfahren aus und zählt, wie oft es scheitert.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Bei 10000 Läufen pro Punkt scheitert der einzelne Doppeltausch in 9 bis 18 % der Fälle.</li>
+          <li>Bei 320 Knoten und Minimalgrad 5 enthalten 19.6 % der Läufe mindestens einen Fehlschlag.</li>
+          <li>Die erschöpfende Suche findet den ersten Fehlschlag bei 9 Knoten, im Fritsch-Graphen. Bei Minimalgrad 5 tritt er ab 16 Knoten auf.</li>
+          <li>Jede der 12691 gescheiterten Instanzen hat eine geprüfte 4-Färbung.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Der erste Tausch kann die Kette des zweiten verändern. Das Verfahren ist deshalb kein Beweis. Die Raten gelten nur für die zwei verwendeten Zufallsverteilungen.</dd>
+    </dl>
+    <figure>
+      <img src="../figures/v1_beispiel.svg" alt="Dreimal derselbe Graph mit 9 Knoten. Links die Färbung vor dem Tausch mit zwei hervorgehobenen Ketten. In der Mitte nach dem ersten Tausch. Rechts nach dem zweiten Tausch mit einer rot markierten Kante zwischen zwei Knoten gleicher Farbe.">
+      <figcaption>Der Fritsch-Graph ohne den Knoten v. Nach beiden Tauschen tragen v und ein Nachbar dieselbe Farbe.</figcaption>
+    </figure>
+    <figure class="mittel">
+      <img src="../figures/v1_raten.svg" alt="Zwei Liniendiagramme über der Knotenzahl von 20 bis 320. Links steigt der Anteil der Läufe mit Fehlschlag von 4 auf 20 Prozent. Rechts fällt der Anteil gescheiterter Doppeltausche von 18 auf 9 Prozent.">
+      <figcaption>Der einzelne Doppeltausch scheitert in grossen Graphen seltener. Die Läufe scheitern trotzdem häufiger, weil mehr Doppeltausche anfallen. Notiz: <a href="../notes/v1.md">notes/v1.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v2">
+    <h3><span class="nr">V2</span> Zensus kleiner Konfigurationen</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Reduktion ist die Kompression, die in den bekannten Beweisen steckt. Eine reduzierbare Konfiguration lässt sich durch etwas Kleineres ersetzen. Der Versuch zählt alle kleinen Konfigurationen auf und prüft jede.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Der Zensus umfasst 3210 Konfigurationen mit bis zu 8 Kernknoten, Graden 5 bis 8 und Ring 5 bis 10. Davon sind 2115 D-reduzierbar.</li>
+          <li>Die kleinsten haben 4 Kernknoten. Es sind der Birkhoff-Diamant und die Raute mit den Graden 5, 6, 5, 5.</li>
+          <li>74 der reduzierbaren Konfigurationen sind minimal. Sie enthalten keine kleinere reduzierbare.</li>
+          <li>Die Faustregel k − n ≤ 4 gilt ohne Ausnahme als notwendige Bedingung. Dabei ist n die Zahl der Kernknoten.</li>
+          <li>Kein Mitglied der kleinen unvermeidbaren Mengen von Wernicke und Franklin ist D-reduzierbar.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Der Zensus sagt nichts darüber, ob jede Triangulierung eine reduzierbare Konfiguration enthält. Kerne mit Schnittknoten fehlen.</dd>
+    </dl>
+    <figure class="schmal">
+      <img src="../figures/v2_heatmap.svg" alt="Raster mit Ringgrösse 5 bis 10 waagrecht und Kernknoten 1 bis 8 senkrecht. Oben links sind alle Konfigurationen reduzierbar, unten rechts keine. Eine gestrichelte Diagonale trennt die Bereiche.">
+      <figcaption>Anteil D-reduzierbarer Konfigurationen je Ringgrösse und Kerngrösse. Unterhalb der gestrichelten Linie ist keine reduzierbar.</figcaption>
+    </figure>
+    <figure>
+      <img src="../figures/v2_katalog.svg" alt="Zwölf kleine Graphen. Blaue Kernknoten tragen ihren Grad, graue Ringknoten liegen aussen.">
+      <figcaption>Die zwölf kleinsten D-reduzierbaren Konfigurationen. Oben links steht der Birkhoff-Diamant, bei dem sich 16 von 31 Ringtypen fortsetzen. Notiz: <a href="../notes/v2.md">notes/v2.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v5">
+    <h3><span class="nr">V5</span> Unvermeidbarkeit als lineares Programm</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Ein Discharging-Beweis ist ein duales Zertifikat eines linearen Programms. Der Versuch baut dieses Programm über die lokalen Typen eines Knotens (sein Grad und die Grade seiner Nachbarn) und lässt den Solver die Regeln finden.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Das Modell hat 1866 Typen. Ohne Verbote ist das Optimum 1.</li>
+          <li>Das LP beweist den Satz von Wernicke und den Satz von Franklin. Beide Optima sind 0.</li>
+          <li>Aus dem Dual folgt die Lehrbuchregel. Ein Knoten vom Grad 5 gibt den Betrag w an jeden Nachbarn vom Grad 7 oder mehr. Für Wernicke ist jedes w von 1/5 bis 1/4 zulässig, für Franklin nur 1/4.</li>
+          <li>Verbietet man alle D-reduzierbaren Fächer bis Ring 9, bleibt das Optimum bei 5/13.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die erste Nachbarschaft trägt zu wenig Information. Die Pseudo-Lösung besteht aus sieben Typen, die sich lokal widerspruchsfrei zusammensetzen. In 4200 echten Triangulierungen enthielt jede einen der bis Ring 9 verbotenen Typen.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v5_optimum.svg" alt="Balkendiagramm des LP-Optimums für sieben Stufen. Ohne Verbote 1, Wernicke 0, Franklin 0, danach 2/3, 6/11, 19/47 und 5/13.">
+      <figcaption>Ein Optimum von 0 beweist, dass die verbotenen Typen unvermeidbar sind. Alle Werte sind exakt bestimmt.</figcaption>
+    </figure>
+    <figure>
+      <img src="../figures/v5_pseudo.svg" alt="Zehn kleine Radgraphen mit Graden in den Knoten und einem Gewicht darüber.">
+      <figcaption>Die Typen mit positivem Gewicht in den Pseudo-Lösungen. Notiz: <a href="../notes/v5.md">notes/v5.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v6">
+    <h3><span class="nr">V6</span> Separator statt Discharging</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Nach dem Separator-Satz hat jede Triangulierung mit n Knoten einen Kreis der Länge höchstens √(8n), auf dessen beiden Seiten viele Knoten liegen. Liegen in einem kleinsten Gegenbeispiel auf einer Seite jedes Kreises nur wenige Knoten, ergibt das einen Widerspruch.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Bedingter Satz: Hat in einem kleinsten Gegenbeispiel jeder Kreis der Länge k auf einer Seite höchstens g(k) Knoten, und gilt g(k) &lt; k²/24 − k für grosse k, dann ist das Gegenbeispiel beschränkt. Mit g(k) = k wären es höchstens 288 Knoten.</li>
+          <li>Experiment mit 14717 Scheiben aus Zufallstriangulierungen: Keine der 6891 dünnen Scheiben (k − n ≥ 5) ist als Ganzes D-reduzierbar. Von den 2210 dicken Scheiben (k − n ≤ 1) sind es 2165.</li>
+          <li>41 der 45 Ausnahmen haben einen Kernknoten mit fünf oder sechs Ringnachbarn. 44 enthalten eine reduzierbare Teilscheibe.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die Voraussetzung ist eine Reduzierbarkeitsaussage für unendlich viele Scheiben. Die bekannten Beweise vermeiden genau das. Der Separator-Satz liefert ausserdem Kreise ab Länge 49, und dieser Bereich ist nicht rechenbar.</dd>
+    </dl>
+    <figure class="schmal">
+      <img src="../figures/v6_scheiben.svg" alt="Raster mit Ringgrösse 6 bis 11 waagrecht und Kernknoten 2 bis 12 senkrecht. Unten sind die Zellen hell mit Wert 0, oben dunkel mit Werten nahe 1. Der Übergang verläuft diagonal.">
+      <figcaption>Anteil der Scheiben, die als Ganzes D-reduzierbar sind. Der Übergang liegt für jede Ringgrösse an derselben Stelle. Notiz: <a href="../notes/v6.md">notes/v6.md</a>.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="teil2">
+  <p class="teil">Teil 2. Der Rand als Zustand</p>
+  <p class="spalte">Diese drei Versuche vergessen den Graphen und behalten nur, was er am Ring zulässt. Das ist die stärkste Kompression, die das Problem erlaubt.</p>
+
+  <article class="versuch" id="v3">
+    <h3><span class="nr">V3</span> Der Satz als Suche nach einer Invariante</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Der Zustand ist die Fortsetzungsmenge. Ein Beweis wäre eine Familie von Mengen, die das Dreieck enthält, unter E- und C-Schritten abgeschlossen ist und die leere Menge nicht enthält. Beide Schritte sind monoton. Deshalb genügt es, die kleinsten erreichbaren Mengen zu verfolgen.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Mit Ring bis 7 gibt es 33133 erreichbare Mengen und 46 minimale. Die leere Menge wird nie erreicht.</li>
+          <li>Für Ring 4 bis 7 gibt es 2, 3, 14 und 56 minimale Mengen. Diese Zahlen ändern sich nicht mehr, wenn grössere Zwischenringe erlaubt sind.</li>
+          <li>Es gibt 1, 3 und 354 Pseudo-Gegenbeispiele für Ring 4, 5 und 6.</li>
+          <li>Fünf einfache Kandidaten für eine Invariante wurden getestet. Keiner wird durch einen E-Schritt verletzt. Alle scheitern am C-Schritt.</li>
+          <li>Die kleinste minimale Menge gehört für jeden Ring zum triangulierten k-Eck ohne innere Knoten. Sie umfasst 3 · 2<sup>k</sup> Ringfärbungen. Das ist die Schranke, die Albertson und Wilf 1973 vermutet haben.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Eine Beschreibung der minimalen Mengen für alle Ringgrössen fehlt. Ihre Zahl wächst schnell, für Ring 8 und 9 sind es mindestens 768 und 14139.</dd>
+    </dl>
+    <figure>
+      <img src="../figures/v3_wachstum.svg" alt="Zwei Liniendiagramme mit logarithmischer Achse. Links wächst die Zahl aller erreichbaren Mengen bis über eine Million. Rechts bleibt die Zahl der minimalen Mengen unter 20000.">
+      <figcaption>Alle erreichbaren Mengen gegen die minimalen. K ist der grösste Ring, der beim Aufbau erlaubt ist.</figcaption>
+    </figure>
+    <figure>
+      <img src="../figures/v3_zeugen_k4_k5.svg" alt="Fünf kleine Graphen. Ein Viereck mit Sehne, ein Viereck mit Mittelknoten, ein Fünfeck mit zwei Sehnen, ein Fünfeck mit Mittelknoten und ein Fünfeck mit einem Knoten, der vier Ringknoten berührt.">
+      <figcaption>Die zwei minimalen Mengen des 4-Rings und die drei des 5-Rings, jeweils mit dem kleinsten Graphen, der sie erzeugt.</figcaption>
+    </figure>
+    <figure>
+      <img src="../figures/v3_klassen.svg" alt="Drei Balkendiagramme für Ring 4, 5 und 6. Sie zeigen, wie viele Kempe-konsistente Mengen von einem Graphen realisiert sind und wie viele Pseudo-Gegenbeispiele sind.">
+      <figcaption>Kempe-Konsistenz allein trennt echte Graphen nicht von Pseudo-Gegenbeispielen. Notiz: <a href="../notes/v3.md">notes/v3.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v4">
+    <h3><span class="nr">V4</span> Zählen am Ring und Reduzierbarkeit per LP</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Statt der Menge wird der Zählvektor betrachtet. Kempe-Tausch ist eine Bijektion zwischen Färbungen. Daraus entstehen lineare Gleichungen, und ein LP entscheidet, ob ein Zählvektor mit einer Konfiguration verträglich ist. Der Ansatz geht auf Cohen und Miller (1987) zurück.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Der Kempe-Kegel hat 4, 12 und 208 Extremstrahlen für Ring 4, 5 und 6. Die Werte 12 und 208 stimmen mit Dvořák und Lidický überein.</li>
+          <li>Die Kempe-Gleichungen enthalten die linearen Relationen der Planarität bereits. Das ist bis Ring 9 exakt geprüft.</li>
+          <li>Im Zensus aus V2 wird keine einzige Konfiguration nur über das LP reduzierbar.</li>
+          <li>Für den Knoten vom Grad 5 hat das LP genau eine Lösung, nämlich gleiches Gewicht auf den fünf Ringtypen mit vier Farben.</li>
+          <li>Die Sätze von Birkhoff über 4-Ringe und 5-Ringe ergeben sich aus einem gemischt-ganzzahligen Programm. Für 6-Ringe überlebt ein Paar disjunkter Träger.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Zählen schliesst einige Mengen aus, die die Mengenprüfung zulässt. Für die Reduzierbarkeit kleiner Konfigurationen bringt es in diesem Zensus nichts.</dd>
+    </dl>
+    <figure class="schmal">
+      <img src="../figures/v4_pseudo_grad5.svg" alt="Zehn gefärbte Fünfecke in zwei Reihen. Die obere Reihe zeigt die fünf Typen mit vier Farben, jeder mit Gewicht ein Fünftel. Die untere Reihe zeigt die fünf Typen mit drei Farben mit Gewicht null.">
+      <figcaption>Das Pseudo-Gegenbeispiel zum Knoten vom Grad 5. Ein Graph mit diesem Zählvektor liesse sich nicht um den Knoten ergänzen.</figcaption>
+    </figure>
+    <figure class="schmal">
+      <img src="../figures/v4_stufen.svg" alt="Gestapelte Balken für Ring 5 bis 10. Jeder Balken hat einen blauen Teil für mengenbasiert reduzierbare und einen grauen Teil für nicht reduzierbare Konfigurationen. Die beiden LP-Stufen kommen nicht vor.">
+      <figcaption>Die drei Stufen der Reduzierbarkeit entscheiden für alle 3210 Konfigurationen gleich. Notiz: <a href="../notes/v4.md">notes/v4.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v9">
+    <h3><span class="nr">V9</span> Der Kegel der echten Zählvektoren von innen</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>V4 beschreibt die Zählvektoren von aussen. V9 zählt echte Zählvektoren auf und fragt, ob zwischen ihnen und den Pseudo-Gegenbeispielen ein Abstand bleibt. Ein Abstand wäre eine lineare Ungleichung, die sich als Induktionsvoraussetzung eignet.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Der Kegel der echten Zählvektoren ist nicht endlich erzeugt. Seine Erzeuger am 4-Ring wandern mit der Grösse der Graphen, von (10, 11, 0, 1) nach (42, 43, 0, 1).</li>
+          <li>Sie nähern sich dem Pseudo-Gegenbeispiel des 4-Rings, in dem zwei gegenüberliegende Ringknoten immer dieselbe Farbe tragen.</li>
+          <li>Die zugehörige Familie sind Doppelpyramiden. Fügt man die Sehne zwischen den Polen ein, überlebt der Anteil 1 / (2<sup>m−2</sup> + 1) der Färbungen.</li>
+          <li>Fügt man stattdessen einen Knoten an allen vier Ringknoten ein, überlebt immer mindestens die Hälfte.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Für einzelne C-Schritte gibt es keine quantitative Schranke. Ein Induktionsbeweis über Zählverhältnisse muss ganze Knoten behandeln. Die Zwischenzustände tragen keine brauchbare Schranke.</dd>
+    </dl>
+    <figure class="schmal">
+      <img src="../figures/v9_familie.svg" alt="Liniendiagramm mit logarithmischer Achse. Die Linie für den zusätzlichen Knoten bleibt nahe 1. Die Linie für die zusätzliche Sehne fällt von ein halb auf unter ein Millionstel.">
+      <figcaption>Doppelpyramiden am 4-Ring. Notiz: <a href="../notes/v9.md">notes/v9.md</a>.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="teil3">
+  <p class="teil">Teil 3. Zählen</p>
+  <p class="spalte">Eine stärkere Aussage lässt sich manchmal leichter induktiv beweisen als die reine Existenz. Diese drei Versuche suchen eine solche Aussage in den Anzahlen der Färbungen.</p>
+
+  <article class="versuch" id="v7">
+    <h3><span class="nr">V7</span> Zählen statt Existenz</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Sei c(T) die Anzahl der 4-Färbungen von T bis auf Umbenennen der Farben. Der Versuch misst c(T) und den Anteil der Färbungen von T − v, die sich auf v fortsetzen. Eine untere Schranke für diesen Anteil bei Grad 5 würde den Satz induktiv ergeben.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>In 8751 Zufallstriangulierungen mit Minimalgrad 5 wächst c(T) um den Faktor 1.31 pro Knoten.</li>
+          <li>Das gilt nicht allgemein. Zwei Ikosaeder, verbunden durch einen Turm aus Tetraedern, haben Minimalgrad 5 und für jede Grösse genau c = 100.</li>
+          <li>Bei 70179 Messungen am Grad 5 ist der kleinste fortsetzbare Anteil genau 1/4.</li>
+          <li>In allen 9149 Triangulierungen mit 5 bis 12 Knoten ist der kleinste Anteil für jeden Grad d von 3 bis 11 genau 2<sup>3−d</sup>.</li>
+          <li>c(T) ist genau dann ungerade, wenn der duale Graph ungerade viele Hamiltonkreise hat.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Kempes Argument liefert für Grad 5 nur X ≤ 2Y + Z. Dabei zählen X und Y die Färbungen mit vier und mit drei Ringfarben, und Z zählt die Sackgassen, in denen beide Ketten geschlossen sind. Für die Schranke 1/4 bräuchte es X ≤ 3Y. Die naheliegende Ergänzung Z ≤ Y ist falsch.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v7_F_minimum.svg" alt="Zwei Liniendiagramme für Knoten vom Grad 5 und Grad 6. Median und Minimum des fortsetzbaren Anteils über der Knotenzahl. Gestrichelte Linien bei ein Viertel und ein Achtel werden nicht unterschritten.">
+      <figcaption>Fortsetzbarer Anteil an Knoten vom Grad 5 und 6. Die gezielte Suche erreicht bei Grad 5 den Wert 1/4 und unterschreitet ihn nie.</figcaption>
+    </figure>
+    <figure class="schmal">
+      <img src="../figures/v7_wachstum.svg" alt="Streudiagramm des Logarithmus der Färbungszahl über der Knotenzahl. Die Punkte liegen auf einer steigenden Geraden. Eine waagrechte Linie bei c gleich 100 zeigt die Turmfamilie.">
+      <figcaption>Anzahl der 4-Färbungen bei Minimalgrad 5. Die waagrechte Linie ist die Turmfamilie. Notiz: <a href="../notes/v7.md">notes/v7.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v8">
+    <h3><span class="nr">V8</span> Gegenprobe und Einordnung der Ungleichung</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>V7 stammt von einem Sub-Agenten und benutzt einen eigenen Zähler. V8 prüft den Befund mit den Operatortabellen aus <code>ringlib</code> und klärt, was davon in der Literatur steht.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Unter 128257 verschiedenen Zählvektoren mit Ring bis 8 gibt es keine Verletzung. Dasselbe gilt für 445543 zufällige C-Schritte in grossen Graphen.</li>
+          <li>Für Grad 5 ist die Ungleichung genau die Vermutung von Dvořák und Lidický. Sie haben sie für Triangulierungen bis 18 Knoten geprüft.</li>
+          <li>Für Grad 3 und Grad 4 ist die Ungleichung beweisbar.</li>
+          <li>Ein E-Schritt lässt die Kenngrösse unverändert.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die Ungleichung folgt für Grad 5 nicht aus den Kempe-Bedingungen. Das Pseudo-Gegenbeispiel aus V4 erfüllt diese Bedingungen und verletzt die Ungleichung.</dd>
+    </dl>
+    <div class="befund">
+      <h4>Die Ungleichung in einer Zeile</h4>
+      <p>Sei G eine Fast-Triangulierung mit Ring der Länge k. Unter allen 4-Färbungen von G sei E[m] die mittlere Anzahl der Farben, die auf dem Ring fehlen.</p>
+      <p class="formel">Vermutung: 2<sup>k−3</sup> · E[m] ≥ 1</p>
+      <p>Gleichwertig ist c(T) ≥ 2<sup>3−d</sup> · c(T − v) für jede Triangulierung T und jeden Knoten v vom Grad d. Bewiesen sind drei Dinge.</p>
+      <ul>
+        <li>Für k = 3 gilt Gleichheit, weil der Ring immer drei Farben trägt.</li>
+        <li>Für k = 4 folgt die Ungleichung aus der planaren Relation N(0101) + N(0123) = N(0102) + N(0121).</li>
+        <li>Ein E-Schritt halbiert E[m] genau. Der neue Ringknoten hat zwei zulässige Farben. Fehlen zwei Farben, wählt er eine davon. Fehlt eine Farbe, wählt er sie mit Wahrscheinlichkeit 1/2. Die linke Seite ändert sich also nicht.</li>
+      </ul>
+      <p>Die Vermutung sagt deshalb, dass kein C-Schritt die linke Seite unter 1 drückt. Für k = 5 würde sie den Vierfarbensatz ergeben. Notiz: <a href="../notes/v8.md">notes/v8.md</a>.</p>
+    </div>
+  </article>
+
+  <article class="versuch" id="v10">
+    <h3><span class="nr">V10</span> Die Ungleichung als Induktionsvoraussetzung</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Der E-Schritt erhält die Ungleichung. Für eine Induktion über die Zahl der Dreiecke fehlt der C-Schritt. Ein LP prüft, ob er auf der Ebene der Zählvektoren folgt: Der Vektor liegt im Kempe-Kegel und erfüllt die Ungleichung, und gefragt ist, ob sein Bild nach dem Schliessen einer Ecke sie auch erfüllt.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Für den Schritt von Ring 5 auf Ring 4 folgt die Ungleichung.</li>
+          <li>Für den Schritt von Ring 6 auf Ring 5 folgt sie nicht. Es gibt einen Vektor, der die Voraussetzung erfüllt und nach dem Schliessen nur noch Ringfärbungen mit vier Farben trägt. Dabei überleben 86 % seines Gewichts.</li>
+          <li>Bei den Schritten von Ring 7 und Ring 8 sind es 91 % und 96 %.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Ein Kegel lässt Mischungen zu. Ein Teil des Vektors erfüllt die Voraussetzung reichlich und fällt beim Schliessen weg. Der andere Teil verletzt sie und bleibt. Eine einzelne lineare Ungleichung je Ringgrösse reicht deshalb nicht. Notiz: <a href="../notes/v10.md">notes/v10.md</a>.</dd>
+    </dl>
+  </article>
+
+  <article class="versuch" id="v11">
+    <h3><span class="nr">V11</span> Die Ungleichung Kante für Kante</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Die Ungleichung aus V7 betrifft einen ganzen Knoten. Der Versuch hängt den Knoten Kante für Kante an den Ring. Kostet jede einzelne Kante höchstens die Hälfte der Färbungen, folgt die Ungleichung durch Multiplikation.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Der erste Schritt hält die Schranke 1/2 immer.</li>
+          <li>Jeder weitere Schritt verletzt sie. Die kleinsten Verhältnisse sind 1/3, 1/5, 1/9 und 1/17.</li>
+          <li>Am 8-Ring gibt es bis zu 5251 Verletzungen je Schritt. Gezählt sind 3530 Zählvektoren in allen Lagen.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die schrittweise Fassung ist falsch. Die Schranke 2<sup>3−d</sup> gilt in den Daten nur für den vollständigen Knoten. Die Werte der Form 1/(2<sup>m</sup> + 1) treten auch bei den Doppelpyramiden in V9 auf.</dd>
+    </dl>
+    <figure class="schmal">
+      <img src="../figures/v11_stufen.svg" alt="Liniendiagramm mit logarithmischer Achse. Für Ring 6, 7 und 8 fällt das kleinste Verhältnis von 1/2 beim ersten Schritt auf 1/17 beim letzten. Eine gestrichelte Linie markiert 1/2.">
+      <figcaption>Kleinstes Verhältnis der Färbungszahlen vor und nach einer zusätzlichen Kante. Notiz: <a href="../notes/v11.md">notes/v11.md</a>.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="teil4">
+  <p class="teil">Teil 4. Bausteine eines Rechnerbeweises</p>
+  <p class="spalte">Ein Ziel der Suche war eine eigene unvermeidbare Menge reduzierbarer Konfigurationen mit geprüftem Zertifikat. Diese Versuche bauen die beiden Teile dafür und messen, wie weit sie tragen.</p>
+
+  <article class="versuch" id="v13">
+    <h3><span class="nr">V13</span> Schneller Prüfer und flache Konfigurationen</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Der Prüfer in Python endet bei Ring 12. Die bekannten Beweise brauchen Ringe bis 14, 16 oder 18. Ein Sub-Agent hat den Prüfer deshalb in C neu geschrieben. Der erste Test betrifft flache Gebiete, in denen alle Knoten Grad 6 haben.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Der Prüfer braucht je Scheibe rund 8 ms bei Ring 14 und rund 0,1 s bei Ring 16.</li>
+          <li>Er reproduziert die veröffentlichten Kennzahlen von 633 Konfigurationen (Robertson, Sanders, Seymour, Thomas) und 2822 Konfigurationen (Steinberger). Von den 633 sind 249 D-reduzierbar, von den 2822 alle.</li>
+          <li>Ein Knoten vom Grad 6 mit sechs Nachbarn vom Grad 6 ist nicht D-reduzierbar. Sein Ring hat Länge 12.</li>
+          <li>Zwei benachbarte Knoten vom Grad 6 mit ihren acht Nachbarn vom Grad 6 sind D-reduzierbar. Der Kern hat 10 Knoten, der Ring Länge 14.</li>
+          <li>Alle grösseren flachen Kerne, die sich rechnen liessen, sind ebenfalls D-reduzierbar.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Reduzierbare Konfigurationen zu finden ist damit kein Engpass mehr. Offen bleibt, eine unvermeidbare Menge zusammenzustellen. 14 flache Kerne mit Ring 18 liessen sich nicht rechnen. Die Werte für Ring 17 haben keine unabhängige Gegenprobe.</dd>
+    </dl>
+    <figure>
+      <img src="../figures/v13_flach.svg" alt="Vier Ausschnitte des Dreiecksgitters mit 7, 10, 12 und 13 gefüllten Kernknoten und einem Ring offener Knoten. Der erste ist als nicht D-reduzierbar markiert, die anderen drei als D-reduzierbar.">
+      <figcaption>Die vier kleinsten flachen Kerne der Aufzählung. Notizen: <a href="../notes/v13.md">notes/v13.md</a> und <a href="../notes/fastred.md">notes/fastred.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v12">
+    <h3><span class="nr">V12</span> LP mit Paarmustern und Reduzierbarkeits-Orakel</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>V5 kennt nur den Typ einzelner Knoten. V12 führt für jede Kante zwischen zwei kleinen Knoten die Typen beider Enden als Paarmuster. Ein Orakel sucht in der Umgebung jedes Paarmusters der aktuellen Lösung nach D-reduzierbaren Scheiben und verbietet das Muster. LP und Orakel wechseln sich ab, bis die Lösung kein verbietbares Muster mehr enthält. Ein Optimum von 0 wäre ein Beweis der Unvermeidbarkeit.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Das Modell hat 3252 Typen und 903840 Paarmuster. Ein Lauf braucht höchstens sechs Runden.</li>
+          <li>Das Optimum fällt mit der Ringschranke des Orakels. Es beträgt 2/5 bei Ring 8, 2/7 bei Ring 9, rund 0,209 bei Ring 10 und rund 0,167 bei Ring 11.</li>
+          <li>Ab Ring 12 bleibt es bei 1/6. Das Optimum 0 wird nicht erreicht.</li>
+          <li>Der Wert 1/6 gehört zu einer echten Triangulierung. Sie entsteht aus dem abgestumpften Würfel mit einem zusätzlichen Knoten in jedem Achteck. Sie hat 24 Knoten vom Grad 5 und 6 Knoten vom Grad 8.</li>
+          <li>Mit den veröffentlichten Listen als zweiter Quelle für verbotene Muster ist 1/6 schon bei Ring 9 erreicht.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Das Modell fasst alle Grade ab 8 zu einer Klasse zusammen. Die reduzierbaren Konfigurationen der Würfel-Triangulierung enthalten einen Knoten vom Grad 8. Das Modell kann sie deshalb nicht verbieten. V14 hebt diese Grenze auf.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v12_ringschranke.svg" alt="Liniendiagramm des LP-Optimums gegen die Ringschranke 6 bis 16. Die Kurve mit Paar-Schnitten fällt von 24/37 auf 1/6 bei Ringschranke 12 und bleibt dort. Die Kurve ohne Paar-Schnitte endet bei 7/23.">
+      <figcaption>Optimum des LP gegen die Ringschranke des Orakels. Notiz: <a href="../notes/v12.md">notes/v12.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v14">
+    <h3><span class="nr">V14</span> Grosse Naben mit genauem Grad</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>V12 scheitert an der Sammelklasse für Grade ab 8. V14 führt für Naben vom Grad 8 bis 11 eigene Typen mit genauem Grad. Das Orakel prüft auch Scheiben, die eine solche Nabe enthalten.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Das Modell erhält 523646 Typen für grosse Naben. Die Würfel-Triangulierung aus V12 ist nicht mehr zulässig.</li>
+          <li>Mit dem eigenen Orakel fällt der Endwert bei Ringschranke 16 auf 26135/173254, das sind rund 0,151.</li>
+          <li>Mit den veröffentlichten Listen als zweiter Quelle fällt er auf 1/9.</li>
+          <li>Die Endlösungen enthalten nur Knoten vom Grad 5, 6 und 7. Lösungen, in denen jeder kleine Knoten einen grossen Nachbarn hat, erreichen ab Ringschranke 12 höchstens 3/29.</li>
+          <li>Zu keinem Endwert gehört eine echte Triangulierung. Eine Suche, die aus den Typen der Lösung einen Graphen wachsen lässt, endet nach höchstens 34 Knoten.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die Lösungen sind nur in den Häufigkeiten der Paarmuster konsistent. Um keinen ihrer Typen lässt sich die Nachbarschaft bis Abstand 2 vervollständigen. Dem Modell fehlt die Konsistenz über die Umgebung einer einzelnen Kante hinaus. V15 ergänzt sie.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v14_ringschranke.svg" alt="Liniendiagramm des Endwerts gegen die Ringschranke 9 bis 16 für vier Reihen. V12 endet bei 1/6. V14 mit eigenem Orakel fällt auf 0,1508. V14 mit veröffentlichten Listen liegt bei 1/9.">
+      <figcaption>Endwert des LP gegen die Ringschranke, im Vergleich mit V12. Notiz: <a href="../notes/v14.md">notes/v14.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v15">
+    <h3><span class="nr">V15</span> Konsistenz über ganze Sterne</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Ein Stern ist der Typ eines kleinen Knotens zusammen mit den Typen aller seiner kleinen Nachbarn. V15 verlangt, dass die Paarmuster um jeden kleinen Knoten aus einem gemeinsamen Stern stammen. Der Versuch hat drei Stufen. Stufe a koppelt je zwei aufeinanderfolgende Nachbarn über ihren gemeinsamen dritten Nachbarn. Stufe b verlangt ganze Sterne. Stufe c lässt das Orakel ganze Sterne auf reduzierbare Scheiben prüfen.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Stufe a senkt den Endwert bei Ringschranke 16 auf 2/19, für beide Quellen verbotener Scheiben.</li>
+          <li>Stufe b bleibt mit dem eigenen Orakel bei 2/19. Mit den veröffentlichten Listen fällt der Wert auf 10/99.</li>
+          <li>Für alle 24 Endzustände liegt die exakte obere Schranke höchstens 3,1 · 10<sup>−9</sup> über dem Wert.</li>
+          <li>Bei Ringschranke 11 ist die Lösung des eigenen Orakels eine echte Triangulierung mit 42 Knoten und dem Wert 1/7.</li>
+          <li>In Stufe c verbietet das Orakel die meisten Sterne der Lösungen von Stufe b, bei Ringschranke 14 und 16 alle. Auf den Typen dieser Lösungen bleibt keine Lösung mit positivem Wert.</li>
+          <li>Der Endwert von Stufe c mit allen Typen ist nicht bestimmt. Er liegt höchstens beim Wert von Stufe b. Eine untere Schranke liefert V16.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die Rechnung mit Stern-Orakel und allen Typen ist nicht konvergiert. Das LP über ausdrückliche Sterne wird ab rund 350 Typen zu langsam, und zwei Ansätze, verbotene Sterne in der kompakten Form auszuschliessen, sind gescheitert. Naben vom Grad 8 bis 11 haben weiterhin nur Paarmuster. V16 zeigt, dass das Stern-Modell deshalb den Wert 0 nicht erreicht.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v15_modellstufen_K16.svg" alt="Liniendiagramm des Endwerts für fünf Modellstufen und zwei Quellen. Die Werte fallen von 7/23 und 2/7 über 1/6 auf 2/19 und 10/99. Für die sechste Stufe mit Stern-Orakel zeigen zwei Balken den Bereich von 1/41 und 8/285 bis zum Wert der fünften Stufe.">
+      <figcaption>Endwert des LP je Modellstufe bei Ringschranke 16. Die erste Stufe entspricht dem Modell aus V5, das mit Ringschranke 9 den Wert 5/13 ergab. Die Balken rechts zeigen den Bereich, in dem der Wert mit Stern-Orakel liegt. Ihre untere Grenze stammt aus V16. Notiz: <a href="../notes/v15.md">notes/v15.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v16">
+    <h3><span class="nr">V16</span> Kann das Stern-Modell die Null erreichen?</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>V15 lässt den Wert mit Stern-Orakel offen. Jede zulässige Lösung auf einem Teil der Typen gibt eine untere Schranke für diesen Wert. V16 sucht solche Lösungen dort, wo das Modell am wenigsten weiss. Das sind Lösungen, in denen jeder kleine Knoten einen Nachbarn vom Grad 8 oder mehr hat.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Auf den Typen mit grossem Nachbarn hat Stufe b bei Ringschranke 16 den Wert 46/461 (eigenes Orakel) und 114/1711 (mit Listen).</li>
+          <li>Das Stern-Orakel verbietet 6 von 27 und 11 von 51 Sternen dieser Lösungen. Danach bleibt der Wert 1/41 und 8/285.</li>
+          <li>Die Lösungen enthalten nur geprüfte Sterne und geprüfte grosse Typen. Alle grossen Knoten haben Grad 8.</li>
+          <li>Eine Nachprüfung ohne Filter testet 5897 und 11643 Scheiben aus diesen Sternen und Naben. Keine ist D-reduzierbar.</li>
+          <li>Der Wert des Stern-Modells mit Stern-Orakel liegt damit zwischen 1/41 und 2/19 und mit Listen zwischen 8/285 und 10/99.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Das Stern-Modell erreicht die Null nicht. Das liegt nicht an der Rechenzeit, sondern an der Information über grosse Knoten. Um einen Knoten vom Grad 8 kennt das Modell nur die Klassen der Nachbarn. Reduzierbare Konfigurationen, die einen solchen Knoten und Teile seiner zweiten Nachbarschaft enthalten, sieht es nicht. Ein Modell mit dem genauen Grad 8 an jeder Stelle hätte 63344 Typen und rund 190 Millionen Paarmuster. Notiz: <a href="../notes/v16.md">notes/v16.md</a>.</dd>
+    </dl>
+  </article>
+</section>
+
+
+<section id="teil5">
+  <p class="teil">Teil 5. Eine eigene unvermeidbare Menge</p>
+  <p class="spalte">Die veröffentlichten Beweise arbeiten mit Regeln über Teilmuster und einer Fallunterscheidung über die zweite Nachbarschaft jeder Nabe. Diese beiden Versuche bauen das Verfahren nach, lassen die Fallunterscheidung von einem Programm erzeugen und prüfen das Ergebnis mit den Programmen der Originalarbeiten.</p>
+
+  <article class="versuch" id="v17">
+    <h3><span class="nr">V17</span> Automatischer Prüfer für die Unvermeidbarkeit</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Robertson, Sanders, Seymour und Thomas beweisen die Unvermeidbarkeit mit Beweisskripten, die ein Programm nur nachprüft. V17 baut einen Prüfer, der diese Fallunterscheidung selbst erzeugt. Gegeben sind Regeln und eine Liste reduzierbarer Konfigurationen. Der Prüfer zerlegt die Umgebung einer Nabe so lange in Fälle, bis in jedem Fall eine Konfiguration der Liste erscheint oder die Endladung der Nabe höchstens 0 ist.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Mit den 42 Regeln und der Liste von Steinberger schliesst der Prüfer alle Nabengrade 5 bis 11 in zusammen 156 Sekunden. Die erzeugten Skripte haben 43653 Zeilen, die veröffentlichten 165242.</li>
+          <li>Das Referenzprogramm von Robertson et al. bestätigt jedes erzeugte Skript. Ein getrenntes Prüfskript bestätigt jede Zeile.</li>
+          <li>Mit einem eigenen Orakel statt der Liste schliesst der Prüfer ebenfalls alle Grade. Das Orakel prüft 29893 Scheiben mit Ring bis 16, davon sind 13210 D-reduzierbar.</li>
+          <li>Die Fallunterscheidung benutzt 6044 dieser Konfigurationen. Diese Liste heisst U'. 2093 ihrer Einträge stehen auch in der Liste von Steinberger.</li>
+          <li>Ohne eine Regel oder ohne einen Teil der Liste bleibt in elf Negativproben jedes Mal ein echter offener Fall.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>Die Regeln stammen von Steinberger. Die Sätze über das kleinste Gegenbeispiel und über das Erscheinen von Konfigurationen sind aus der Literatur übernommen und nicht nachgerechnet. U' ist mehr als doppelt so gross wie die veröffentlichte Liste und nicht verkleinert.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v17_zeilen.svg" alt="Liniendiagramm mit logarithmischer Achse: Zeilen der Fallunterscheidung je Nabengrad 5 bis 11 für drei Reihen. Die veröffentlichten Skripte haben bis 76098 Zeilen, die selbst erzeugten bis 16767 und mit eigener Liste bis 9631.">
+      <figcaption>Länge der Fallunterscheidung je Nabengrad. Notiz: <a href="../notes/v17.md">notes/v17.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v18">
+    <h3><span class="nr">V18</span> Prüfung mit den veröffentlichten Programmen</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Zu den Originalarbeiten gehören zwei Programme. <code>discharge.c</code> prüft eine Fallunterscheidung, <code>reduce.c</code> prüft die Reduzierbarkeit jeder Konfiguration. V18 lässt beide auf der Liste U' und den Skripten aus V17 laufen. Zusätzlich fragt V18, ob dieselben Regeln mit kleineren Ringen auskommen.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li><code>discharge.c</code>, unverändert übersetzt, meldet für alle sieben Skripte der Grade 5 bis 11 «verified».</li>
+          <li><code>reduce.c</code> bestätigt alle 6044 Konfigurationen von U' als D-reduzierbar. Die Zahl der fortsetzbaren Färbungen stimmt in allen 6044 Fällen mit dem eigenen Prüfer überein.</li>
+          <li>Die veröffentlichte Fassung von <code>reduce.c</code> bricht bei Ring 16 ab, weil drei Felder zu klein sind. Die benutzte Kopie ändert nur Feldgrössen. Sie reproduziert die veröffentlichten Werte aller 2822 Konfigurationen von Steinberger.</li>
+          <li>Mit Ringschranke 15 schliessen die Grade 5, 6, 8, 9, 10 und 11. Bei Grad 7 bleibt ein Fall mit Endladung 1. In ihm ist keine Konfiguration mit Ring bis 15 D-reduzierbar, sechs mit Ring 16 sind es.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>U' und die Skripte bilden eine Variante des Beweises von Steinberger und keinen Beweis mit einer neuen Idee. Für Naben über Grad 12 gilt ein Argument auf Papier. Eine unvermeidbare Menge mit Ring bis 15 braucht andere Regeln. Fachleute haben nichts davon geprüft.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v18_ringe.svg" alt="Gruppiertes Balkendiagramm der Konfigurationen je Ringgrösse 6 bis 16 für drei Reihen: U' aus V17, Liste von Steinberger und gemeinsame Einträge. U' hat bei Ring 14 mit 1779 die meisten Einträge.">
+      <figcaption>Konfigurationen je Ringgrösse in beiden Listen. Notiz: <a href="../notes/v18.md">notes/v18.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v19">
+    <h3><span class="nr">V19</span> Eigene Regeln für Ring bis 15</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Mit den Regeln von Steinberger und Ringen bis 15 bleiben beim Nabengrad 7 genau 326 Fälle offen. In jedem ist die Endladung der Nabe positiv, und keine Konfiguration mit Ring bis 15 ist D-reduzierbar. V19 leitet aus jedem offenen Fall eine neue Regel ab, die der Nabe eine Einheit Ladung nimmt und einem Nachbarn gibt. Eine Regel wird nur behalten, wenn der Nachbar die Ladung aufnehmen kann. Danach läuft der Prüfer mit der erweiterten Regelmenge neu.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Nach fünf Durchgängen bleibt kein offener Fall. Die Regelmenge R besteht aus den 42 Regeln von Steinberger und 93 neuen Regeln. Jede neue Regel hat einen Knoten vom Grad 7 als Quelle.</li>
+          <li>Der Prüfer schliesst mit R alle Nabengrade 5 bis 11. Die Fallunterscheidung hat 25195 Zeilen und benutzt 6929 D-reduzierbare Konfigurationen mit Ring bis 15. Diese Liste heisst U''.</li>
+          <li>Für Naben vom Grad 12 bleibt die Schranke von 5 Einheiten je Nachbar gültig.</li>
+          <li><code>discharge.c</code>, unverändert übersetzt, meldet für alle acht Skripte «verified». Mit den alten Regeln oder mit einer gekürzten Liste bricht es ab.</li>
+          <li>Im historischen Lauf meldete <code>reduce.c</code> alle 6929 Konfigurationen als D-reduzierbar. Die heutige Gegenprobe nutzt wegen der Ausgabetabelle bei Ring 15 die V18-Fassung mit erweiterten Feldern. Die <a href="../notes/v19.md">Notiz zu V19</a> erläutert den Unterschied.</li>
+          <li>Die Regeldatei erfüllt die formalen Bedingungen der Originalarbeit. Die Regelmenge ist kohärent und unter Spiegelung abgeschlossen.</li>
+          <li>Eine unabhängige Rechnung an 515 Triangulierungen mit 33828 Naben prüft jeden Eintrag der Regeldatei direkt an jeder Kante. Das Referenzprogramm meldet an jeder Nabe genau dieselben Einträge. Jeder der 272 Einträge kommt dabei mindestens einmal vor.</li>
+        </ul>
+      </dd>
+      <dt>Einordnung</dt>
+      <dd>V19 verändert die Liste und die Regeln in der Beweisarchitektur von Steinberger. Die maximale Ringlänge sinkt von 16 auf 15. Die Zahl der Konfigurationen steigt von 2822 auf 6929, die der Regeln von 42 auf 135. Eine kurze Literaturrecherche genügt nicht, um wissenschaftliche Priorität festzustellen.</dd>
+      <dt>Grenze</dt>
+      <dd>V19 enthält keine neue Beweisidee. Die Sätze über das kleinste Gegenbeispiel und die Prüfprogramme sind übernommen. Für Naben über Grad 12 gilt ein Argument auf Papier. R ist mit 135 Regeln gross und nicht minimal, die Regeln stammen aus einer Suche. Für Ring bis 14 reicht R nicht (siehe <a href="#v20">V20</a>). Fachleute haben nichts davon geprüft.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v19_schleife.svg" alt="Liniendiagramm: offene Fälle beim Nabengrad 7 nach jedem Durchgang der Regelsuche. Die Zahl fällt von 326 über 74, 25, 3 und 2 auf 0.">
+      <figcaption>Offene Fälle beim Nabengrad 7 nach jedem Durchgang der Regelsuche.</figcaption>
+    </figure>
+    <figure class="mittel">
+      <img src="../figures/v19_ringe.svg" alt="Gruppiertes Balkendiagramm der Konfigurationen je Ringgrösse 10 bis 16 für drei Listen. Bei Ring 16 hat U' aus V17 646 Einträge, die Liste von Steinberger 161 und U'' aus V19 keinen.">
+      <figcaption>Konfigurationen je Ringgrösse in den drei Listen. Notiz: <a href="../notes/v19.md">notes/v19.md</a>.</figcaption>
+    </figure>
+  </article>
+
+  <article class="versuch" id="v20">
+    <h3><span class="nr">V20</span> Versuch mit Ring bis 14</h3>
+    <dl class="steckbrief">
+      <dt>Idee</dt>
+      <dd>Steinberger fand keine Menge D-reduzierbarer Konfigurationen mit Ring bis 14 und lässt offen, ob es eine gibt. V20 wendet die Regelsuche aus V19 auf diese Frage an. Als Quelle sind jetzt auch Knoten vom Grad 8 zugelassen.</dd>
+      <dt>Ergebnis</dt>
+      <dd>
+        <ul>
+          <li>Mit den Regeln von Steinberger sind bei Ring 14 genau 8427 Fälle offen, 8134 beim Nabengrad 7 und 293 beim Nabengrad 8. Bei Ring 15 waren es 326.</li>
+          <li>Mit 279 zusätzlichen Regeln schliessen die Nabengrade 5, 6 und 8 bis 12. <code>discharge.c</code> und <code>reduce.c</code>, beide unverändert, bestätigen die sieben Skripte und ihre 2870 Konfigurationen.</li>
+          <li>Der Nabengrad 7 bleibt offen. 6213 der 8134 Fälle sind ganz geschlossen.</li>
+        </ul>
+      </dd>
+      <dt>Grenze</dt>
+      <dd>V20 ergibt keine unvermeidbare Menge. Regeln, die einzeln bestehen, überlasten zusammen oft denselben Nachbarn. Von 344 weiteren Regeln bestanden nur 75 die gemeinsame Prüfung. Ausserdem brauchen die Regeln beim Nabengrad 7 1127 Outlets, und <code>discharge.c</code> fasst 500. Das Hindernis betrifft dieses Suchverfahren. Es sagt nichts darüber, ob eine Menge mit Ring bis 14 existiert.</dd>
+    </dl>
+    <figure class="mittel">
+      <img src="../figures/v20_abdeckung.svg" alt="Liniendiagramm: Zahl der geschlossenen Fälle nach Zahl der Regeln. Die Kurven steigen mit den ersten 25 Regeln steil und flachen dann unter der Gesamtzahl von 8427 ab.">
+      <figcaption>Wirkung der neuen Regeln auf die offenen Fälle bei Ring 14, Stand mit 272 Regeln. Notiz: <a href="../notes/v20.md">notes/v20.md</a>.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="fazit">
+  <h2>Was ein Beweis leisten müsste</h2>
+  <div class="spalte">
+    <p>Jeder Versuch beschreibt die ebenen Graphen durch Bedingungen, die sich lokal prüfen lassen. Die Bedingungen gelten für alle echten Graphen. Sie gelten aber auch für Pseudo-Gegenbeispiele. Ein Beweis muss diese ausschliessen. Die bekannten Beweise tun das mit Hunderten bis Tausenden reduzierbarer Konfigurationen und einem Discharging-Argument, das deren Unvermeidbarkeit zeigt.</p>
+    <p>Die Versuche zeigen vier Stellen, an denen eine neue Idee ansetzen könnte. Keine davon ist ein Beweis.</p>
+    <ul>
+      <li><strong>Die Ungleichung mit 2<sup>3−d</sup>.</strong> Sie ist quantitativ, wird in allen Daten erfüllt und bleibt unter E-Schritten erhalten. V9 zeigt, dass ein Beweis ganze Knoten behandeln muss, weil einzelne Sehnen beliebig viel vernichten können. V10 zeigt, dass die Ungleichung allein als Induktionsvoraussetzung nicht reicht. V11 zeigt, dass sie für einzelne Kanten des Knotens falsch ist. Für Grad 5 fehlt eine Kontrolle der Kempe-Sackgassen.</li>
+      <li><strong>Die minimalen Fortsetzungsmengen.</strong> Für kleine Ringe sind es wenige, und sie ändern sich nicht mehr. Die drei minimalen Mengen des 5-Rings gehören zum Fünfeck mit zwei Sehnen, zum Rad und zu einem Knoten an vier Ringknoten. Eine Beschreibung für alle Ringgrössen fehlt.</li>
+      <li><strong>Dicke Scheiben.</strong> Der Separator-Satz ersetzt die Unvermeidbarkeit durch eine Aussage über Scheiben mit vielen inneren Knoten. In der Stichprobe sind solche Scheiben fast immer reduzierbar. Ein Beweis müsste das für unendlich viele Scheiben zeigen.</li>
+      <li><strong>Das LP mit Orakel.</strong> Es sucht verbotene Konfigurationen und Discharging-Regeln gemeinsam. Jede Lösung mit positivem Optimum zeigt, welche Information dem Modell fehlt. In V12 war es der genaue Grad grosser Knoten, in V14 die Konsistenz über eine Kante hinaus. V15 führt Sterne ein und findet in ihnen reduzierbare Scheiben, die in keiner Kantenumgebung liegen. V16 zeigt, dass auch dieses Modell die Null nicht erreicht, weil ihm die Umgebung von Knoten vom Grad 8 fehlt. Die bekannten Beweise arbeiten mit der vollen zweiten Nachbarschaft für Naben bis Grad 11 und mit genauen Graden an jeder Stelle. Ein LP dieser Grösse ist hier nicht gebaut.</li>
+    </ul>
+    <p>V17 und V18 gehen den Weg der bekannten Beweise. Das Ergebnis ist eine zweite unvermeidbare Menge zu den Regeln von Steinberger mit einer neu erzeugten Fallunterscheidung. Neu sind die Liste und die Skripte. Die Regeln, die Begriffe und die Sätze über das kleinste Gegenbeispiel sind dieselben.</p>
+    <p>V19 sucht eigene Regeln. Mit 93 Ergänzungen genügen Konfigurationen mit Ring bis 15. V20 lässt bei Ring bis 14 Fälle offen. Die einzelnen Versuche zeigen, wie sich Ringlänge, Regelzahl und Aufwand der Prüfung gegenseitig beeinflussen.</p>
+    <p>Die Vorstellung, das Problem durch Kompression zu lösen, trifft die Struktur der bekannten Beweise gut. Reduzierbarkeit ist eine Ersetzungsregel, die einen Graphen verkleinert. Die Schwierigkeit liegt im zweiten Teil. Es muss gezeigt werden, dass sich jeder Graph verkleinern lässt, und dafür reicht bisher keine kleine Regelmenge.</p>
+  </div>
+</section>
+
+<section id="nachtrag">
+  <p class="teil">Nachtrag vom 26. Dezember 2026</p>
+  <h2>Von der Regelsuche zur Zählschranke</h2>
+  <article id="v21">
+    <h3>V21 · Was geschieht, wenn alle Regeln gemeinsam optimiert werden?</h3>
+    <div class="spalte">
+      <p>Die neue Suche für Ringlängen bis 14 bestimmt die Regelgewichte gemeinsam. Eine Lösung für die bekannten Fälle lässt sich immer wieder durch neue Funde widerlegen. Zu Beginn von Runde 46 sind bereits 217 190 Fälle bekannt. Nach der Rundung der Gewichte bleiben 11 453 Verletzungen.</p>
+    </div>
+    <figure>
+      <img loading="lazy" src="../figures/v21_verlauf.svg" alt="Von Runde 1 bis 46 nehmen die bekannten Fälle von 8424 auf 217190 und die Regeln mit positivem Gewicht von 67 auf 1370 zu.">
+      <figcaption>Bei Grad 7 lagen 35 der 46 abgeschlossenen Runden über 4000 neuen Funden. Die rote Linie bezeichnet die Auswahlgrenze der lokalen Suche. <a href="../notes/v21.md">Zur Auswertung von V21</a></figcaption>
+    </figure>
+  </article>
+  <article id="v22">
+    <h3>V22 · Wie viel bringen zusätzliche Bedingungen?</h3>
+    <div class="spalte">
+      <p>Teil A schliesst vier von 54 untersuchten Konfigurationen im Modell aus. Eine Korrektur der Normierung in der Gegenprobe ändert die numerischen Minima, alle Ausschlussentscheidungen bleiben gleich.</p>
+      <p>In Teil B liegt der betrachtete Knoten vom Grad 5 im Innern der Konfiguration. Für einen Ausschluss soll der Quotient aus der Färbungszahl vor und nach dem Entfernen des Knotens mindestens ¼ sein. Die Zusatzbedingungen verbessern die Untergrenze, ohne einen weiteren Fall über die Schwelle zu bringen.</p>
+    </div>
+    <figure>
+      <img loading="lazy" src="../figures/v22_schranke.svg" alt="Bei 76 von 256 Knoten steigt die Untergrenze. Mit und ohne Zusatzbedingungen erreichen dieselben 130 Knoten mindestens ein Viertel.">
+      <figcaption>Die beiden Diagramme verwenden dieselbe Reihenfolge der Knoten. <a href="../notes/v22.md">Dualitätslemma und Resultate</a> · <a href="../notes/v22_nachtrag.md">Vier Fälle mit derselben Fünfeckstruktur</a></figcaption>
+    </figure>
+  </article>
+  <article id="v23">
+    <h3>V23 · Wie viele Färbungen lassen sich direkt fortsetzen?</h3>
+    <div class="spalte">
+      <p>Der letzte Versuch kehrt zur Liste von V19 zurück. Bei einem Ring der Länge <i>k</i> weist die Zählung für jede Kempe-Klasse des Rests einen direkt fortsetzbaren Anteil von mindestens 1 / (2<sup>k−1</sup> − 1) nach. Der Beweistext verbindet diese Rechnung mit der lokalen Fallunterscheidung. Abschnitt 16 behandelt die Naben ab Grad 12 auf einem offenen Streifen.</p>
+      <p>Der vollständige Prüflauf umfasst 6 929 Kerne und 14 560 499 834 Bahnungleichungen mit nichtleerem Träger. Die stärkere Frage aus V22 bleibt offen.</p>
+    </div>
+    <figure>
+      <a href="../visualisierung/index.html"><img loading="lazy" src="../figures/v23_farbwechsel.svg" alt="Den Farbwechsel am Sechserring selbst ausprobieren."></a>
+      <figcaption><a href="../visualisierung/index.html">31 Randtypen ausprobieren und alle 6 929 Kerne ansehen</a> · <a href="../beweis/index.html">Beweisschrift</a> · <a href="../beweis/prueflauf.json">Prüfprotokoll</a></figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="repro">
+  <h2>Reproduktion und Grenzen</h2>
+  <div class="spalte">
+    <p>Die <a href="../beweis/LESEN.md">Prüfanleitung</a> beschreibt die vollständige Rechnung mit Python und C++17. Die <a href="../notes/reproduktion.md">Reproduktionsnotizen</a> nennen die weiteren Pakete und historischen Aufrufe. Vergleichsdateien aus anderen Arbeiten bezieht man <a href="../src/discharge/data/QUELLEN.md">separat</a>.</p>
+    <h4>Was geprüft ist</h4>
+    <ul>
+      <li>Die gemeinsame Bibliothek ist gegen Brute-Force getestet (<code>python3 test_ringlib.py</code>).</li>
+      <li>Jeder Versuch enthält eigene Gegenproben. Sie stehen in den Notizen.</li>
+      <li>Der Befund aus V7 ist in V8 mit einem zweiten Rechenweg bestätigt.</li>
+      <li>Die Extremstrahlen aus V4 stimmen mit zwei Literaturwerten überein.</li>
+      <li>Der schnelle Prüfer reproduziert die veröffentlichten Kennzahlen von 3455 Konfigurationen aus zwei Arbeiten. Ein zweites C-Programm ohne gemeinsamen Code bestätigt Stichproben bis Ring 16.</li>
+      <li>Die untere Schranke 1/6 aus V12 ist mit getrenntem Code nachgerechnet (<code>python3 v12_nachrechnung.py</code>).</li>
+      <li>Die Triangulierung mit 42 Knoten aus V14 und V15 ist mit getrenntem Code nachgerechnet (<code>python3 v15_nachrechnung.py</code>). Sie hat den Wert 1/7 und enthält D-reduzierbare Scheiben mit Ring 8, die in keiner Kantenumgebung liegen.</li>
+      <li>Die Liste U' und die Skripte aus V17 sind mit den veröffentlichten Programmen <code>discharge.c</code> und <code>reduce.c</code> geprüft (V18). <code>discharge.c</code> lief unverändert, <code>reduce.c</code> mit vergrösserten Feldern.</li>
+      <li>Für V19 gibt es den historischen Lauf mit den beiden Originalprogrammen und eine aktuelle Gegenprobe mit den erweiterten Feldern aus V18 (<code>python3 v19_nachpruefung.py</code>). Die Form der Regeldatei ist über die Outlet-Datei von <code>discharge.c</code> geprüft (<code>python3 v19_regelform.py</code>). Die Entladung ist an Triangulierungen mit eigenem Code nachgerechnet und mit den Outlets von <code>discharge.c</code> verglichen (<code>python3 v19_entladung.py 25 80</code>).</li>
+      <li>Für V20 sind die historischen Ergebnisse der sieben Skripte und der 2870 Konfigurationen dokumentiert. Auch dieser Aufruf verwendet heute die erweiterten Felder aus V18.</li>
+      <li>Alle Abbildungen wurden nach dem Rendern angesehen.</li>
+    </ul>
+    <h4>Was nicht geprüft ist</h4>
+    <ul>
+      <li>Fachleute haben weder die Rechnungen noch die Schlüsse gelesen.</li>
+      <li>V16 benutzt das Stern-LP und das Stern-Orakel aus V15. Die Lösungen sind mit einem zweiten Durchlauf ohne Filter nachgeprüft (<code>python3 v16_nachpruefung.py</code>).</li>
+      <li>Die Sätze der Literatur, auf denen V17 bis V20 beruhen, sind nicht nachgerechnet. Dazu gehören die Eigenschaften des kleinsten Gegenbeispiels und der Schritt vom Cartwheel zur Triangulierung.</li>
+      <li>Die Korrektheit der veröffentlichten Programme <code>discharge.c</code> und <code>reduce.c</code> ist vorausgesetzt.</li>
+      <li>Für Naben über Grad 12 beruht die Schranke in V17 und V19 auf einem Argument auf Papier.</li>
+      <li>Die Versuche V1, V2, V3, V4, V5, V7, V12, V14, V15, V17, V19 und V20 und der schnelle Prüfer stammen von Sub-Agenten. Ihre Zahlen wurden nur dort nachgerechnet, wo es oben steht.</li>
+      <li>Viele LP-Entscheidungen beruhen auf Gleitkommarechnung. Exakt abgesichert sind die Stellen, die in den Notizen so bezeichnet sind.</li>
+      <li>Die Literaturangaben stammen aus einer Websuche. Mehrere ältere Arbeiten waren nicht zugänglich.</li>
+      <li>Alle Aussagen über Graphen gelten nur für die gerechneten Grössen.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <a href="../README.de.md">Projektübersicht</a> · <a href="../README.md" lang="en">English</a> · <a href="../AENDERUNGEN.md">Änderungsnachweis</a> · <a href="../visualisierung/index.html">Interaktiver Atlas</a>
+</footer>
+
+</div>
+</body>
+</html>

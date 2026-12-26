@@ -1,0 +1,71 @@
+{
+ "discharge": {
+  "5": {
+   "exit": 0,
+   "verified": true,
+   "lines": 67,
+   "seconds": 0.3,
+   "last_output": "present verified."
+  },
+  "6": {
+   "exit": 0,
+   "verified": true,
+   "lines": 497,
+   "seconds": 0.0,
+   "last_output": "present verified."
+  },
+  "7": {
+   "exit": 0,
+   "verified": true,
+   "lines": 12687,
+   "seconds": 47.7,
+   "last_output": "present verified."
+  },
+  "8": {
+   "exit": 0,
+   "verified": true,
+   "lines": 8383,
+   "seconds": 10.4,
+   "last_output": "present verified."
+  },
+  "9": {
+   "exit": 0,
+   "verified": true,
+   "lines": 2521,
+   "seconds": 2.7,
+   "last_output": "present verified."
+  },
+  "10": {
+   "exit": 0,
+   "verified": true,
+   "lines": 855,
+   "seconds": 1.7,
+   "last_output": "present verified."
+  },
+  "11": {
+   "exit": 0,
+   "verified": true,
+   "lines": 185,
+   "seconds": 0.3,
+   "last_output": "present verified."
+  },
+  "12": {
+   "exit": 0,
+   "verified": true,
+   "lines": 3,
+   "seconds": 0.0,
+   "last_output": "present verified."
+  }
+ },
+ "reduce": {
+  "program": "steinberger_reduce.c, unver\u00e4ndert",
+  "configurations": 6929,
+  "processed": 6929,
+  "d_reducible": 6929,
+  "ring_equal": 6929,
+  "extension_count_equal": 6929,
+  "max_ring": 15,
+  "failures": [],
+  "seconds": 300.0
+ }
+}

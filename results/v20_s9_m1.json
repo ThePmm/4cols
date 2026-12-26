@@ -1,0 +1,77 @@
+{
+ "rules": "../results/v20_work/s9/rules",
+ "entries": 640,
+ "outlets": {
+  "5": {
+   "count": 12,
+   "equal": true,
+   "count_L42": 12
+  },
+  "6": {
+   "count": 24,
+   "equal": true,
+   "count_L42": 24
+  },
+  "7": {
+   "count": 1127,
+   "equal": true,
+   "count_L42": 143
+  },
+  "8": {
+   "count": 190,
+   "equal": true,
+   "count_L42": 72
+  },
+  "9": {
+   "count": 69,
+   "equal": true,
+   "count_L42": 65
+  },
+  "10": {
+   "count": 69,
+   "equal": true,
+   "count_L42": 65
+  },
+  "11": {
+   "count": 69,
+   "equal": true,
+   "count_L42": 65
+  },
+  "12": {
+   "count": 69,
+   "equal": true,
+   "count_L42": 65
+  }
+ },
+ "sizes": [
+  14,
+  20,
+  30,
+  45,
+  60,
+  90,
+  130,
+  200,
+  300
+ ],
+ "configurations": {
+  "file": "../results/v20_work/s9/final/U_prime.conf",
+  "count": 2870
+ },
+ "stats": {
+  "triangulations": 90,
+  "vertices": 8890,
+  "sum_fail": 0,
+  "cartwheel_mismatch": 0,
+  "changed_by_new_rules": 528,
+  "positive": 4053,
+  "positive_L42": 4059,
+  "stirred": 45,
+  "flips": 4375,
+  "positive_checked": 4053,
+  "positive_without_config_core": 24,
+  "positive_without_config": 24
+ },
+ "seconds": 8.7,
+ "passed": false
+}

@@ -1,0 +1,194 @@
+{
+ "seed": 20261223,
+ "rank_table": [
+  {
+   "k": 4,
+   "types": 4,
+   "partitions": 3,
+   "riordan": 3,
+   "rank": 3,
+   "rank_exact": true,
+   "codim": 1
+  },
+  {
+   "k": 5,
+   "types": 10,
+   "partitions": 6,
+   "riordan": 6,
+   "rank": 6,
+   "rank_exact": true,
+   "codim": 4
+  },
+  {
+   "k": 6,
+   "types": 31,
+   "partitions": 15,
+   "riordan": 15,
+   "rank": 15,
+   "rank_exact": true,
+   "codim": 16
+  },
+  {
+   "k": 7,
+   "types": 91,
+   "partitions": 36,
+   "riordan": 36,
+   "rank": 36,
+   "rank_exact": true,
+   "codim": 55
+  },
+  {
+   "k": 8,
+   "types": 274,
+   "partitions": 91,
+   "riordan": 91,
+   "rank": 91,
+   "rank_exact": true,
+   "codim": 183
+  },
+  {
+   "k": 9,
+   "types": 820,
+   "partitions": 232,
+   "riordan": 232,
+   "rank": 232,
+   "rank_exact": true,
+   "codim": 588
+  }
+ ],
+ "relation_k4": {
+  "relation": {
+   "0123": "-1",
+   "0101": "-1",
+   "0102": "1",
+   "0121": "1"
+  },
+  "matches_expected": true
+ },
+ "kempe_system_size": [
+  {
+   "k": 4,
+   "equations": 10,
+   "block_variables": 10
+  },
+  {
+   "k": 5,
+   "equations": 30,
+   "block_variables": 30
+  },
+  {
+   "k": 6,
+   "equations": 91,
+   "block_variables": 95
+  },
+  {
+   "k": 7,
+   "equations": 273,
+   "block_variables": 301
+  },
+  {
+   "k": 8,
+   "equations": 820,
+   "block_variables": 980
+  },
+  {
+   "k": 9,
+   "equations": 2460,
+   "block_variables": 3228
+  },
+  {
+   "k": 10,
+   "equations": 7381,
+   "block_variables": 10797
+  }
+ ],
+ "membership": [
+  {
+   "k": 4,
+   "vectors": 200,
+   "in_nc_space_exact": 200,
+   "feasible_B": 200,
+   "feasible_P": 200,
+   "max_interior_vertices": 12,
+   "max_count": "2048"
+  },
+  {
+   "k": 5,
+   "vectors": 200,
+   "in_nc_space_exact": 200,
+   "feasible_B": 200,
+   "feasible_P": 200,
+   "max_interior_vertices": 11,
+   "max_count": "384"
+  },
+  {
+   "k": 6,
+   "vectors": 200,
+   "in_nc_space_exact": 200,
+   "feasible_B": 200,
+   "feasible_P": 200,
+   "max_interior_vertices": 11,
+   "max_count": "768"
+  },
+  {
+   "k": 7,
+   "vectors": 200,
+   "in_nc_space_exact": 200,
+   "feasible_B": 200,
+   "feasible_P": 200,
+   "max_interior_vertices": 10,
+   "max_count": "128"
+  },
+  {
+   "k": 8,
+   "vectors": 200,
+   "in_nc_space_exact": 200,
+   "feasible_B": 200,
+   "feasible_P": 200,
+   "max_interior_vertices": 10,
+   "max_count": "128"
+  }
+ ],
+ "negative_controls": [
+  {
+   "k": 4,
+   "random_trials": 50,
+   "random_rejected_B": 50,
+   "perturbed_trials": 30,
+   "perturbed_rejected_B": 30,
+   "perturbed_outside_nc": 30
+  },
+  {
+   "k": 5,
+   "random_trials": 50,
+   "random_rejected_B": 50,
+   "perturbed_trials": 30,
+   "perturbed_rejected_B": 30,
+   "perturbed_outside_nc": 30
+  },
+  {
+   "k": 6,
+   "random_trials": 50,
+   "random_rejected_B": 50,
+   "perturbed_trials": 30,
+   "perturbed_rejected_B": 30,
+   "perturbed_outside_nc": 30
+  },
+  {
+   "k": 7,
+   "random_trials": 50,
+   "random_rejected_B": 50,
+   "perturbed_trials": 30,
+   "perturbed_rejected_B": 30,
+   "perturbed_outside_nc": 30
+  },
+  {
+   "k": 8,
+   "random_trials": 50,
+   "random_rejected_B": 50,
+   "perturbed_trials": 30,
+   "perturbed_rejected_B": 30,
+   "perturbed_outside_nc": 30
+  }
+ ]
+}

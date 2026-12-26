@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Vier Farben, ein Wechsel</title>
+  <desc id="desc">Beim Sechserring 010101 bleiben dem inneren Dreieck nur zwei Farben. Nach dem Wechsel von 0 auf 2 an Ecke 5 erlaubt der Rand 010121 die Füllung 2303.</desc>
+  <defs>
+    <g id="edges" fill="none" stroke="#93a2b5" stroke-width="2.2">
+      <circle cx="0" cy="0" r="134" stroke="#bdcad2" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <path d="M-116 -67 -19.34 -33.5 0 -134 46.42 -26.8 116 -67M116 67 46.42 -26.8M116 67 19.34 33.5 0 134 -46.42 26.8 -116 67M-46.42 26.8 -116 -67"/>
+      <path d="M-19.34 -33.5 -46.42 26.8 19.34 33.5" stroke="#415672"/>
+      <path d="M-116 -67 0 -134 116 -67 116 67 0 134 -116 67Z" stroke="#15243c" stroke-width="3.5"/>
+    </g>
+    <g id="triangle">
+      <path d="M-19.34 -33.5 46.42 -26.8 19.34 33.5Z" stroke-width="3"/>
+    </g>
+    <g id="zero">
+      <circle r="20" fill="#254bd1" stroke="#faf8f2" stroke-width="2"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="19" y="6.5" fill="#fff">0</text>
+    </g>
+    <g id="one">
+      <circle r="20" fill="#ffc84a" stroke="#faf8f2" stroke-width="2"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="19" y="6.5" fill="#15243c">1</text>
+    </g>
+    <g id="two">
+      <circle r="20" fill="#047b5d" stroke="#faf8f2" stroke-width="2"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="19" y="6.5" fill="#fff">2</text>
+    </g>
+    <g id="three">
+      <circle r="20" fill="#cc3a4b" stroke="#faf8f2" stroke-width="2"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="19" y="6.5" fill="#fff">3</text>
+    </g>
+    <g id="empty">
+      <circle r="17" fill="#faf8f2" stroke-width="2" stroke="#cc3a4b"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="19" y="6.5" fill="#cc3a4b">?</text>
+    </g>
+    <g id="ring">
+      <use xlink:href="#zero" x="-116" y="-67"/>
+      <use xlink:href="#one" y="-134"/>
+      <use xlink:href="#zero" x="116" y="-67"/>
+      <use xlink:href="#one" x="116" y="67"/>
+      <use xlink:href="#one" x="-116" y="67"/>
+    </g>
+  </defs>
+  <rect width="1200" height="420" rx="16" fill="#faf8f2"/>
+  <g fill="#15243c">
+    <g transform="translate(65 68)">
+      <path d="M0 -13 13 0 0 13 -13 0Z M-13 0H13" stroke="#15243c" stroke-width="2" fill="none"/>
+      <circle cy="-13" r="6" fill="#254bd1"/><circle cx="13" r="6" fill="#ffc84a"/>
+      <circle cy="13" r="6" fill="#047b5d"/><circle cx="-13" r="6" fill="#cc3a4b"/>
+    </g>
+    <text x="105" y="74" font-family="Courier New, monospace" font-weight="bold" font-size="18" letter-spacing="1.3">4COLS  /  KERN 1</text>
+    <g font-family="Georgia, serif" font-size="65" letter-spacing="-1.7">
+      <text x="46" y="177">Vier Farben,</text>
+      <text x="46" y="248" font-style="italic" fill="#254bd1">ein Wechsel.</text>
+    </g>
+    <g font-family="Arial, sans-serif" font-size="23" fill="#40526a">
+      <text x="49" y="322">Wechselt Ecke 5 von 0 auf 2,</text>
+      <text x="49" y="355">lässt sich der Kern füllen.</text>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="bold">
+    <g transform="translate(596 190)">
+      <use xlink:href="#edges"/>
+      <use xlink:href="#triangle" fill="#fce1dd" stroke="#cc3a4b"/>
+      <use xlink:href="#ring"/>
+      <circle cy="134" r="24" stroke="#15243c" stroke-width="2" fill="#faf8f2" stroke-dasharray="5 4"/>
+      <use xlink:href="#zero" y="134"/>
+      <use xlink:href="#empty" x="-19.34" y="-33.5"/>
+      <use xlink:href="#empty" x="46.42" y="-26.8"/>
+      <use xlink:href="#empty" x="19.34" y="33.5"/>
+      <circle cx="-46.42" cy="26.8" r="17" stroke="#516379" stroke-width="2" fill="#faf8f2"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" x="-46.42" y="33.3" fill="#516379">?</text>
+      <text text-anchor="middle" font-family="Arial, sans-serif" y="194" fill="#a92b3b">010101 · blockiert</text>
+    </g>
+    <g transform="translate(1007 190)">
+      <use xlink:href="#edges"/>
+      <use xlink:href="#triangle" fill="none" stroke="#15243c"/>
+      <use xlink:href="#ring"/>
+      <circle cy="134" r="24" stroke="#047b5d" stroke-width="2" fill="#faf8f2"/>
+      <use xlink:href="#two" y="134"/>
+      <use xlink:href="#two" x="-19.34" y="-33.5"/>
+      <use xlink:href="#three" x="46.42" y="-26.8"/>
+      <use xlink:href="#zero" x="19.34" y="33.5"/>
+      <use xlink:href="#three" x="-46.42" y="26.8"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" y="194" fill="#04684f">010121 · eine Füllung</text>
+    </g>
+    <g transform="translate(801 190)">
+      <path d="M-40 0 H40 M28 -11 40 0 28 11" stroke="#15243c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text text-anchor="middle" font-family="Arial, sans-serif" y="-22" font-size="16" fill="#516379" font-weight="normal">Ecke 5</text>
+    </g>
+  </g>
+</svg>

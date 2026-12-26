@@ -1,0 +1,206 @@
+{
+ "runde1": {
+  "5": {
+   "closed": true,
+   "seconds": 7.0,
+   "cpu_seconds": 16.7,
+   "tasks": 4,
+   "tested_total": 22875,
+   "reducible_total": 10842,
+   "tested_new": 0,
+   "reducible_new": 0,
+   "tree": {
+    "C": 32,
+    "R": 4,
+    "S": 14,
+    "H": 15
+   }
+  },
+  "6": {
+   "closed": true,
+   "seconds": 12.0,
+   "cpu_seconds": 37.7,
+   "tasks": 25,
+   "tested_total": 22875,
+   "reducible_total": 10842,
+   "tested_new": 0,
+   "reducible_new": 0,
+   "tree": {
+    "C": 254,
+    "R": 26,
+    "S": 42,
+    "H": 187
+   }
+  },
+  "7": {
+   "closed": false,
+   "seconds": 13.7,
+   "cpu_seconds": 52.2,
+   "tasks": 8,
+   "tested_total": 22908,
+   "reducible_total": 10855,
+   "tested_new": 33,
+   "reducible_new": 13,
+   "open": {
+    "reason": "kein Schnitt",
+    "axle": {
+     "1": [
+      5,
+      5
+     ],
+     "2": [
+      9,
+      12
+     ],
+     "3": [
+      7,
+      7
+     ],
+     "4": [
+      6,
+      6
+     ],
+     "5": [
+      7,
+      7
+     ],
+     "6": [
+      7,
+      7
+     ],
+     "7": [
+      6,
+      6
+     ],
+     "8": [
+      5,
+      5
+     ],
+     "9": [
+      9,
+      12
+     ],
+     "10": [
+      6,
+      6
+     ],
+     "11": [
+      6,
+      6
+     ],
+     "12": [
+      9,
+      12
+     ],
+     "13": [
+      6,
+      6
+     ],
+     "14": [
+      5,
+      5
+     ],
+     "17": [
+      5,
+      5
+     ],
+     "18": [
+      9,
+      12
+     ],
+     "19": [
+      5,
+      5
+     ],
+     "20": [
+      5,
+      5
+     ],
+     "21": [
+      9,
+      12
+     ],
+     "24": [
+      5,
+      5
+     ],
+     "26": [
+      5,
+      5
+     ],
+     "27": [
+      5,
+      5
+     ]
+    },
+    "forced_charge": 1,
+    "upper_bound": 1,
+    "reducible": false
+   }
+  },
+  "8": {
+   "closed": true,
+   "seconds": 151.0,
+   "cpu_seconds": 1114.5,
+   "tasks": 514,
+   "tested_total": 23567,
+   "reducible_total": 11156,
+   "tested_new": 659,
+   "reducible_new": 301,
+   "tree": {
+    "C": 5177,
+    "R": 665,
+    "S": 345,
+    "H": 4168
+   }
+  },
+  "9": {
+   "closed": true,
+   "seconds": 87.5,
+   "cpu_seconds": 527.0,
+   "tasks": 134,
+   "tested_total": 23791,
+   "reducible_total": 11249,
+   "tested_new": 224,
+   "reducible_new": 93,
+   "tree": {
+    "C": 1384,
+    "R": 134,
+    "S": 200,
+    "H": 1051
+   }
+  },
+  "10": {
+   "closed": true,
+   "seconds": 40.6,
+   "cpu_seconds": 116.3,
+   "tasks": 40,
+   "tested_total": 23820,
+   "reducible_total": 11259,
+   "tested_new": 29,
+   "reducible_new": 10,
+   "tree": {
+    "C": 419,
+    "R": 6,
+    "S": 109,
+    "H": 305
+   }
+  },
+  "11": {
+   "closed": true,
+   "seconds": 75.9,
+   "cpu_seconds": 93.9,
+   "tasks": 10,
+   "tested_total": 23820,
+   "reducible_total": 11259,
+   "tested_new": 0,
+   "reducible_new": 0,
+   "tree": {
+    "C": 91,
+    "R": 0,
+    "S": 21,
+    "H": 71
+   }
+  }
+ }
+}

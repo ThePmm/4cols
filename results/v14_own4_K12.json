@@ -1,0 +1,200 @@
+{
+ "k_ring": 12,
+ "type_oracle": {
+  "candidates": 7111,
+  "new_tests": 14,
+  "types_removed": 3
+ },
+ "big_upfront": {
+  "candidates": 108,
+  "new_tests": 61,
+  "new_templates": 19,
+  "types_removed": 320
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.16612748622094406,
+   "support_small_types": 48,
+   "support_pairs": 300,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 15.3,
+   "twin_classes": 482,
+   "aggregated_pair_columns": 674,
+   "new_pair_templates": 182,
+   "pairs_removed": 1884,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 385,
+   "oracle_seconds": 2.4
+  },
+  {
+   "round": 1,
+   "optimum": 0.16100386100386108,
+   "support_small_types": 55,
+   "support_pairs": 363,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 18.1,
+   "twin_classes": 551,
+   "aggregated_pair_columns": 906,
+   "new_pair_templates": 258,
+   "pairs_removed": 2197,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 272,
+   "oracle_seconds": 2.1
+  },
+  {
+   "round": 2,
+   "optimum": 0.15888776657582285,
+   "support_small_types": 62,
+   "support_pairs": 430,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 31.3,
+   "twin_classes": 603,
+   "aggregated_pair_columns": 1092,
+   "new_pair_templates": 180,
+   "pairs_removed": 1565,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 191,
+   "oracle_seconds": 5.4
+  },
+  {
+   "round": 3,
+   "optimum": 0.15879828326180256,
+   "support_small_types": 22,
+   "support_pairs": 130,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 44.7,
+   "twin_classes": 638,
+   "aggregated_pair_columns": 1236,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 0,
+   "oracle_seconds": 0.7
+  }
+ ],
+ "final_optimum": 0.15879828326180256,
+ "allowed": {
+  "small_types": 3004,
+  "pairs": 806730,
+  "big_types": {
+   "8": 8069,
+   "9": 28898,
+   "10": 104744,
+   "11": 381255
+  }
+ },
+ "pair_templates": 1485,
+ "big_templates": 35,
+ "soundness_checks_pairs": 1817,
+ "soundness_checks_big": 64,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,7,7,7)",
+    "weight": 0.14306151645207438
+   },
+   {
+    "label": "(7; 5,5,5,7,5,5,7)",
+    "weight": 0.11158798283261803
+   },
+   {
+    "label": "(5; 5,5,7,7,6)",
+    "weight": 0.0715307582260372
+   },
+   {
+    "label": "(5; 5,7,7,7,7)",
+    "weight": 0.0715307582260372
+   },
+   {
+    "label": "(5; 5,5,6,7,7)",
+    "weight": 0.07153075822603719
+   },
+   {
+    "label": "(7; 5,5,7,5,7,5,7)",
+    "weight": 0.06866952789699575
+   },
+   {
+    "label": "(5; 5,5,7,5,7)",
+    "weight": 0.05865522174535047
+   },
+   {
+    "label": "(6; 5,5,7,5,5,7)",
+    "weight": 0.045779685264663805
+   },
+   {
+    "label": "(5; 5,6,7,7,7)",
+    "weight": 0.04005722460658083
+   },
+   {
+    "label": "(5; 5,7,7,7,6)",
+    "weight": 0.04005722460658083
+   },
+   {
+    "label": "(7; 5,6,7,5,7,5,7)",
+    "weight": 0.04005722460658083
+   },
+   {
+    "label": "(7; 5,7,5,7,5,7,6)",
+    "weight": 0.04005722460658083
+   },
+   {
+    "label": "(7; 5,6,5,7,5,7,7)",
+    "weight": 0.031473533619456366
+   },
+   {
+    "label": "(7; 5,6,5,7,7,5,7)",
+    "weight": 0.031473533619456345
+   },
+   {
+    "label": "(7; 5,5,7,5,6,5,7)",
+    "weight": 0.02861230329041488
+   },
+   {
+    "label": "(5; 5,6,7,7,6)",
+    "weight": 0.020028612303290415
+   },
+   {
+    "label": "(5; 6,7,6,7,7)",
+    "weight": 0.020028612303290415
+   },
+   {
+    "label": "(6; 5,5,7,5,7,7)",
+    "weight": 0.020028612303290415
+   },
+   {
+    "label": "(6; 5,5,7,7,5,7)",
+    "weight": 0.020028612303290415
+   },
+   {
+    "label": "(7; 5,6,5,6,5,7,7)",
+    "weight": 0.020028612303290415
+   },
+   {
+    "label": "(7; 5,5,5,7,5,7,7)",
+    "weight": 0.002861230329041453
+   },
+   {
+    "label": "(7; 5,5,5,7,7,5,7)",
+    "weight": 0.002861230329041453
+   }
+  ],
+  "y": {},
+  "pairs": 130,
+  "big_types": []
+ },
+ "seconds": 121.8,
+ "variant": "own4"
+}

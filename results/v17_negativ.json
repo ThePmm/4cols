@@ -1,0 +1,1134 @@
+{
+ "regel_1": {
+  "name": "regel_1",
+  "removed_rule_numbers": [
+   1
+  ],
+  "degrees": {
+   "5": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       6,
+       6
+      ],
+      "2": [
+       9,
+       12
+      ],
+      "3": [
+       9,
+       12
+      ],
+      "4": [
+       9,
+       12
+      ],
+      "5": [
+       9,
+       12
+      ],
+      "6": [
+       9,
+       12
+      ],
+      "7": [
+       9,
+       12
+      ],
+      "8": [
+       9,
+       12
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       9,
+       12
+      ],
+      "11": [
+       9,
+       12
+      ]
+     },
+     "forced_charge": 10,
+     "upper_bound": 10
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 10,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 5",
+  "seconds": 0.3
+ },
+ "regel_nr17": {
+  "name": "regel_nr17",
+  "removed_rule_numbers": [
+   17
+  ],
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       8,
+       8
+      ],
+      "3": [
+       7,
+       7
+      ],
+      "4": [
+       6,
+       6
+      ],
+      "5": [
+       8,
+       8
+      ],
+      "6": [
+       7,
+       7
+      ],
+      "7": [
+       6,
+       6
+      ],
+      "8": [
+       5,
+       5
+      ],
+      "9": [
+       5,
+       5
+      ],
+      "10": [
+       6,
+       6
+      ],
+      "11": [
+       5,
+       5
+      ],
+      "12": [
+       9,
+       12
+      ],
+      "13": [
+       6,
+       6
+      ],
+      "14": [
+       5,
+       5
+      ],
+      "16": [
+       5,
+       5
+      ],
+      "17": [
+       5,
+       5
+      ],
+      "18": [
+       9,
+       12
+      ],
+      "19": [
+       5,
+       5
+      ],
+      "20": [
+       5,
+       5
+      ],
+      "21": [
+       9,
+       12
+      ],
+      "23": [
+       5,
+       5
+      ],
+      "24": [
+       6,
+       6
+      ],
+      "26": [
+       5,
+       5
+      ],
+      "27": [
+       5,
+       5
+      ],
+      "30": [
+       9,
+       12
+      ],
+      "33": [
+       5,
+       5
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 7",
+  "seconds": 2.9
+ },
+ "regel_nr53": {
+  "name": "regel_nr53",
+  "removed_rule_numbers": [
+   53
+  ],
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       5,
+       5
+      ],
+      "3": [
+       6,
+       6
+      ],
+      "4": [
+       5,
+       5
+      ],
+      "5": [
+       7,
+       7
+      ],
+      "6": [
+       9,
+       12
+      ],
+      "7": [
+       7,
+       7
+      ],
+      "8": [
+       5,
+       5
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       9,
+       12
+      ],
+      "11": [
+       6,
+       6
+      ],
+      "12": [
+       9,
+       12
+      ],
+      "13": [
+       9,
+       12
+      ],
+      "14": [
+       6,
+       6
+      ],
+      "17": [
+       9,
+       12
+      ],
+      "19": [
+       6,
+       6
+      ],
+      "21": [
+       5,
+       5
+      ],
+      "26": [
+       5,
+       5
+      ],
+      "28": [
+       6,
+       6
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 7",
+  "seconds": 8.5
+ },
+ "regel_nr65": {
+  "name": "regel_nr65",
+  "removed_rule_numbers": [
+   65
+  ],
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       9,
+       12
+      ],
+      "3": [
+       9,
+       12
+      ],
+      "4": [
+       5,
+       5
+      ],
+      "5": [
+       7,
+       7
+      ],
+      "6": [
+       5,
+       5
+      ],
+      "7": [
+       7,
+       7
+      ],
+      "8": [
+       9,
+       12
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       5,
+       5
+      ],
+      "11": [
+       6,
+       6
+      ],
+      "12": [
+       5,
+       5
+      ],
+      "13": [
+       6,
+       6
+      ],
+      "14": [
+       9,
+       12
+      ],
+      "19": [
+       5,
+       5
+      ],
+      "21": [
+       6,
+       6
+      ],
+      "26": [
+       9,
+       12
+      ],
+      "28": [
+       5,
+       5
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 7",
+  "seconds": 19.8
+ },
+ "konf_erste": {
+  "name": "konf_erste",
+  "configurations_left": 2821,
+  "removed_configurations": 1,
+  "degrees": {
+   "5": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       5,
+       5
+      ],
+      "3": [
+       5,
+       5
+      ],
+      "4": [
+       9,
+       12
+      ],
+      "5": [
+       9,
+       12
+      ],
+      "6": [
+       5,
+       5
+      ],
+      "7": [
+       5,
+       5
+      ],
+      "8": [
+       9,
+       12
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       9,
+       12
+      ]
+     },
+     "forced_charge": 2,
+     "upper_bound": 2
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 2,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 5",
+  "seconds": 0.4
+ },
+ "konf_50prozent": {
+  "name": "konf_50prozent",
+  "configurations_left": 1411,
+  "removed_configurations": 1411,
+  "degrees": {
+   "5": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       5,
+       5
+      ],
+      "3": [
+       5,
+       5
+      ],
+      "4": [
+       9,
+       12
+      ],
+      "5": [
+       9,
+       12
+      ],
+      "6": [
+       5,
+       5
+      ],
+      "7": [
+       5,
+       5
+      ],
+      "8": [
+       9,
+       12
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       9,
+       12
+      ]
+     },
+     "forced_charge": 2,
+     "upper_bound": 2
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 2,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 5",
+  "seconds": 0.4
+ },
+ "konf_10prozent": {
+  "name": "konf_10prozent",
+  "configurations_left": 2540,
+  "removed_configurations": 282,
+  "degrees": {
+   "5": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       5,
+       5
+      ],
+      "3": [
+       5,
+       5
+      ],
+      "4": [
+       9,
+       12
+      ],
+      "5": [
+       9,
+       12
+      ],
+      "6": [
+       5,
+       5
+      ],
+      "7": [
+       5,
+       5
+      ],
+      "8": [
+       9,
+       12
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       9,
+       12
+      ]
+     },
+     "forced_charge": 2,
+     "upper_bound": 2
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 2,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 5",
+  "seconds": 0.4
+ },
+ "konf_1prozent": {
+  "name": "konf_1prozent",
+  "configurations_left": 2794,
+  "removed_configurations": 28,
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       7,
+       7
+      ],
+      "3": [
+       5,
+       5
+      ],
+      "4": [
+       7,
+       7
+      ],
+      "5": [
+       7,
+       7
+      ],
+      "6": [
+       7,
+       7
+      ],
+      "7": [
+       7,
+       7
+      ],
+      "8": [
+       6,
+       6
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       5,
+       5
+      ],
+      "11": [
+       5,
+       5
+      ],
+      "12": [
+       9,
+       12
+      ],
+      "13": [
+       5,
+       5
+      ],
+      "14": [
+       5,
+       5
+      ],
+      "16": [
+       6,
+       6
+      ],
+      "18": [
+       9,
+       12
+      ],
+      "19": [
+       6,
+       6
+      ],
+      "20": [
+       9,
+       12
+      ],
+      "21": [
+       9,
+       12
+      ],
+      "23": [
+       5,
+       5
+      ],
+      "25": [
+       5,
+       5
+      ],
+      "26": [
+       5,
+       5
+      ],
+      "27": [
+       5,
+       5
+      ],
+      "28": [
+       5,
+       5
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 7",
+  "seconds": 3.2
+ },
+ "konf_einzeln_701": {
+  "name": "konf_einzeln_701",
+  "configurations_left": 2821,
+  "removed_configurations": 1,
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       6,
+       6
+      ],
+      "3": [
+       9,
+       12
+      ],
+      "4": [
+       5,
+       5
+      ],
+      "5": [
+       7,
+       7
+      ],
+      "6": [
+       6,
+       6
+      ],
+      "7": [
+       6,
+       6
+      ],
+      "8": [
+       5,
+       5
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       9,
+       12
+      ],
+      "11": [
+       6,
+       6
+      ],
+      "12": [
+       6,
+       6
+      ],
+      "13": [
+       9,
+       12
+      ],
+      "14": [
+       5,
+       5
+      ],
+      "16": [
+       9,
+       12
+      ],
+      "19": [
+       5,
+       5
+      ],
+      "20": [
+       5,
+       5
+      ],
+      "21": [
+       9,
+       12
+      ],
+      "26": [
+       9,
+       12
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 7",
+  "seconds": 7.7
+ },
+ "konf_einzeln_1898": {
+  "name": "konf_einzeln_1898",
+  "configurations_left": 2821,
+  "removed_configurations": 1,
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": true,
+    "lines": 16767,
+    "reference": true,
+    "check": true
+   },
+   "8": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       5,
+       5
+      ],
+      "3": [
+       6,
+       6
+      ],
+      "4": [
+       7,
+       7
+      ],
+      "5": [
+       5,
+       5
+      ],
+      "6": [
+       5,
+       5
+      ],
+      "7": [
+       9,
+       12
+      ],
+      "8": [
+       7,
+       7
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       6,
+       6
+      ],
+      "11": [
+       9,
+       12
+      ],
+      "12": [
+       6,
+       6
+      ],
+      "13": [
+       5,
+       5
+      ],
+      "14": [
+       9,
+       12
+      ],
+      "15": [
+       9,
+       12
+      ],
+      "16": [
+       5,
+       5
+      ],
+      "19": [
+       5,
+       5
+      ],
+      "20": [
+       9,
+       12
+      ],
+      "24": [
+       9,
+       12
+      ],
+      "28": [
+       5,
+       5
+      ],
+      "32": [
+       5,
+       5
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 8",
+  "seconds": 91.0
+ },
+ "konf_einzeln_366": {
+  "name": "konf_einzeln_366",
+  "configurations_left": 2821,
+  "removed_configurations": 1,
+  "degrees": {
+   "5": {
+    "closed": true,
+    "lines": 89,
+    "reference": true,
+    "check": true
+   },
+   "6": {
+    "closed": true,
+    "lines": 731,
+    "reference": true,
+    "check": true
+   },
+   "7": {
+    "closed": false,
+    "open": {
+     "reason": "kein Schnitt",
+     "axle": {
+      "1": [
+       5,
+       5
+      ],
+      "2": [
+       6,
+       6
+      ],
+      "3": [
+       6,
+       6
+      ],
+      "4": [
+       7,
+       7
+      ],
+      "5": [
+       9,
+       12
+      ],
+      "6": [
+       9,
+       12
+      ],
+      "7": [
+       7,
+       7
+      ],
+      "8": [
+       5,
+       5
+      ],
+      "9": [
+       9,
+       12
+      ],
+      "10": [
+       5,
+       5
+      ],
+      "11": [
+       5,
+       5
+      ],
+      "12": [
+       9,
+       12
+      ],
+      "13": [
+       9,
+       12
+      ],
+      "14": [
+       5,
+       5
+      ],
+      "16": [
+       9,
+       12
+      ],
+      "17": [
+       9,
+       12
+      ],
+      "18": [
+       5,
+       5
+      ],
+      "21": [
+       5,
+       5
+      ],
+      "25": [
+       6,
+       6
+      ],
+      "28": [
+       6,
+       6
+      ]
+     },
+     "forced_charge": 1,
+     "upper_bound": 1
+    },
+    "verify": {
+     "determined": true,
+     "outlets_decided": true,
+     "charge": 1,
+     "config_found": false,
+     "genuine": true
+    }
+   }
+  },
+  "outcome": "offen bei Grad 7",
+  "seconds": 7.3
+ }
+}

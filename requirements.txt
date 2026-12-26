@@ -1,0 +1,9 @@
+# Optionale Pakete für Experimente, Druckfassung und Entwicklungstests.
+# Der Prüfer in beweis/ verwendet ausschliesslich die Python-Standardbibliothek.
+numpy
+scipy
+networkx
+matplotlib
+markdown-it-py
+PyMuPDF
+pytest

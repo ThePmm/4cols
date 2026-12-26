@@ -1,0 +1,34 @@
+{
+ "rules": "../results/v20_work/s9/rules",
+ "liste": "../results/v20_work/s9/final/U_prime.conf",
+ "konfigurationen": 2870,
+ "triangulierungen": 90,
+ "knoten": 8890,
+ "positiv_grad_ab_12": 0,
+ "nach_grad": {
+  "5": {
+   "positiv": 1257,
+   "ohne_konfiguration": 0
+  },
+  "6": {
+   "positiv": 1515,
+   "ohne_konfiguration": 0
+  },
+  "7": {
+   "positiv": 937,
+   "ohne_konfiguration": 24
+  },
+  "8": {
+   "positiv": 303,
+   "ohne_konfiguration": 0
+  },
+  "9": {
+   "positiv": 39,
+   "ohne_konfiguration": 0
+  },
+  "10": {
+   "positiv": 2,
+   "ohne_konfiguration": 0
+  }
+ }
+}

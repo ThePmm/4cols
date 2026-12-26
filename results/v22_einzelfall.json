@@ -1,0 +1,54 @@
+{
+ "core": [
+  [
+   "E",
+   0
+  ],
+  [
+   "E",
+   0
+  ],
+  [
+   "E",
+   0
+  ],
+  [
+   "E",
+   1
+  ],
+  [
+   "C",
+   0
+  ]
+ ],
+ "gamma": [
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  7
+ ],
+ "k": 7,
+ "vertices": 14,
+ "python": {
+  "d_reducible": false,
+  "rest": 35,
+  "phi": 50
+ },
+ "fastred": {
+  "k": 7,
+  "types": 91,
+  "phi": 50,
+  "d_reducible": false,
+  "rest": 35,
+  "seconds": 1.200000406242907e-05,
+  "seconds_phi": 9.000003046821803e-06,
+  "seconds_kempe": 3.0000010156072676e-06,
+  "peak_ring": 8,
+  "peak_states": 80,
+  "words_processed": 47
+ },
+ "agree": true
+}

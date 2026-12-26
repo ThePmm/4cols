@@ -1,0 +1,136 @@
+{
+ "degree": 7,
+ "axle": {
+  "1": [
+   5,
+   5
+  ],
+  "2": [
+   9,
+   12
+  ],
+  "3": [
+   7,
+   7
+  ],
+  "4": [
+   6,
+   6
+  ],
+  "5": [
+   7,
+   7
+  ],
+  "6": [
+   7,
+   7
+  ],
+  "7": [
+   6,
+   6
+  ],
+  "8": [
+   5,
+   5
+  ],
+  "9": [
+   9,
+   12
+  ],
+  "10": [
+   6,
+   6
+  ],
+  "11": [
+   6,
+   6
+  ],
+  "12": [
+   9,
+   12
+  ],
+  "13": [
+   6,
+   6
+  ],
+  "14": [
+   5,
+   5
+  ],
+  "17": [
+   5,
+   5
+  ],
+  "18": [
+   9,
+   12
+  ],
+  "19": [
+   5,
+   5
+  ],
+  "20": [
+   5,
+   5
+  ],
+  "21": [
+   9,
+   12
+  ],
+  "24": [
+   5,
+   5
+  ],
+  "26": [
+   5,
+   5
+  ],
+  "27": [
+   5,
+   5
+  ]
+ },
+ "runs": [
+  {
+   "kmax": 15,
+   "positions": 18,
+   "sets": 98,
+   "enumeration_complete": true,
+   "configurations_built": 3,
+   "distinct_tested": 3,
+   "d_reducible": 0,
+   "smallest_hits": []
+  },
+  {
+   "kmax": 16,
+   "positions": 18,
+   "sets": 179,
+   "enumeration_complete": true,
+   "configurations_built": 25,
+   "distinct_tested": 24,
+   "d_reducible": 6,
+   "smallest_hits": [
+    {
+     "ring": 16,
+     "inner": 12
+    },
+    {
+     "ring": 16,
+     "inner": 12
+    },
+    {
+     "ring": 16,
+     "inner": 13
+    },
+    {
+     "ring": 16,
+     "inner": 13
+    },
+    {
+     "ring": 16,
+     "inner": 13
+    }
+   ]
+  }
+ ]
+}

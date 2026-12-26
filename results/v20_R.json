@@ -1,0 +1,23 @@
+{
+ "rules": "discharge/v19_regeln_ring15",
+ "kmax": 14,
+ "degrees": {
+  "7": {
+   "degree": 7,
+   "kmax": 14,
+   "seconds": 737.2,
+   "cpu_seconds": 4403.4,
+   "tasks": 4502,
+   "aborted": false,
+   "open_count": 7296,
+   "closed": false,
+   "tree": {
+    "C": 46479,
+    "R": 11788,
+    "S": 409,
+    "H": 26987,
+    "O": 7296
+   }
+  }
+ }
+}

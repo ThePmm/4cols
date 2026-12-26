@@ -1,0 +1,281 @@
+{
+ "stand": "2026-12-25T21:37:26",
+ "liste": "results/v19_work/s5_kopf.conf",
+ "konfigurationen": 6929,
+ "zertifiziert": 6929,
+ "zertifiziert_streng": 6929,
+ "ohne_strenge_bedingung": [],
+ "ohne_zertifikat": 0,
+ "fehlend": [],
+ "zeilen": 7530,
+ "konfigurationen_mit_mehreren_zeilen": 434,
+ "nullzeilen": [
+  {
+   "id": 5072,
+   "ring": 15,
+   "stapel": "half15a.0"
+  },
+  {
+   "id": 93,
+   "ring": 11,
+   "stapel": "k11d3.0"
+  },
+  {
+   "id": 281,
+   "ring": 11,
+   "stapel": "k11d3.0"
+  }
+ ],
+ "stapel": [
+  {
+   "stapel": "erst.0",
+   "auftraege": 1155,
+   "zeilen": 1155,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "erst.1",
+   "auftraege": 1155,
+   "zeilen": 1155,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "erst.2",
+   "auftraege": 1155,
+   "zeilen": 1155,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "erst.3",
+   "auftraege": 1155,
+   "zeilen": 1155,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "erst.4",
+   "auftraege": 1155,
+   "zeilen": 1155,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "erst.5",
+   "auftraege": 1154,
+   "zeilen": 1154,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "extra25.0",
+   "auftraege": 5,
+   "zeilen": 5,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "extra40.0",
+   "auftraege": 5,
+   "zeilen": 5,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "extra60.0",
+   "auftraege": 5,
+   "zeilen": 5,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "extra80.0",
+   "auftraege": 5,
+   "zeilen": 5,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half.0",
+   "auftraege": 176,
+   "zeilen": 176,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half.1",
+   "auftraege": 176,
+   "zeilen": 176,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half15a.0",
+   "auftraege": 32,
+   "zeilen": 32,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half15a.1",
+   "auftraege": 32,
+   "zeilen": 32,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half15b.0",
+   "auftraege": 13,
+   "zeilen": 13,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half15c.0",
+   "auftraege": 4,
+   "zeilen": 4,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "half15d.0",
+   "auftraege": 1,
+   "zeilen": 1,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "hard14.0",
+   "auftraege": 9,
+   "zeilen": 9,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d10.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d15.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d20.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d3.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d30.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d40.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d5.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "k11d7.0",
+   "auftraege": 16,
+   "zeilen": 16,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "look",
+   "auftraege": 1,
+   "zeilen": 0,
+   "ohne_ergebnis": true
+  },
+  {
+   "stapel": "p7",
+   "auftraege": 1,
+   "zeilen": 1,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "p797",
+   "auftraege": 1,
+   "zeilen": 1,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "rep",
+   "auftraege": 2,
+   "zeilen": 0,
+   "ohne_ergebnis": true
+  },
+  {
+   "stapel": "stest",
+   "auftraege": 4,
+   "zeilen": 0,
+   "ohne_ergebnis": true
+  },
+  {
+   "stapel": "tight14.0",
+   "auftraege": 6,
+   "zeilen": 6,
+   "ohne_ergebnis": false
+  },
+  {
+   "stapel": "tight15.0",
+   "auftraege": 2,
+   "zeilen": 2,
+   "ohne_ergebnis": false
+  }
+ ],
+ "per_ring": {
+  "6": {
+   "liste": 1,
+   "zertifiziert": 1,
+   "fehlend": 0
+  },
+  "7": {
+   "liste": 1,
+   "zertifiziert": 1,
+   "fehlend": 0
+  },
+  "8": {
+   "liste": 5,
+   "zertifiziert": 5,
+   "fehlend": 0
+  },
+  "9": {
+   "liste": 15,
+   "zertifiziert": 15,
+   "fehlend": 0
+  },
+  "10": {
+   "liste": 62,
+   "zertifiziert": 62,
+   "fehlend": 0
+  },
+  "11": {
+   "liste": 216,
+   "zertifiziert": 216,
+   "fehlend": 0
+  },
+  "12": {
+   "liste": 717,
+   "zertifiziert": 717,
+   "fehlend": 0
+  },
+  "13": {
+   "liste": 1598,
+   "zertifiziert": 1598,
+   "fehlend": 0
+  },
+  "14": {
+   "liste": 2318,
+   "zertifiziert": 2318,
+   "fehlend": 0
+  },
+  "15": {
+   "liste": 1996,
+   "zertifiziert": 1996,
+   "fehlend": 0
+  }
+ }
+}

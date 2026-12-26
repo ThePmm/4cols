@@ -1,0 +1,107 @@
+{
+ "k_ring": 11,
+ "type_oracle": {
+  "candidates": 6528,
+  "new_tests": 0,
+  "types_removed": 0
+ },
+ "big_upfront": {
+  "candidates": 47,
+  "new_tests": 0,
+  "new_templates": 8,
+  "types_removed": 0
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.1010101010101011,
+   "support_small_types": 10,
+   "support_pairs": 42,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 45.3,
+   "twin_classes": 26367,
+   "aggregated_pair_columns": 42815,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 3,
+   "oracle_seconds": 0.8
+  }
+ ],
+ "final_optimum": 0.1010101010101011,
+ "allowed": {
+  "small_types": 2896,
+  "pairs": 751688,
+  "big_types": {
+   "8": 7938,
+   "9": 28838,
+   "10": 104919,
+   "11": 381303
+  }
+ },
+ "pair_templates": 0,
+ "big_templates": 14,
+ "soundness_checks_pairs": 0,
+ "soundness_checks_big": 0,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,7,7,7)",
+    "weight": 0.2424242424242424
+   },
+   {
+    "label": "(7; 5,5,7,5,5,7,7)",
+    "weight": 0.1616161616161616
+   },
+   {
+    "label": "(7; 5,7,5,7,5,7,7)",
+    "weight": 0.12121212121212122
+   },
+   {
+    "label": "(5; 5,5,6,7,7)",
+    "weight": 0.101010101010101
+   },
+   {
+    "label": "(5; 5,5,7,7,6)",
+    "weight": 0.101010101010101
+   },
+   {
+    "label": "(7; 5,6,5,7,7,7,7)",
+    "weight": 0.101010101010101
+   },
+   {
+    "label": "(5; 5,7,7,7,7)",
+    "weight": 0.06060606060606061
+   },
+   {
+    "label": "(6; 5,5,7,5,5,7)",
+    "weight": 0.0505050505050505
+   },
+   {
+    "label": "(7; 5,5,5,7,5,5,7)",
+    "weight": 0.04040404040404041
+   },
+   {
+    "label": "(5; 5,5,7,5,7)",
+    "weight": 0.020202020202020204
+   }
+  ],
+  "y": {},
+  "pairs": 42,
+  "big_types": []
+ },
+ "seconds": 53.1,
+ "stage": "b",
+ "variant": "pub",
+ "exact": true,
+ "passes_last_solve": 1,
+ "refined_types": 496,
+ "types_with_copies": 0,
+ "big_types_in_lp": 14086,
+ "lp_rows": 78584,
+ "lp_columns": 189734,
+ "v14_optimum": 0.11154619634312657
+}

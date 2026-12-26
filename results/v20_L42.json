@@ -1,0 +1,125 @@
+{
+ "rules": "discharge/data/steinberger_L_42",
+ "kmax": 14,
+ "degrees": {
+  "7": {
+   "degree": 7,
+   "kmax": 14,
+   "seconds": 526.3,
+   "cpu_seconds": 4186.6,
+   "tasks": 4497,
+   "aborted": false,
+   "open_count": 8134,
+   "closed": false,
+   "tree": {
+    "C": 44272,
+    "R": 12297,
+    "S": 267,
+    "H": 23575,
+    "O": 8134
+   }
+  },
+  "8": {
+   "degree": 8,
+   "kmax": 14,
+   "seconds": 86.1,
+   "cpu_seconds": 646.8,
+   "tasks": 584,
+   "aborted": false,
+   "open_count": 293,
+   "closed": false,
+   "tree": {
+    "C": 6787,
+    "R": 1335,
+    "S": 326,
+    "H": 4834,
+    "O": 293
+   }
+  },
+  "9": {
+   "degree": 9,
+   "kmax": 14,
+   "seconds": 22.1,
+   "cpu_seconds": 127.6,
+   "tasks": 134,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 1308,
+    "R": 91,
+    "S": 204,
+    "H": 1014,
+    "O": 0
+   }
+  },
+  "10": {
+   "degree": 10,
+   "kmax": 14,
+   "seconds": 23.8,
+   "cpu_seconds": 61.4,
+   "tasks": 50,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 464,
+    "R": 1,
+    "S": 124,
+    "H": 340,
+    "O": 0
+   }
+  },
+  "11": {
+   "degree": 11,
+   "kmax": 14,
+   "seconds": 67.4,
+   "cpu_seconds": 77.5,
+   "tasks": 11,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 93,
+    "R": 0,
+    "S": 23,
+    "H": 71,
+    "O": 0
+   }
+  },
+  "5": {
+   "degree": 5,
+   "kmax": 14,
+   "seconds": 3.6,
+   "cpu_seconds": 2.9,
+   "tasks": 4,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 32,
+    "R": 4,
+    "S": 14,
+    "H": 15,
+    "O": 0
+   }
+  },
+  "6": {
+   "degree": 6,
+   "kmax": 14,
+   "seconds": 3.7,
+   "cpu_seconds": 3.7,
+   "tasks": 23,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 247,
+    "R": 23,
+    "S": 42,
+    "H": 183,
+    "O": 0
+   }
+  }
+ }
+}

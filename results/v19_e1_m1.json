@@ -1,0 +1,70 @@
+{
+ "rules": "../results/v19_work/e1/rules",
+ "entries": 104,
+ "outlets": {
+  "5": {
+   "count": 12,
+   "equal": true,
+   "count_L42": 12
+  },
+  "6": {
+   "count": 24,
+   "equal": true,
+   "count_L42": 24
+  },
+  "7": {
+   "count": 160,
+   "equal": true,
+   "count_L42": 143
+  },
+  "8": {
+   "count": 72,
+   "equal": true,
+   "count_L42": 72
+  },
+  "9": {
+   "count": 82,
+   "equal": true,
+   "count_L42": 65
+  },
+  "10": {
+   "count": 82,
+   "equal": true,
+   "count_L42": 65
+  },
+  "11": {
+   "count": 82,
+   "equal": true,
+   "count_L42": 65
+  },
+  "12": {
+   "count": 82,
+   "equal": true,
+   "count_L42": 65
+  }
+ },
+ "sizes": [
+  14,
+  20,
+  30,
+  45,
+  60,
+  90,
+  130,
+  200,
+  300
+ ],
+ "stats": {
+  "triangulations": 54,
+  "vertices": 5334,
+  "sum_fail": 0,
+  "cartwheel_mismatch": 0,
+  "changed_by_new_rules": 0,
+  "positive": 2370,
+  "positive_L42": 2370,
+  "stirred": 27,
+  "flips": 2625
+ },
+ "seconds": 3.7,
+ "passed": true
+}

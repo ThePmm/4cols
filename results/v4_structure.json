@@ -1,0 +1,120 @@
+{
+ "seed": 20261224,
+ "prime": 2147483647,
+ "exact": [
+  {
+   "k": 4,
+   "types": 4,
+   "nc_dim": 3,
+   "equalities": 1,
+   "nc_basis_satisfies_equalities": true,
+   "rank_mod_p": 1,
+   "rank_needed": 1,
+   "subspace_equals_nc": true
+  },
+  {
+   "k": 5,
+   "types": 10,
+   "nc_dim": 6,
+   "equalities": 5,
+   "nc_basis_satisfies_equalities": true,
+   "rank_mod_p": 4,
+   "rank_needed": 4,
+   "subspace_equals_nc": true
+  },
+  {
+   "k": 6,
+   "types": 31,
+   "nc_dim": 15,
+   "equalities": 21,
+   "nc_basis_satisfies_equalities": true,
+   "rank_mod_p": 16,
+   "rank_needed": 16,
+   "subspace_equals_nc": true
+  },
+  {
+   "k": 7,
+   "types": 91,
+   "nc_dim": 36,
+   "equalities": 77,
+   "nc_basis_satisfies_equalities": true,
+   "rank_mod_p": 55,
+   "rank_needed": 55,
+   "subspace_equals_nc": true
+  },
+  {
+   "k": 8,
+   "types": 274,
+   "nc_dim": 91,
+   "equalities": 267,
+   "nc_basis_satisfies_equalities": true,
+   "rank_mod_p": 183,
+   "rank_needed": 183,
+   "subspace_equals_nc": true
+  },
+  {
+   "k": 9,
+   "types": 820,
+   "nc_dim": 232,
+   "equalities": 891,
+   "nc_basis_satisfies_equalities": true,
+   "rank_mod_p": 588,
+   "rank_needed": 588,
+   "subspace_equals_nc": true
+  }
+ ],
+ "real_span": [
+  {
+   "k": 4,
+   "vectors": 50,
+   "rank_mod_p": 3,
+   "nc_dim": 3
+  },
+  {
+   "k": 5,
+   "vectors": 100,
+   "rank_mod_p": 6,
+   "nc_dim": 6
+  },
+  {
+   "k": 6,
+   "vectors": 200,
+   "rank_mod_p": 15,
+   "nc_dim": 15
+  },
+  {
+   "k": 7,
+   "vectors": 300,
+   "rank_mod_p": 36,
+   "nc_dim": 36
+  },
+  {
+   "k": 8,
+   "vectors": 500,
+   "rank_mod_p": 91,
+   "nc_dim": 91
+  }
+ ],
+ "lp_relations": [
+  {
+   "k": 4,
+   "relations": 1,
+   "max_abs_value": 0.0
+  },
+  {
+   "k": 5,
+   "relations": 4,
+   "max_abs_value": 0.0
+  },
+  {
+   "k": 6,
+   "relations": 16,
+   "max_abs_value": 0.0
+  },
+  {
+   "k": 7,
+   "relations": 55,
+   "max_abs_value": 0.0
+  }
+ ]
+}

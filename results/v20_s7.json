@@ -1,0 +1,92 @@
+{
+ "rules": "results/v20_work/s7/rules",
+ "kmax": 14,
+ "degrees": {
+  "9": {
+   "degree": 9,
+   "kmax": 14,
+   "seconds": 90.0,
+   "cpu_seconds": 518.1,
+   "tasks": 133,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 1302,
+    "R": 88,
+    "S": 207,
+    "H": 1008,
+    "O": 0
+   }
+  },
+  "10": {
+   "degree": 10,
+   "kmax": 14,
+   "seconds": 89.1,
+   "cpu_seconds": 187.5,
+   "tasks": 44,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 417,
+    "R": 4,
+    "S": 105,
+    "H": 309,
+    "O": 0
+   }
+  },
+  "11": {
+   "degree": 11,
+   "kmax": 14,
+   "seconds": 73.8,
+   "cpu_seconds": 78.1,
+   "tasks": 9,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 85,
+    "R": 0,
+    "S": 19,
+    "H": 67,
+    "O": 0
+   }
+  },
+  "5": {
+   "degree": 5,
+   "kmax": 14,
+   "seconds": 3.3,
+   "cpu_seconds": 2.8,
+   "tasks": 4,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 32,
+    "R": 4,
+    "S": 14,
+    "H": 15,
+    "O": 0
+   }
+  },
+  "6": {
+   "degree": 6,
+   "kmax": 14,
+   "seconds": 3.6,
+   "cpu_seconds": 3.7,
+   "tasks": 23,
+   "aborted": false,
+   "open_count": 0,
+   "closed": true,
+   "tree": {
+    "C": 247,
+    "R": 23,
+    "S": 42,
+    "H": 183,
+    "O": 0
+   }
+  }
+ },
+ "bound12": 5
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Den Vierfarbensatz an einem Sechserring erkunden und alle 6929 Konfigurationen des Projekts 4cols ansehen.">
+  <title>Vier Farben, ein Wechsel · 4cols</title>
+  <link rel="stylesheet" href="stil.css">
+  <noscript>
+    <style>
+      .hero .story, .example, .lab, .atlas-grid, .bound, #randtypen .lead, #atlas .lead { display: none; }
+      .hero { display: block; }
+    </style>
+  </noscript>
+  <script defer src="daten.js"></script>
+  <script defer src="graph.js"></script>
+  <script defer src="ansicht.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#anfang" aria-label="4cols, zum Anfang">
+    <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+      <path d="M20 6 34 20 20 34 6 20Z M6 20H34" class="ink" fill="none" stroke-width="2"/>
+      <circle cx="20" cy="6" r="6" class="f0"/><circle cx="34" cy="20" r="6" class="f1"/>
+      <circle cx="20" cy="34" r="6" class="f2"/><circle cx="6" cy="20" r="6" class="f3"/>
+    </svg>
+    4cols
+  </a>
+  <nav aria-label="Inhalt">
+    <a href="#randtypen">Randtypen</a>
+    <a href="#atlas">Atlas</a>
+    <a href="../beweis/Vierfarbenbeweis.pdf">Beweis <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main id="anfang">
+  <noscript>
+    <p class="wrap">Für das Ausprobieren braucht es JavaScript. Das <a href="../beweis/Vierfarbenbeweis.pdf">PDF</a> erklärt das Beispiel auf den ersten beiden Seiten.</p>
+    <img src="../figures/v23_farbwechsel.svg" alt="Bei der Randfolge 010101 ist der Kern blockiert. Wird die fünfte Farbe von 0 auf 2 gewechselt, passt die Füllung 2303.">
+  </noscript>
+  <section class="wrap hero" aria-labelledby="titel">
+    <div class="intro">
+      <p class="label"><span>01</span> Der Vierfarbensatz am Sechserring</p>
+      <h1 id="titel">Vier Farben, <br><em>ein Wechsel.</em></h1>
+      <p class="lead">Die Enden jeder Kante brauchen verschiedene Farben. Wie lässt sich die Lücke in der Mitte füllen?</p>
+      <p class="credit">Ich habe 4cols gemeinsam mit den KI-Modellen Claude Opus 5.6 (Anthropic) und OpenAI Codex (auf Basis von GPT-6) entwickelt.</p>
+    </div>
+    <figure class="example">
+      <svg id="beispiel" viewBox="0 0 540 540" role="img" aria-label="Sechserring mit vier inneren Knoten"></svg>
+      <figcaption>Die grossen Zahlen sind Farben. Lies den Rand ab Ecke 1 im Uhrzeigersinn.</figcaption>
+    </figure>
+    <div class="story">
+      <div class="steps" role="group" aria-label="Schritt wählen">
+        <button type="button" aria-pressed="true">1 · Rand</button>
+        <button type="button" aria-pressed="false">2 · Wechsel</button>
+        <button type="button" aria-pressed="false">3 · Kern</button>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="schritt">Das Dreieck blockiert.</h2>
+        <p id="erklaerung">Am Rand wechseln sich 0 und 1 ab. Jeder innere Knoten sieht beide Farben. Für das markierte Dreieck bleiben nur 2 und 3.</p>
+      </div>
+      <button class="primary" type="button" id="weiter">Ecke 5 wechseln <span aria-hidden="true">→</span></button>
+    </div>
+    <details>
+      <summary>Warum ist der Wechsel an Ecke 5 erlaubt?</summary>
+      <p>Der Rest des Ikosaeders besteht hier aus dem Rand und zwei äusseren Knoten, die in der Zeichnung fehlen. Die Ecke 5 hat darin drei Nachbarn mit den Farben 1, 1 und 3. Betrachtet man nur die Farben 0 und 2, steht sie allein. Auf dieser ganzen Komponente darf man die beiden Farben vertauschen. Das ist eine <strong>Kempe-Änderung</strong>.</p>
+    </details>
+  </section>
+
+  <section id="randtypen" class="night" aria-labelledby="typtitel">
+    <div class="wrap">
+      <p class="label"><span>02</span> Alle Randtypen von Kern 1</p>
+      <h2 id="typtitel">Welche Ränder passen?</h2>
+      <p class="lead">Wenn wir die Farben umbenennen dürfen, bleiben 31 Randtypen. Wähle einen aus. Für jeden prüft die Seite alle 256 Belegungen der vier inneren Knoten.</p>
+      <div class="lab">
+        <div>
+          <div id="typen" role="group" aria-label="31 Randtypen mit Anzahl der Fortsetzungen"></div>
+          <p class="key"><span><b>0</b> blockiert</span><span><b>1</b> eine Füllung</span><span><b>2</b> zwei Füllungen</span></p>
+        </div>
+        <figure class="detail">
+          <svg id="typbild" viewBox="0 0 480 480" role="img" aria-label="Ausgewählter Randtyp"></svg>
+          <figcaption id="ergebnis" aria-live="polite" aria-atomic="true"></figcaption>
+          <button type="button" class="outline" id="andere">Andere Füllung zeigen</button>
+        </figure>
+      </div>
+      <details>
+        <summary>16 von 31 Randtypen passen. Wie viele Färbungen sind das?</summary>
+        <p>Die 16 Typen erlauben zusammen 24 Füllungen, gezählt für je einen Vertreter. Im Rest des Ikosaeders sind die Randtypen unterschiedlich häufig. Von seinen 312 Färbungen lassen sich 192 direkt fortsetzen. Weil manche zwei Füllungen erlauben, hat das gesamte Ikosaeder 240 Färbungen.</p>
+        <p>Das Auswählen eines anderen Randtyps zeigt einen neuen Fall. Ob man ihn durch Farbwechsel im Rest erreichen kann, ist eine eigene Frage.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="atlas" class="wrap" aria-labelledby="atlastitel">
+    <p class="label"><span>03</span> Die Konfigurationen aus Versuch 19</p>
+    <h2 id="atlastitel">Atlas der 6 929 Kerne</h2>
+    <p class="lead">Wähle eine Ringlänge oder gib eine Kernnummer ein. Die kräftige Aussenlinie zeigt den Ring. Die Knoten darin bilden den Kern.</p>
+    <div class="atlas-grid">
+      <div class="distribution">
+        <div class="bar-heading"><span>Ringlänge</span><span>Anzahl Kerne</span></div>
+        <div id="balken" role="group" aria-label="Anzahl Kerne je Ringlänge, zum Auswählen"></div>
+        <p>Die meisten Kerne haben einen Ring der Länge 14. Nur ein einziger hat einen Sechserring.</p>
+      </div>
+      <figure class="explorer">
+        <form id="wahl">
+          <button type="button" class="arrow" id="vorher" aria-label="Vorheriger Kern">←</button>
+          <label for="nummer">Kern</label>
+          <input type="number" id="nummer" min="1" max="6929" required value="797" inputmode="numeric">
+          <button type="submit" class="outline">Zeigen</button>
+          <button type="button" class="arrow" id="nachher" aria-label="Nächster Kern">→</button>
+        </form>
+        <svg id="zeichnung" viewBox="0 0 480 480" role="img" aria-label="Eine mögliche Färbung der gewählten Konfiguration"></svg>
+        <figcaption aria-live="polite" aria-atomic="true">
+          <p class="metric" id="auswahl"></p>
+          <p id="anzahl"></p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="bound">
+      <div>
+        <p class="label">Garantierter Anteil je Kempe-Klasse</p>
+        <p class="formula" id="anteil" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3>Was sagt die Schranke?</h3>
+        <p>Alle Färbungen des Rests, die durch Kempe-Änderungen ineinander übergehen, bilden eine Klasse. Für jeden Listenkern mit Ringlänge <i>k</i> lässt sich laut der Rechnung mindestens <strong>1 / (2<sup>k−1</sup> − 1)</strong> jeder solchen Klasse ohne weitere Änderung fortsetzen.</p>
+        <p>Hier zählt jede Färbung des Rests einmal, egal wie viele Füllungen sie erlaubt. Der Anteil fortsetzbarer Randtypen oben beantwortet deshalb eine andere Frage.</p>
+      </div>
+    </div>
+    <details>
+      <summary>Woher kommen die Zahlen und Zeichnungen?</summary>
+      <p>Kanten und Ringlängen stammen aus den <a href="../results/v19_work/s5_kopf.conf">Nachbarlisten</a>, die Anzahl passender Randtypen aus der <a href="../beweis/parameter.tsv">Parametertabelle</a>. Der Browser ordnet jeden inneren Knoten im Schwerpunkt seiner Nachbarn an und sucht eine mögliche Vierfärbung.</p>
+      <p>Die Zeichnungen illustrieren den Beweis. Die <a href="../beweis/LESEN.md">Prüfanleitung</a> beschreibt, wie sich die Zählungen und die lokale Fallunterscheidung unabhängig von dieser Seite nachrechnen lassen.</p>
+    </details>
+  </section>
+</main>
+<footer class="wrap">
+  <strong>4cols</strong>
+  <a href="../beweis/index.html">Beweis lesen ↗</a>
+  <a href="../bericht/index.html">Forschungsbericht ↗</a>
+  <a href="#anfang">Nach oben ↑</a>
+</footer>
+</body>
+</html>

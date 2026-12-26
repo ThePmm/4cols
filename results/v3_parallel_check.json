@@ -1,0 +1,56 @@
+{
+ "6": {
+  "parallel_equals_sequential": true,
+  "elided_equals_sequential_below_K": true,
+  "counts": {
+   "3": 1,
+   "4": 2,
+   "5": 3,
+   "6": 7
+  },
+  "removed_parallel": 0,
+  "removed_elided": 0
+ },
+ "7": {
+  "parallel_equals_sequential": true,
+  "elided_equals_sequential_below_K": true,
+  "counts": {
+   "3": 1,
+   "4": 2,
+   "5": 3,
+   "6": 14,
+   "7": 26
+  },
+  "removed_parallel": 0,
+  "removed_elided": 0
+ },
+ "8": {
+  "parallel_equals_sequential": true,
+  "elided_equals_sequential_below_K": true,
+  "counts": {
+   "3": 1,
+   "4": 2,
+   "5": 3,
+   "6": 14,
+   "7": 56,
+   "8": 250
+  },
+  "removed_parallel": 0,
+  "removed_elided": 0
+ },
+ "9": {
+  "parallel_equals_sequential": true,
+  "elided_equals_sequential_below_K": true,
+  "counts": {
+   "3": 1,
+   "4": 2,
+   "5": 3,
+   "6": 14,
+   "7": 56,
+   "8": 746,
+   "9": 4453
+  },
+  "removed_parallel": 0,
+  "removed_elided": 0
+ }
+}

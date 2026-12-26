@@ -1,0 +1,124 @@
+{
+ "k_ring": 11,
+ "type_oracle": {
+  "candidates": 11396,
+  "new_tests": 54,
+  "untestable": 0,
+  "types_forbidden_only_by_published": 111
+ },
+ "forbidden_types": 356,
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.2857142857142857,
+   "support_types": 4,
+   "support_pairs": 11,
+   "allowed_types": 2896,
+   "allowed_pairs": 790455,
+   "lp_seconds": 6.9,
+   "new_templates": 82,
+   "pairs_removed": 4150,
+   "new_tests": 46,
+   "support_pairs_hit": 6,
+   "oracle_seconds": 0.87
+  },
+  {
+   "round": 1,
+   "optimum": 0.25,
+   "support_types": 14,
+   "support_pairs": 49,
+   "allowed_types": 2896,
+   "allowed_pairs": 786305,
+   "lp_seconds": 9.61,
+   "new_templates": 307,
+   "pairs_removed": 8663,
+   "new_tests": 124,
+   "support_pairs_hit": 39,
+   "oracle_seconds": 2.15
+  },
+  {
+   "round": 2,
+   "optimum": 0.18858560794044665,
+   "support_types": 41,
+   "support_pairs": 172,
+   "allowed_types": 2896,
+   "allowed_pairs": 777642,
+   "lp_seconds": 20.53,
+   "new_templates": 556,
+   "pairs_removed": 18004,
+   "new_tests": 262,
+   "support_pairs_hit": 83,
+   "oracle_seconds": 4.51
+  },
+  {
+   "round": 3,
+   "optimum": 0.16666666666666666,
+   "support_types": 1,
+   "support_pairs": 2,
+   "allowed_types": 2896,
+   "allowed_pairs": 759638,
+   "lp_seconds": 17.95,
+   "new_templates": 0,
+   "pairs_removed": 0,
+   "new_tests": 0,
+   "support_pairs_hit": 0,
+   "oracle_seconds": 0.01
+  }
+ ],
+ "templates": 945,
+ "soundness_checks": 1813,
+ "untestable": 0,
+ "seconds": 66.2,
+ "oracle": "fastred",
+ "published": true,
+ "final_optimum": 0.16666666666666666,
+ "final_support_types": [
+  {
+   "label": "(5; 5,5,8+,5,8+)",
+   "weight": 0.3333333333333333
+  }
+ ],
+ "final_support_y": 0.6666666666666666,
+ "final_support_pairs": [
+  {
+   "du": 5,
+   "dv": 5,
+   "U": [
+    5,
+    8,
+    5,
+    8
+   ],
+   "V": [
+    5,
+    8
+   ],
+   "weight": 0.3333333333333333,
+   "big_neighbours": 3,
+   "small_core": 5,
+   "candidates_within_bound": 2,
+   "candidates_beyond_bound": 0,
+   "smallest_ring_beyond_bound": null
+  },
+  {
+   "du": 5,
+   "dv": 5,
+   "U": [
+    8,
+    5,
+    5,
+    8
+   ],
+   "V": [
+    5,
+    5
+   ],
+   "weight": 0.3333333333333333,
+   "big_neighbours": 2,
+   "small_core": 6,
+   "candidates_within_bound": 9,
+   "candidates_beyond_bound": 0,
+   "smallest_ring_beyond_bound": null
+  }
+ ]
+}

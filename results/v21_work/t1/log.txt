@@ -1,0 +1,300 @@
+Runde 1
+  LP: 2 Schritte, 2 s, 8424 Fälle, 753 Muster, Verstösse 0.0000, Regeln mit Gewicht 67, Summe 43.5, nach Rundung verletzt 4
+  Grad 7: 1337 Funde, 1337 neu, grösste Endladung 0.90, geschlossen False, 450 Aufgaben, 2367 wartend, 0 Fehler, 62 s
+  Grad 8: 8 Funde, 8 neu, grösste Endladung 0.73, geschlossen False, 69 Aufgaben, 208 wartend, 0 Fehler, 20 s
+  Grad 9: 3 Funde, 3 neu, grösste Endladung 0.73, geschlossen False, 61 Aufgaben, 21 wartend, 0 Fehler, 20 s
+  Grad 10: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 13 Aufgaben, 5 wartend, 0 Fehler, 20 s
+  Grad 11: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 1 Aufgaben, 1 wartend, 0 Fehler, 20 s
+  Runde 1: 146 s
+Runde 2
+  LP: 2 Schritte, 1 s, 9772 Fälle, 793 Muster, Verstösse 0.0000, Regeln mit Gewicht 40, Summe 24.3, nach Rundung verletzt 14
+  Grad 7: 1466 Funde, 1466 neu, grösste Endladung 1.32, geschlossen False, 389 Aufgaben, 3686 wartend, 0 Fehler, 63 s
+  Grad 8: 70 Funde, 70 neu, grösste Endladung 1.00, geschlossen False, 102 Aufgaben, 212 wartend, 0 Fehler, 20 s
+  Grad 9: 88 Funde, 88 neu, grösste Endladung 1.02, geschlossen False, 126 Aufgaben, 53 wartend, 0 Fehler, 20 s
+  Grad 10: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 15 Aufgaben, 3 wartend, 0 Fehler, 20 s
+  Grad 11: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 1 Aufgaben, 1 wartend, 0 Fehler, 20 s
+  Runde 2: 147 s
+Runde 3
+  LP: 2 Schritte, 2 s, 11396 Fälle, 839 Muster, Verstösse 0.0000, Regeln mit Gewicht 43, Summe 14.3, nach Rundung verletzt 25
+  Grad 7: 4001 Funde, 4001 neu, grösste Endladung 0.60, geschlossen False, 1131 Aufgaben, 6406 wartend, 0 Fehler, 51 s
+  Grad 8: 19 Funde, 19 neu, grösste Endladung 0.40, geschlossen False, 63 Aufgaben, 104 wartend, 0 Fehler, 20 s
+  Grad 9: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 5 Aufgaben, 5 wartend, 0 Fehler, 20 s
+  Runde 3: 96 s
+Runde 4
+  LP: 1 Schritte, 0 s, 15416 Fälle, 839 Muster, Verstösse 0.0000, Regeln mit Gewicht 50, Summe 14.8, nach Rundung verletzt 22
+  Grad 7: 1987 Funde, 1987 neu, grösste Endladung 1.53, geschlossen False, 559 Aufgaben, 4868 wartend, 0 Fehler, 143 s
+  Grad 8: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 13 Aufgaben, 20 wartend, 0 Fehler, 20 s
+  Grad 9: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 53 Aufgaben, 16 wartend, 0 Fehler, 20 s
+  Runde 4: 189 s
+Runde 5
+  LP: 1 Schritte, 0 s, 17403 Fälle, 839 Muster, Verstösse 0.0000, Regeln mit Gewicht 82, Summe 28.7, nach Rundung verletzt 22
+  Grad 7: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 0 Aufgaben, 1 wartend, 0 Fehler, 110 s
+  Grad 8: 21 Funde, 21 neu, grösste Endladung 0.37, geschlossen False, 47 Aufgaben, 203 wartend, 0 Fehler, 20 s
+  Grad 9: 1 Funde, 1 neu, grösste Endladung 0.30, geschlossen False, 45 Aufgaben, 22 wartend, 0 Fehler, 20 s
+  Runde 5: 155 s
+Runde 6
+  LP: 1 Schritte, 0 s, 17425 Fälle, 839 Muster, Verstösse 0.0000, Regeln mit Gewicht 81, Summe 28.8, nach Rundung verletzt 60
+  Grad 7: 1419 Funde, 1415 neu, grösste Endladung 1.85, geschlossen False, 525 Aufgaben, 2431 wartend, 0 Fehler, 114 s
+  Grad 8: 36 Funde, 36 neu, grösste Endladung 0.63, geschlossen False, 50 Aufgaben, 176 wartend, 0 Fehler, 20 s
+  Grad 9: 20 Funde, 20 neu, grösste Endladung 0.25, geschlossen False, 62 Aufgaben, 34 wartend, 0 Fehler, 20 s
+  Runde 6: 161 s
+Runde 7
+  LP: 2 Schritte, 3 s, 18896 Fälle, 894 Muster, Verstösse 0.0000, Regeln mit Gewicht 69, Summe 17.2, nach Rundung verletzt 30
+  Grad 7: 2933 Funde, 2933 neu, grösste Endladung 0.53, geschlossen False, 818 Aufgaben, 5139 wartend, 0 Fehler, 119 s
+  Grad 8: 6 Funde, 6 neu, grösste Endladung 0.10, geschlossen False, 65 Aufgaben, 83 wartend, 0 Fehler, 20 s
+  Grad 9: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 35 Aufgaben, 14 wartend, 0 Fehler, 20 s
+  Runde 7: 167 s
+Runde 8
+  LP: 1 Schritte, 0 s, 21835 Fälle, 894 Muster, Verstösse 0.0000, Regeln mit Gewicht 76, Summe 17.9, nach Rundung verletzt 35
+  Grad 7: 1342 Funde, 1342 neu, grösste Endladung 0.77, geschlossen False, 503 Aufgaben, 2471 wartend, 0 Fehler, 114 s
+  Grad 8: 0 Funde, 0 neu, grösste Endladung 0.00, geschlossen False, 55 Aufgaben, 89 wartend, 0 Fehler, 20 s
+Runde 8 (lokal, Marge 0.15)
+  LP: 1 Schritte, 1 s, 21835 Fälle, 894 Muster, Verstösse 0.0000, Regeln mit Gewicht 123, Summe 41.2, nach Rundung verletzt 0
+  Grad 7: 4739 Funde, 3493 neu, grösste Endladung 2.47, 16 s
+  Grad 8: 101 Funde, 100 neu, grösste Endladung 0.68, 2 s
+  Grad 9: 0 Funde, 0 neu, grösste Endladung 0.00, 1 s
+  Runde 8: 3593 neue Fälle, 26 s
+Runde 9 (lokal, Marge 0.15)
+  LP: 2 Schritte, 9 s, 25428 Fälle, 968 Muster, Verstösse 0.0000, Regeln mit Gewicht 132, Summe 59.8, nach Rundung verletzt 0
+Runde 9 (lokal, Marge 0.15)
+  LP: 3 Schritte, 16 s, 25428 Fälle, 1036 Muster, Verstösse 0.0000, Regeln mit Gewicht 122, Summe 41.9, nach Rundung verletzt 0
+  Grad 7: 2168 Funde, 1430 neu, 1430 übernommen, grösste Endladung 2.66, 10 s
+  Grad 8: 247 Funde, 201 neu, 201 übernommen, grösste Endladung 1.50, 3 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 9: 1631 neue Fälle, 45 s
+Runde 10 (lokal, Marge 0.15)
+  LP: 2 Schritte, 11 s, 27059 Fälle, 1086 Muster, Verstösse 0.0000, Regeln mit Gewicht 198, Summe 97.4, nach Rundung verletzt 0
+Runde 10 (lokal, Marge 0.15)
+  LP: 2 Schritte, 13 s, 27059 Fälle, 951 Muster, Verstösse 0.0000, Regeln mit Gewicht 191, Summe 102.8, nach Rundung verletzt 0
+  Grad 7: 3956 Funde, 2556 neu, 2556 übernommen, grösste Endladung 2.15, 18 s
+  Grad 8: 1244 Funde, 625 neu, 625 übernommen, grösste Endladung 2.48, 5 s
+  Grad 9: 287 Funde, 88 neu, 88 übernommen, grösste Endladung 0.88, 5 s
+  Runde 10: 3269 neue Fälle, 65 s
+Runde 11 (lokal, Marge 0.15)
+  LP: 3 Schritte, 27 s, 30328 Fälle, 1078 Muster, Verstösse 0.0000, Regeln mit Gewicht 214, Summe 84.3, nach Rundung verletzt 0
+  Grad 7: 6550 Funde, 4112 neu, 4000 übernommen, grösste Endladung 2.45, 18 s
+  Grad 8: 214 Funde, 190 neu, 190 übernommen, grösste Endladung 0.78, 5 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 11: 4190 neue Fälle, 67 s
+Runde 12 (lokal, Marge 0.15)
+  LP: 40 Schritte, 256 s, 34518 Fälle, 1628 Muster, Verstösse 1.7494, Regeln mit Gewicht 193, Summe 52.2, nach Rundung verletzt 3
+  LP mit dieser Marge nicht lösbar, neue Marge 0.1
+Runde 12 (lokal, Marge 0.15)
+  LP: Schrittgrenze erreicht
+  LP: 60 Lösungen, 108 s, 34518 Fälle, davon 4039 im LP, 1659 Muster, Verstösse 1.7494, Regeln mit Gewicht 129, Summe 37.5, nach Rundung verletzt 65
+  LP mit dieser Marge nicht lösbar, neue Marge 0.1
+  LP: 33 Lösungen, 104 s, 34518 Fälle, davon 4039 im LP, 1818 Muster, Verstösse 1.1717, Regeln mit Gewicht 132, Summe 28.3, nach Rundung verletzt 88
+  LP mit dieser Marge nicht lösbar, neue Marge 0.05
+  LP: 38 Lösungen, 90 s, 34518 Fälle, davon 4039 im LP, 2000 Muster, Verstösse 0.5915, Regeln mit Gewicht 112, Summe 22.5, nach Rundung verletzt 115
+  LP mit dieser Marge nicht lösbar, neue Marge 0.0
+  LP: 4 Lösungen, 32 s, 34518 Fälle, davon 4189 im LP, 2000 Muster, Verstösse 0.0000, Regeln mit Gewicht 104, Summe 17.9, nach Rundung verletzt 310
+  Grad 7: 18375 Funde, 9092 neu, 4000 übernommen, grösste Endladung 1.75, 18 s
+  Grad 8: 779 Funde, 407 neu, 407 übernommen, grösste Endladung 1.05, 3 s
+  Grad 9: 304 Funde, 20 neu, 20 übernommen, grösste Endladung 0.01, 3 s
+  Runde 12: 4427 neue Fälle, 358 s
+Runde 13 (lokal, Marge 0.0)
+  LP: 7 Lösungen, 37 s, 38945 Fälle, davon 5956 im LP, 2000 Muster, Verstösse 0.0000, Regeln mit Gewicht 163, Summe 29.4, nach Rundung verletzt 377
+  Grad 7: 15604 Funde, 8219 neu, 4000 übernommen, grösste Endladung 2.07, 15 s
+  Grad 8: 1753 Funde, 829 neu, 829 übernommen, grösste Endladung 0.87, 4 s
+  Grad 9: 117 Funde, 1 neu, 1 übernommen, grösste Endladung 0.01, 2 s
+  Runde 13: 4830 neue Fälle, 59 s
+Runde 14 (lokal, Marge 0.0)
+  LP: 6 Lösungen, 43 s, 43775 Fälle, davon 7764 im LP, 2000 Muster, Verstösse 0.0000, Regeln mit Gewicht 191, Summe 41.5, nach Rundung verletzt 419
+  Grad 7: 10455 Funde, 6007 neu, 4000 übernommen, grösste Endladung 1.34, 11 s
+  Grad 8: 1583 Funde, 625 neu, 625 übernommen, grösste Endladung 1.00, 3 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 14: 4625 neue Fälle, 60 s
+Runde 15 (lokal, Marge 0.0)
+Runde 15 (lokal, Marge 0.0)
+  LP: 6 Lösungen, 15 s, 48400 Fälle, davon 4419 im LP, 2000 Muster, Verstösse 0.0000, Regeln mit Gewicht 221, Summe 56.3, nach Rundung verletzt 370
+  Grad 7: 12685 Funde, 6908 neu, 4000 übernommen, grösste Endladung 1.50, 15 s
+  Grad 8: 1193 Funde, 476 neu, 476 übernommen, grösste Endladung 0.87, 5 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 1 s
+  Runde 15: 4476 neue Fälle, 37 s
+Runde 16 (lokal, Marge 0.0)
+  LP: 6 Lösungen, 9 s, 52876 Fälle, davon 6759 im LP, 2000 Muster, Verstösse 0.0000, Regeln mit Gewicht 244, Summe 87.9, nach Rundung verletzt 959
+  Grad 7: 21798 Funde, 11927 neu, 4000 übernommen, grösste Endladung 2.98, 27 s
+  Grad 8: 5839 Funde, 2981 neu, 2981 übernommen, grösste Endladung 3.50, 11 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 1 s
+  Runde 16: 6981 neue Fälle, 48 s
+Runde 17 (lokal, Marge 0.0)
+  LP: 9 Lösungen, 18 s, 59857 Fälle, davon 4975 im LP, 2078 Muster, Verstösse 0.0000, Regeln mit Gewicht 238, Summe 57.1, nach Rundung verletzt 712
+  Grad 7: 17674 Funde, 8687 neu, 4000 übernommen, grösste Endladung 1.59, 19 s
+  Grad 8: 1592 Funde, 639 neu, 639 übernommen, grösste Endladung 0.69, 5 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 1 s
+  Runde 17: 4639 neue Fälle, 43 s
+Runde 18 (lokal, Marge 0.0)
+  LP: 7 Lösungen, 15 s, 64496 Fälle, davon 7241 im LP, 2078 Muster, Verstösse 0.0000, Regeln mit Gewicht 295, Summe 85.4, nach Rundung verletzt 1271
+  Grad 7: 15235 Funde, 7099 neu, 4000 übernommen, grösste Endladung 2.88, 21 s
+  Grad 8: 4003 Funde, 824 neu, 824 übernommen, grösste Endladung 1.03, 10 s
+  Grad 9: 54 Funde, 36 neu, 36 übernommen, grösste Endladung 0.16, 2 s
+  Runde 18: 4860 neue Fälle, 48 s
+Runde 19 (lokal, Marge 0.0)
+  LP: 11 Lösungen, 27 s, 69356 Fälle, davon 6730 im LP, 2156 Muster, Verstösse 0.0000, Regeln mit Gewicht 305, Summe 76.0, nach Rundung verletzt 1541
+  Grad 7: 18566 Funde, 8889 neu, 4000 übernommen, grösste Endladung 2.15, 25 s
+  Grad 8: 8713 Funde, 3258 neu, 3258 übernommen, grösste Endladung 1.00, 14 s
+  Grad 9: 10 Funde, 6 neu, 6 übernommen, grösste Endladung 0.18, 2 s
+  Runde 19: 7264 neue Fälle, 68 s
+Runde 20 (lokal, Marge 0.0)
+  LP: 7 Lösungen, 21 s, 76620 Fälle, davon 5321 im LP, 2156 Muster, Verstösse 0.0000, Regeln mit Gewicht 372, Summe 127.7, nach Rundung verletzt 1283
+  Grad 7: 20695 Funde, 8409 neu, 4000 übernommen, grösste Endladung 2.58, 28 s
+  Grad 8: 7970 Funde, 3401 neu, 3401 übernommen, grösste Endladung 1.23, 17 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 20: 7401 neue Fälle, 68 s
+Runde 21 (lokal, Marge 0.0)
+  LP: 9 Lösungen, 27 s, 84021 Fälle, davon 8841 im LP, 2232 Muster, Verstösse 0.0000, Regeln mit Gewicht 377, Summe 102.9, nach Rundung verletzt 1182
+  Grad 7: 26483 Funde, 12208 neu, 4000 übernommen, grösste Endladung 2.41, 28 s
+  Grad 8: 3228 Funde, 982 neu, 982 übernommen, grösste Endladung 1.18, 10 s
+  Grad 9: 24 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 21: 4982 neue Fälle, 66 s
+Runde 22 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 30 s, 89003 Fälle, davon 7699 im LP, 2309 Muster, Verstösse 0.0000, Regeln mit Gewicht 421, Summe 99.7, nach Rundung verletzt 1043
+  Grad 7: 25507 Funde, 11287 neu, 4000 übernommen, grösste Endladung 1.96, 34 s
+  Grad 8: 2611 Funde, 747 neu, 747 übernommen, grösste Endladung 0.94, 9 s
+  Grad 9: 300 Funde, 153 neu, 153 übernommen, grösste Endladung 0.28, 4 s
+  Runde 22: 4900 neue Fälle, 76 s
+Runde 23 (lokal, Marge 0.0)
+  LP: 10 Lösungen, 46 s, 93903 Fälle, davon 8934 im LP, 2386 Muster, Verstösse 0.0000, Regeln mit Gewicht 499, Summe 107.6, nach Rundung verletzt 2203
+  Grad 7: 26773 Funde, 11212 neu, 4000 übernommen, grösste Endladung 1.26, 37 s
+  Grad 8: 6080 Funde, 1004 neu, 1004 übernommen, grösste Endladung 1.46, 16 s
+  Grad 9: 24 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 23: 5004 neue Fälle, 101 s
+Runde 24 (lokal, Marge 0.0)
+  LP: 6 Lösungen, 32 s, 98907 Fälle, davon 8008 im LP, 2386 Muster, Verstösse 0.0000, Regeln mit Gewicht 614, Summe 189.6, nach Rundung verletzt 1255
+  Grad 7: 21765 Funde, 10121 neu, 4000 übernommen, grösste Endladung 2.04, 25 s
+  Grad 8: 7912 Funde, 2377 neu, 2377 übernommen, grösste Endladung 4.59, 15 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 1 s
+  Runde 24: 6377 neue Fälle, 74 s
+Runde 25 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 44 s, 105284 Fälle, davon 8444 im LP, 2465 Muster, Verstösse 0.0000, Regeln mit Gewicht 550, Summe 113.2, nach Rundung verletzt 1735
+  Grad 7: 26782 Funde, 8952 neu, 4000 übernommen, grösste Endladung 1.07, 32 s
+  Grad 8: 6394 Funde, 1876 neu, 1876 übernommen, grösste Endladung 1.09, 14 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 25: 5876 neue Fälle, 92 s
+Runde 26 (lokal, Marge 0.0)
+  LP: 9 Lösungen, 48 s, 111160 Fälle, davon 8697 im LP, 2539 Muster, Verstösse 0.0000, Regeln mit Gewicht 543, Summe 101.0, nach Rundung verletzt 2194
+  Grad 7: 22710 Funde, 7939 neu, 4000 übernommen, grösste Endladung 1.50, 27 s
+  Grad 8: 9547 Funde, 1305 neu, 1305 übernommen, grösste Endladung 1.02, 24 s
+  Grad 9: 922 Funde, 4 neu, 4 übernommen, grösste Endladung 0.00, 8 s
+  Runde 26: 5309 neue Fälle, 106 s
+Runde 27 (lokal, Marge 0.0)
+  LP: 6 Lösungen, 38 s, 116469 Fälle, davon 9495 im LP, 2539 Muster, Verstösse 0.0000, Regeln mit Gewicht 622, Summe 137.2, nach Rundung verletzt 2105
+  Grad 7: 18100 Funde, 5748 neu, 4000 übernommen, grösste Endladung 1.67, 24 s
+  Grad 8: 6884 Funde, 887 neu, 887 übernommen, grösste Endladung 1.40, 16 s
+  Grad 9: 24 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 27: 4887 neue Fälle, 81 s
+Runde 28 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 51 s, 121356 Fälle, davon 9813 im LP, 1401 Muster, Verstösse 0.0000, Regeln mit Gewicht 613, Summe 113.0, nach Rundung verletzt 2479
+  Grad 7: 22009 Funde, 7356 neu, 4000 übernommen, grösste Endladung 1.20, 24 s
+  Grad 8: 9597 Funde, 1114 neu, 1114 übernommen, grösste Endladung 0.55, 17 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 1 s
+  Runde 28: 5114 neue Fälle, 93 s
+Runde 29 (lokal, Marge 0.0)
+  LP: 9 Lösungen, 57 s, 126470 Fälle, davon 11185 im LP, 1467 Muster, Verstösse 0.0000, Regeln mit Gewicht 596, Summe 127.3, nach Rundung verletzt 3586
+  Grad 7: 23916 Funde, 7010 neu, 4000 übernommen, grösste Endladung 1.34, 17 s
+  Grad 8: 9276 Funde, 1085 neu, 1085 übernommen, grösste Endladung 0.53, 15 s
+  Grad 9: 958 Funde, 0 neu, 0 übernommen, grösste Endladung 0.02, 6 s
+  Runde 29: 5085 neue Fälle, 96 s
+Runde 30 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 60 s, 131555 Fälle, davon 11485 im LP, 1495 Muster, Verstösse 0.0000, Regeln mit Gewicht 643, Summe 140.3, nach Rundung verletzt 4775
+  Grad 7: 34725 Funde, 9188 neu, 4000 übernommen, grösste Endladung 1.19, 22 s
+  Grad 8: 8281 Funde, 1283 neu, 1283 übernommen, grösste Endladung 0.57, 10 s
+  Grad 9: 958 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 6 s
+  Runde 30: 5283 neue Fälle, 98 s
+Runde 31 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 74 s, 136838 Fälle, davon 10600 im LP, 1571 Muster, Verstösse 0.0000, Regeln mit Gewicht 720, Summe 181.7, nach Rundung verletzt 2395
+  Grad 7: 30807 Funde, 10666 neu, 4000 übernommen, grösste Endladung 1.85, 41 s
+  Grad 8: 10765 Funde, 3207 neu, 3207 übernommen, grösste Endladung 1.17, 31 s
+  Grad 9: 102 Funde, 70 neu, 70 übernommen, grösste Endladung 0.14, 3 s
+  Runde 31: 7277 neue Fälle, 148 s
+Runde 32 (lokal, Marge 0.0)
+  LP: 12 Lösungen, 205 s, 144115 Fälle, davon 11404 im LP, 1685 Muster, Verstösse 0.0000, Regeln mit Gewicht 778, Summe 152.1, nach Rundung verletzt 2387
+  Grad 7: 23705 Funde, 8442 neu, 4000 übernommen, grösste Endladung 2.70, 82 s
+  Grad 8: 11033 Funde, 2400 neu, 2400 übernommen, grösste Endladung 1.40, 50 s
+  Grad 9: 497 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 12 s
+  Runde 32: 6400 neue Fälle, 348 s
+Runde 33 (lokal, Marge 0.0)
+  LP: 10 Lösungen, 139 s, 150515 Fälle, davon 12021 im LP, 1823 Muster, Verstösse 0.0000, Regeln mit Gewicht 883, Summe 162.0, nach Rundung verletzt 3485
+  Grad 7: 31506 Funde, 8040 neu, 4000 übernommen, grösste Endladung 1.43, 58 s
+  Grad 8: 9550 Funde, 1005 neu, 1005 übernommen, grösste Endladung 0.45, 17 s
+  Grad 9: 781 Funde, 162 neu, 162 übernommen, grösste Endladung 0.00, 5 s
+  Runde 33: 5167 neue Fälle, 218 s
+Runde 34 (lokal, Marge 0.0)
+  LP: 14 Lösungen, 259 s, 155682 Fälle, davon 12920 im LP, 2014 Muster, Verstösse 0.0000, Regeln mit Gewicht 987, Summe 160.3, nach Rundung verletzt 4853
+  Grad 7: 36262 Funde, 8962 neu, 4000 übernommen, grösste Endladung 1.78, 84 s
+  Grad 8: 14480 Funde, 1426 neu, 1426 übernommen, grösste Endladung 1.17, 47 s
+  Grad 9: 1487 Funde, 197 neu, 197 übernommen, grösste Endladung 0.06, 22 s
+  Runde 34: 5623 neue Fälle, 412 s
+Runde 35 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 315 s, 161305 Fälle, davon 14304 im LP, 2056 Muster, Verstösse 0.0000, Regeln mit Gewicht 985, Summe 165.5, nach Rundung verletzt 4126
+  Grad 7: 42916 Funde, 9171 neu, 4000 übernommen, grösste Endladung 1.62, 204 s
+  Grad 8: 5237 Funde, 705 neu, 705 übernommen, grösste Endladung 1.00, 42 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 4 s
+  Runde 35: 4705 neue Fälle, 566 s
+Runde 36 (lokal, Marge 0.0)
+  LP: 9 Lösungen, 411 s, 166010 Fälle, davon 15626 im LP, 2104 Muster, Verstösse -0.0000, Regeln mit Gewicht 982, Summe 162.0, nach Rundung verletzt 3989
+  Grad 7: 33945 Funde, 7484 neu, 4000 übernommen, grösste Endladung 1.90, 45 s
+  Grad 8: 14483 Funde, 2548 neu, 2548 übernommen, grösste Endladung 1.19, 21 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 1 s
+  Runde 36: 6548 neue Fälle, 478 s
+Runde 37 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 500 s, 172558 Fälle, davon 16992 im LP, 2167 Muster, Verstösse 0.0000, Regeln mit Gewicht 1146, Summe 202.1, nach Rundung verletzt 6130
+  Grad 7: 50815 Funde, 7959 neu, 4000 übernommen, grösste Endladung 1.56, 99 s
+  Grad 8: 10799 Funde, 3345 neu, 3345 übernommen, grösste Endladung 3.15, 26 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 37: 7345 neue Fälle, 629 s
+Runde 38 (lokal, Marge 0.0)
+  LP: 11 Lösungen, 397 s, 179903 Fälle, davon 17360 im LP, 2254 Muster, Verstösse 0.0000, Regeln mit Gewicht 1157, Summe 152.9, nach Rundung verletzt 6989
+  Grad 7: 48018 Funde, 9032 neu, 4000 übernommen, grösste Endladung 1.02, 44 s
+  Grad 8: 5725 Funde, 881 neu, 881 übernommen, grösste Endladung 0.93, 20 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 38: 4881 neue Fälle, 464 s
+Runde 39 (lokal, Marge 0.0)
+  LP: 10 Lösungen, 302 s, 184784 Fälle, davon 16883 im LP, 2293 Muster, Verstösse 0.0000, Regeln mit Gewicht 1081, Summe 141.7, nach Rundung verletzt 6096
+  Grad 7: 56583 Funde, 8526 neu, 4000 übernommen, grösste Endladung 0.93, 48 s
+  Grad 8: 5808 Funde, 1231 neu, 1231 übernommen, grösste Endladung 0.69, 11 s
+  Grad 9: 497 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 4 s
+  Runde 39: 5231 neue Fälle, 365 s
+Runde 40 (lokal, Marge 0.0)
+  LP: 6 Lösungen, 218 s, 190015 Fälle, davon 18367 im LP, 2285 Muster, Verstösse 0.0000, Regeln mit Gewicht 1221, Summe 185.6, nach Rundung verletzt 7714
+  Grad 7: 53013 Funde, 7510 neu, 4000 übernommen, grösste Endladung 1.40, 33 s
+  Grad 8: 13653 Funde, 2233 neu, 2233 übernommen, grösste Endladung 0.79, 25 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 40: 6233 neue Fälle, 278 s
+Runde 41 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 318 s, 196248 Fälle, davon 19201 im LP, 2330 Muster, Verstösse 0.0000, Regeln mit Gewicht 1165, Summe 147.5, nach Rundung verletzt 8408
+  Grad 7: 56666 Funde, 7999 neu, 4000 übernommen, grösste Endladung 0.63, 62 s
+  Grad 8: 7496 Funde, 516 neu, 516 übernommen, grösste Endladung 0.35, 16 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 41: 4516 neue Fälle, 399 s
+Runde 42 (lokal, Marge 0.0)
+  LP: 8 Lösungen, 392 s, 200764 Fälle, davon 20660 im LP, 2305 Muster, Verstösse 0.0000, Regeln mit Gewicht 1212, Summe 163.2, nach Rundung verletzt 10404
+  Grad 7: 64433 Funde, 6941 neu, 4000 übernommen, grösste Endladung 0.47, 100 s
+  Grad 8: 10137 Funde, 859 neu, 859 übernommen, grösste Endladung 0.47, 16 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 2 s
+  Runde 42: 4859 neue Fälle, 511 s
+Runde 43 (lokal, Marge 0.0)
+  LP: 5 Lösungen, 235 s, 205623 Fälle, davon 21261 im LP, 2274 Muster, Verstösse 0.0000, Regeln mit Gewicht 1250, Summe 174.8, nach Rundung verletzt 9583
+  Grad 7: 69797 Funde, 4572 neu, 4000 übernommen, grösste Endladung 0.74, 115 s
+  Grad 8: 1914 Funde, 12 neu, 12 übernommen, grösste Endladung 0.82, 10 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 43: 4012 neue Fälle, 363 s
+Runde 44 (lokal, Marge 0.0)
+  LP: 7 Lösungen, 390 s, 209635 Fälle, davon 21787 im LP, 2317 Muster, Verstösse 0.0000, Regeln mit Gewicht 1276, Summe 155.6, nach Rundung verletzt 12511
+  Grad 7: 68114 Funde, 2930 neu, 2930 übernommen, grösste Endladung 1.13, 97 s
+  Grad 8: 1032 Funde, 156 neu, 156 übernommen, grösste Endladung 0.05, 10 s
+  Grad 9: 0 Funde, 0 neu, 0 übernommen, grösste Endladung 0.00, 3 s
+  Runde 44: 3086 neue Fälle, 500 s
+Runde 45 (lokal, Marge 0.0)
+  LP: 5 Lösungen, 286 s, 212721 Fälle, davon 22841 im LP, 2269 Muster, Verstösse 0.0000, Regeln mit Gewicht 1337, Summe 168.6, nach Rundung verletzt 10403
+  Grad 7: 57402 Funde, 3333 neu, 3333 übernommen, grösste Endladung 0.99, 72 s
+  Grad 8: 7908 Funde, 1136 neu, 1136 übernommen, grösste Endladung 0.35, 12 s
+  Grad 9: 1297 Funde, 0 neu, 0 übernommen, grösste Endladung 0.02, 8 s
+  Runde 45: 4469 neue Fälle, 379 s
+Runde 46 (lokal, Marge 0.0)
+  LP: 5 Lösungen, 417 s, 217190 Fälle, davon 23623 im LP, 2222 Muster, Verstösse 0.0000, Regeln mit Gewicht 1370, Summe 183.8, nach Rundung verletzt 11453
+  Grad 7: 68851 Funde, 4870 neu, 4000 übernommen, grösste Endladung 1.55, 91 s
+  Grad 8: 4056 Funde, 508 neu, 508 übernommen, grösste Endladung 0.60, 18 s
+  Grad 9: 1297 Funde, 0 neu, 0 übernommen, grösste Endladung 0.02, 11 s
+  Runde 46: 4508 neue Fälle, 538 s
+Runde 47 (lokal, Marge 0.0)

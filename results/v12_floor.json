@@ -1,0 +1,141 @@
+{
+ "n": 30,
+ "degree_5": 24,
+ "degree_8": 6,
+ "four_colourable": true,
+ "types": {
+  "(5; 5,5,8+,5,8+)": 24
+ },
+ "model_charge": "12",
+ "normalised_charge": "1/6",
+ "pair_patterns": 2,
+ "feasible_in_final_state": {
+  "v12_fast_state_K10": true,
+  "v12_fast_state_K11": true,
+  "v12_fast_state_K12": true,
+  "v12_fast_state_K13": true,
+  "v12_fast_state_K14": true,
+  "v12_fast_state_K15": true,
+  "v12_fast_state_K16": true,
+  "v12_fast_state_K6": true,
+  "v12_fast_state_K7": true,
+  "v12_fast_state_K8": true,
+  "v12_fast_state_K9": true,
+  "v12_pub_state_K10": true,
+  "v12_pub_state_K11": true,
+  "v12_pub_state_K12": true,
+  "v12_pub_state_K9": true,
+  "v12_pyfs_state_K10": true,
+  "v12_pyfs_state_K11": true,
+  "v12_pyfs_state_K9": true,
+  "v12_run_state_K10": true,
+  "v12_run_state_K11": true,
+  "v12_run_state_K9": true
+ },
+ "generic_fragments": {
+  "fragments": 3,
+  "candidates": 61,
+  "tested": 61,
+  "d_reducible": 0,
+  "largest_ring": 8
+ },
+ "only_degree_5": {
+  "sets": 307,
+  "disks": 32,
+  "d_reducible": 0,
+  "published": 0,
+  "smallest_d_reducible": null,
+  "smallest_published": null,
+  "by_ring": {
+   "5": [
+    1,
+    0
+   ],
+   "6": [
+    2,
+    0
+   ],
+   "7": [
+    2,
+    0
+   ],
+   "8": [
+    5,
+    0
+   ],
+   "9": [
+    7,
+    0
+   ],
+   "10": [
+    12,
+    0
+   ],
+   "11": [
+    3,
+    0
+   ]
+  }
+ },
+ "with_degree_8": {
+  "sets": 28951,
+  "disks": 368,
+  "d_reducible": 7,
+  "published": 2,
+  "smallest_d_reducible": {
+   "ring": 9,
+   "size": 6,
+   "degrees": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    8
+   ]
+  },
+  "smallest_published": {
+   "ring": 9,
+   "size": 6,
+   "degrees": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    8
+   ],
+   "source": "rsst_633:7322.122"
+  },
+  "by_ring": {
+   "8": [
+    1,
+    0
+   ],
+   "9": [
+    13,
+    4
+   ],
+   "10": [
+    39,
+    3
+   ],
+   "11": [
+    58,
+    0
+   ],
+   "12": [
+    63,
+    0
+   ],
+   "13": [
+    90,
+    0
+   ],
+   "14": [
+    104,
+    0
+   ]
+  }
+ }
+}

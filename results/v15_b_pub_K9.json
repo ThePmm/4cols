@@ -1,0 +1,107 @@
+{
+ "k_ring": 9,
+ "type_oracle": {
+  "candidates": 6360,
+  "new_tests": 0,
+  "types_removed": 0
+ },
+ "big_upfront": {
+  "candidates": 23,
+  "new_tests": 0,
+  "new_templates": 2,
+  "types_removed": 0
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "optimum": 0.10101010101010106,
+   "support_small_types": 10,
+   "support_pairs": 42,
+   "support_big_types": 0,
+   "y_total": 0.0,
+   "lp_seconds": 271.0,
+   "twin_classes": 26367,
+   "aggregated_pair_columns": 42815,
+   "new_pair_templates": 0,
+   "pairs_removed": 0,
+   "new_big_templates": 0,
+   "big_types_removed": 0,
+   "small_types_removed": 0,
+   "new_tests": 0,
+   "oracle_seconds": 0.9
+  }
+ ],
+ "final_optimum": 0.10101010101010106,
+ "allowed": {
+  "small_types": 2896,
+  "pairs": 751688,
+  "big_types": {
+   "8": 7965,
+   "9": 28878,
+   "10": 104968,
+   "11": 381304
+  }
+ },
+ "pair_templates": 0,
+ "big_templates": 2,
+ "soundness_checks_pairs": 0,
+ "soundness_checks_big": 0,
+ "support": {
+  "small_types": [
+   {
+    "label": "(5; 5,5,7,7,7)",
+    "weight": 0.24242424242424243
+   },
+   {
+    "label": "(7; 5,5,7,5,5,7,7)",
+    "weight": 0.16161616161616163
+   },
+   {
+    "label": "(7; 5,7,5,7,5,7,7)",
+    "weight": 0.12121212121212123
+   },
+   {
+    "label": "(5; 5,5,6,7,7)",
+    "weight": 0.10101010101010102
+   },
+   {
+    "label": "(5; 5,5,7,7,6)",
+    "weight": 0.10101010101010102
+   },
+   {
+    "label": "(7; 5,6,5,7,7,7,7)",
+    "weight": 0.10101010101010102
+   },
+   {
+    "label": "(5; 5,7,7,7,7)",
+    "weight": 0.060606060606060615
+   },
+   {
+    "label": "(6; 5,5,7,5,5,7)",
+    "weight": 0.05050505050505051
+   },
+   {
+    "label": "(7; 5,5,5,7,5,5,7)",
+    "weight": 0.04040404040404041
+   },
+   {
+    "label": "(5; 5,5,7,5,7)",
+    "weight": 0.020202020202020204
+   }
+  ],
+  "y": {},
+  "pairs": 42,
+  "big_types": []
+ },
+ "seconds": 280.6,
+ "stage": "b",
+ "variant": "pub",
+ "exact": true,
+ "passes_last_solve": 5,
+ "refined_types": 496,
+ "types_with_copies": 0,
+ "big_types_in_lp": 14082,
+ "lp_rows": 78584,
+ "lp_columns": 189763,
+ "v14_optimum": 0.1115461963431265
+}

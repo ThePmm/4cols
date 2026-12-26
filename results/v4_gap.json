@@ -1,0 +1,140 @@
+{
+ "seed": 20261224,
+ "by_k": [
+  {
+   "k": 5,
+   "mode": "alle Mengen",
+   "sets": 1023,
+   "psi_nonempty": 503,
+   "support_smaller": 0,
+   "support_empty": 0
+  },
+  {
+   "k": 6,
+   "mode": "Zufallsmengen",
+   "sets": 3000,
+   "psi_nonempty": 1889,
+   "support_smaller": 42,
+   "support_empty": 0
+  },
+  {
+   "k": 7,
+   "mode": "Zufallsmengen",
+   "sets": 3000,
+   "psi_nonempty": 1417,
+   "support_smaller": 166,
+   "support_empty": 0
+  },
+  {
+   "k": 8,
+   "mode": "Zufallsmengen",
+   "sets": 600,
+   "psi_nonempty": 213,
+   "support_smaller": 43,
+   "support_empty": 0
+  }
+ ],
+ "examples": {
+  "smaller": {
+   "k": 6,
+   "psi": [
+    "010102",
+    "010123",
+    "010201",
+    "010203",
+    "010213",
+    "010231",
+    "012013",
+    "012031",
+    "012101",
+    "012103",
+    "012131",
+    "012301",
+    "012302",
+    "012303",
+    "012313"
+   ],
+   "support": [
+    "010102",
+    "010123",
+    "010201",
+    "010203",
+    "010213",
+    "010231",
+    "012013",
+    "012031",
+    "012101",
+    "012103",
+    "012131",
+    "012301",
+    "012303",
+    "012313"
+   ],
+   "excluded_by_cone": [
+    "012302"
+   ],
+   "certificate_found": true,
+   "certificate_exact": true,
+   "certificate_denominator_bound": 1,
+   "certificate": {
+    "31": "-1",
+    "32": "1",
+    "34": "-1",
+    "43": "1",
+    "44": "-1",
+    "45": "-1",
+    "46": "1",
+    "48": "-1",
+    "51": "1",
+    "52": "-1",
+    "61": "-1"
+   },
+   "rays_confirm_support": true
+  }
+ },
+ "minimal_consistent": [
+  {
+   "k": 4,
+   "minimal_consistent_sets": 4,
+   "search_complete": true,
+   "states": 8,
+   "without_cone_element": 0,
+   "method": "Extremstrahlen (exakt)"
+  },
+  {
+   "k": 5,
+   "minimal_consistent_sets": 12,
+   "search_complete": true,
+   "states": 102,
+   "without_cone_element": 0,
+   "method": "Extremstrahlen (exakt)"
+  },
+  {
+   "k": 6,
+   "minimal_consistent_sets": 405,
+   "search_complete": false,
+   "states": 400001,
+   "without_cone_element": 15,
+   "method": "Extremstrahlen (exakt)",
+   "example": [
+    "010121",
+    "010123",
+    "010212",
+    "010213",
+    "010231",
+    "012012",
+    "012021",
+    "012023",
+    "012101",
+    "012102",
+    "012121",
+    "012123",
+    "012301",
+    "012302",
+    "012303",
+    "012323"
+   ],
+   "example_certificate_exact": true
+  }
+ ]
+}

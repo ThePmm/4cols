@@ -1,0 +1,501 @@
+{
+ "5": {
+  "degree": 5,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": null
+  },
+  "seconds_search": 0.2,
+  "cpu_seconds_search": 0.1,
+  "tasks": 4,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 0,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 96,
+  "tree": {
+   "C": 43,
+   "R": 7,
+   "S": 17,
+   "H": 20
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 43,
+     "R": 7,
+     "S": 17,
+     "H": 20
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 0.2,
+  "seconds_layout": 0.0,
+  "lines": 89,
+  "count": {
+   "C": 43,
+   "R": 7,
+   "S": 17,
+   "H": 20
+  },
+  "max_level": 4,
+  "max_symmetries": 11,
+  "script": "results/v17_work/m3/present5",
+  "reference": {
+   "verified": true,
+   "seconds": 0.0
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 44,
+   "R": 7,
+   "H": 20,
+   "S": 17,
+   "members": 84,
+   "skeleton_tests": 35,
+   "checkbound_nodes": 142,
+   "seconds": 0.2
+  }
+ },
+ "6": {
+  "degree": 6,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": null
+  },
+  "seconds_search": 0.5,
+  "cpu_seconds_search": 0.9,
+  "tasks": 35,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 0,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 1656,
+  "tree": {
+   "C": 364,
+   "R": 50,
+   "S": 56,
+   "H": 259
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 364,
+     "R": 50,
+     "S": 56,
+     "H": 259
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 0.5,
+  "seconds_layout": 0.0,
+  "lines": 731,
+  "count": {
+   "C": 364,
+   "R": 50,
+   "S": 56,
+   "H": 259
+  },
+  "max_level": 9,
+  "max_symmetries": 15,
+  "script": "results/v17_work/m3/present6",
+  "reference": {
+   "verified": true,
+   "seconds": 0.0
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 365,
+   "R": 50,
+   "H": 259,
+   "S": 56,
+   "members": 1215,
+   "skeleton_tests": 1256,
+   "checkbound_nodes": 3041,
+   "seconds": 0.2
+  }
+ },
+ "7": {
+  "degree": 7,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": null
+  },
+  "seconds_search": 20.4,
+  "cpu_seconds_search": 157.8,
+  "tasks": 779,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 1,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 76098,
+  "tree": {
+   "C": 8382,
+   "R": 1212,
+   "S": 297,
+   "H": 6874
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 8382,
+     "R": 1212,
+     "S": 297,
+     "H": 6874
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 20.4,
+  "seconds_layout": 0.1,
+  "lines": 16767,
+  "count": {
+   "C": 8382,
+   "R": 1212,
+   "S": 297,
+   "H": 6874
+  },
+  "max_level": 12,
+  "max_symmetries": 17,
+  "script": "results/v17_work/m3/present7",
+  "reference": {
+   "verified": true,
+   "seconds": 10.4
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 8383,
+   "R": 1212,
+   "H": 6874,
+   "S": 297,
+   "members": 40150,
+   "skeleton_tests": 168905,
+   "checkbound_nodes": 338737,
+   "seconds": 49.5
+  }
+ },
+ "8": {
+  "degree": 8,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": null
+  },
+  "seconds_search": 24.0,
+  "cpu_seconds_search": 184.3,
+  "tasks": 861,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 8,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 69592,
+  "tree": {
+   "C": 8389,
+   "R": 1296,
+   "S": 431,
+   "H": 6663
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 8389,
+     "R": 1296,
+     "S": 431,
+     "H": 6663
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 24.0,
+  "seconds_layout": 0.1,
+  "lines": 16781,
+  "count": {
+   "C": 8389,
+   "R": 1296,
+   "S": 431,
+   "H": 6663
+  },
+  "max_level": 13,
+  "max_symmetries": 16,
+  "script": "results/v17_work/m3/present8",
+  "reference": {
+   "verified": true,
+   "seconds": 4.2
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 8390,
+   "R": 1296,
+   "H": 6663,
+   "S": 431,
+   "members": 42679,
+   "skeleton_tests": 324931,
+   "checkbound_nodes": 770261,
+   "seconds": 28.5
+  }
+ },
+ "9": {
+  "degree": 9,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": 12
+  },
+  "seconds_search": 12.2,
+  "cpu_seconds_search": 82.5,
+  "tasks": 279,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 2,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 14240,
+  "tree": {
+   "C": 3227,
+   "R": 601,
+   "S": 226,
+   "H": 2401
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 2916,
+     "R": 492,
+     "S": 284,
+     "H": 2141
+    },
+    "fits": false
+   },
+   {
+    "wit_depth": 12,
+    "tree": {
+     "C": 3227,
+     "R": 601,
+     "S": 226,
+     "H": 2401
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 25.3,
+  "seconds_layout": 0.0,
+  "lines": 6457,
+  "count": {
+   "C": 3227,
+   "R": 601,
+   "S": 226,
+   "H": 2401
+  },
+  "max_level": 16,
+  "max_symmetries": 15,
+  "script": "results/v17_work/m3/present9",
+  "reference": {
+   "verified": true,
+   "seconds": 1.1
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 3228,
+   "R": 601,
+   "H": 2401,
+   "S": 226,
+   "members": 16947,
+   "skeleton_tests": 297215,
+   "checkbound_nodes": 889007,
+   "seconds": 13.0
+  }
+ },
+ "10": {
+  "degree": 10,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": 12
+  },
+  "seconds_search": 19.6,
+  "cpu_seconds_search": 55.7,
+  "tasks": 87,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 2,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 3118,
+  "tree": {
+   "C": 1011,
+   "R": 124,
+   "S": 146,
+   "H": 742
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 808,
+     "R": 67,
+     "S": 180,
+     "H": 562
+    },
+    "fits": false
+   },
+   {
+    "wit_depth": 12,
+    "tree": {
+     "C": 1011,
+     "R": 124,
+     "S": 146,
+     "H": 742
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 38.3,
+  "seconds_layout": 0.0,
+  "lines": 2025,
+  "count": {
+   "C": 1011,
+   "R": 124,
+   "S": 146,
+   "H": 742
+  },
+  "max_level": 16,
+  "max_symmetries": 16,
+  "script": "results/v17_work/m3/present10",
+  "reference": {
+   "verified": true,
+   "seconds": 0.7
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 1012,
+   "R": 124,
+   "H": 742,
+   "S": 146,
+   "members": 6305,
+   "skeleton_tests": 249696,
+   "checkbound_nodes": 893614,
+   "seconds": 14.2
+  }
+ },
+ "11": {
+  "degree": 11,
+  "options": {
+   "look_k": 4,
+   "look_slack": 8,
+   "slack": 12,
+   "wit_depth": 12
+  },
+  "seconds_search": 23.7,
+  "cpu_seconds_search": 28.7,
+  "tasks": 32,
+  "core_events": {
+   "isofail": 0,
+   "stackov": 0,
+   "elistov": 0,
+   "abort": 0
+  },
+  "open": [],
+  "closed": true,
+  "published_lines": 442,
+  "tree": {
+   "C": 400,
+   "R": 79,
+   "S": 23,
+   "H": 299
+  },
+  "layout_tries": [
+   {
+    "wit_depth": null,
+    "tree": {
+     "C": 182,
+     "R": 15,
+     "S": 39,
+     "H": 129
+    },
+    "fits": false
+   },
+   {
+    "wit_depth": 12,
+    "tree": {
+     "C": 400,
+     "R": 79,
+     "S": 23,
+     "H": 299
+    },
+    "fits": true
+   }
+  ],
+  "seconds_search_all_tries": 46.8,
+  "seconds_layout": 0.0,
+  "lines": 803,
+  "count": {
+   "C": 400,
+   "R": 79,
+   "S": 23,
+   "H": 299
+  },
+  "max_level": 16,
+  "max_symmetries": 13,
+  "script": "results/v17_work/m3/present11",
+  "reference": {
+   "verified": true,
+   "seconds": 0.1
+  },
+  "check": {
+   "confirmed": true,
+   "failed": [],
+   "dispositions": 401,
+   "R": 79,
+   "H": 299,
+   "S": 23,
+   "members": 3165,
+   "skeleton_tests": 36686,
+   "checkbound_nodes": 103659,
+   "seconds": 1.4
+  }
+ }
+}

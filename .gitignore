@@ -1,0 +1,64 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+/.lokal/
+*.dylib
+*.so
+*.o
+a.out
+zaehlen
+/src/fastred/naive
+/src/fastred/libfastred.*.tmp*
+/src/discharge/v19_core.c
+/src/discharge/v20_core.c
+/src/discharge/v21_core.c
+/Vierfarbenbeweis.zip
+/4cols-Quellstand.zip
+/results/v23_work/pruefer.zip
+/mein-lauf.json
+/beweis/mein-lauf.json
+
+# Bezugsquellen und lokale Zusammensetzung stehen in src/discharge/data/QUELLEN.md.
+/src/discharge/data/*
+!/src/discharge/data/QUELLEN.md
+/src/fastred/data/
+/src/discharge/v18_reduce_patch.c
+/src/discharge/v19_regeln_ring15
+/beweis/daten/
+
+# Zwischenstände und Altlasten der Läufe
+/results/**/*.log
+/results/**/*.err
+/results/v17_work/
+/results/v18_work/
+/results/v20_work/
+/results/v21_work/*
+!/results/v21_work/t1/
+/results/v21_work/t1/*
+!/results/v21_work/t1/log.txt
+/results/v23_work/alt/
+/results/v23_work/grafik/
+
+# V19 enthält zahlreiche Kopien der fremden Basisregeln.
+# Für die Prüfung und die Rekonstruktion genügen Liste, Index und Fallbäume.
+/results/v19_work/*
+!/results/v19_work/s5_kopf.conf
+!/results/v19_work/gradlisten.json
+!/results/v19_work/s5/
+/results/v19_work/s5/*
+!/results/v19_work/s5/final/
+/results/v19_work/s5/final/*
+!/results/v19_work/s5/final/r2/
+/results/v19_work/s5/final/r2/*
+!/results/v19_work/s5/final/r2/present[0-9]*
+
+# erzeugte Kataloge und Zustände
+/results/*_catalog*.json
+/results/*_state_*.npz
+/results/*_uprime.json
+/results/v6_disks.json
+/results/v22_nachrechnung.json
+/results/v22_staerker_*_*.json
+/results/v22_dualitaet_*_*.json

@@ -1,0 +1,23 @@
+{
+ "rules": "results/v19_work/s1/rules",
+ "kmax": 15,
+ "degrees": {
+  "7": {
+   "degree": 7,
+   "kmax": 15,
+   "seconds": 67.8,
+   "cpu_seconds": 517.8,
+   "tasks": 596,
+   "aborted": false,
+   "open_count": 74,
+   "closed": false,
+   "tree": {
+    "C": 6071,
+    "R": 691,
+    "S": 277,
+    "H": 5030,
+    "O": 74
+   }
+  }
+ }
+}

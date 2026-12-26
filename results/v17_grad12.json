@@ -1,0 +1,43 @@
+{
+ "outlets": 65,
+ "outlet_positions_in_window": true,
+ "min_bound_single_spoke": 5,
+ "reference_verified": true,
+ "check_confirmed": true,
+ "check_bound_spoke1": true,
+ "skeleton_tests_spoke1": 56,
+ "touched_positions": [
+  1,
+  2,
+  3,
+  11,
+  12,
+  13,
+  14,
+  23,
+  24,
+  25,
+  26,
+  36,
+  37
+ ],
+ "image_positions": [
+  1,
+  2,
+  3,
+  11,
+  12,
+  13,
+  14,
+  23,
+  24,
+  25,
+  26,
+  36,
+  37
+ ],
+ "touched_in_window": true,
+ "images_in_window": true,
+ "hub_in_image": false,
+ "passed": true
+}

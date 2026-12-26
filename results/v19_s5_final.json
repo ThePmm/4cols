@@ -1,0 +1,728 @@
+{
+ "runde2": {
+  "L1": 16014,
+  "L1_tested": 33474,
+  "L1_rings": {
+   "6": 1,
+   "7": 1,
+   "8": 7,
+   "9": 22,
+   "10": 80,
+   "11": 279,
+   "12": 1055,
+   "13": 2841,
+   "14": 4994,
+   "15": 6734
+  },
+  "5": {
+   "closed": true,
+   "lines": 67,
+   "count": {
+    "C": 32,
+    "R": 4,
+    "S": 14,
+    "H": 15
+   },
+   "max_level": 4,
+   "max_symmetries": 7,
+   "seconds_search": 2.9,
+   "cpu_seconds_search": 1.6,
+   "tasks": 4,
+   "seconds_search_all_tries": 2.9,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 32,
+      "R": 4,
+      "S": 14,
+      "H": 15
+     },
+     "fits": true
+    }
+   ],
+   "used": 8,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.0,
+    "configurations": 8
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 33,
+    "seconds": 0.4
+   }
+  },
+  "6": {
+   "closed": true,
+   "lines": 497,
+   "count": {
+    "C": 247,
+    "R": 23,
+    "S": 42,
+    "H": 183
+   },
+   "max_level": 8,
+   "max_symmetries": 14,
+   "seconds_search": 4.4,
+   "cpu_seconds_search": 4.4,
+   "tasks": 23,
+   "seconds_search_all_tries": 4.4,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 247,
+      "R": 23,
+      "S": 42,
+      "H": 183
+     },
+     "fits": true
+    }
+   ],
+   "used": 42,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.0,
+    "configurations": 42
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 248,
+    "seconds": 0.4
+   }
+  },
+  "7": {
+   "closed": true,
+   "lines": 12687,
+   "count": {
+    "C": 6342,
+    "R": 565,
+    "S": 334,
+    "H": 5444
+   },
+   "max_level": 11,
+   "max_symmetries": 18,
+   "seconds_search": 140.9,
+   "cpu_seconds_search": 1042.8,
+   "tasks": 641,
+   "seconds_search_all_tries": 140.9,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 6342,
+      "R": 565,
+      "S": 334,
+      "H": 5444
+     },
+     "fits": true
+    }
+   ],
+   "used": 3879,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 19.9,
+    "configurations": 3879
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 6343,
+    "seconds": 153.5
+   }
+  },
+  "8": {
+   "closed": true,
+   "lines": 8383,
+   "count": {
+    "C": 4190,
+    "R": 326,
+    "S": 358,
+    "H": 3507
+   },
+   "max_level": 12,
+   "max_symmetries": 14,
+   "seconds_search": 61.8,
+   "cpu_seconds_search": 456.8,
+   "tasks": 468,
+   "seconds_search_all_tries": 61.8,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 4190,
+      "R": 326,
+      "S": 358,
+      "H": 3507
+     },
+     "fits": true
+    }
+   ],
+   "used": 2536,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 3.6,
+    "configurations": 2536
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 4191,
+    "seconds": 52.9
+   }
+  },
+  "9": {
+   "closed": true,
+   "lines": 2521,
+   "count": {
+    "C": 1259,
+    "R": 79,
+    "S": 205,
+    "H": 976
+   },
+   "max_level": 15,
+   "max_symmetries": 12,
+   "seconds_search": 29.8,
+   "cpu_seconds_search": 187.7,
+   "tasks": 130,
+   "seconds_search_all_tries": 29.8,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 1259,
+      "R": 79,
+      "S": 205,
+      "H": 976
+     },
+     "fits": true
+    }
+   ],
+   "used": 663,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 1.1,
+    "configurations": 663
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 1260,
+    "seconds": 22.3
+   }
+  },
+  "10": {
+   "closed": true,
+   "lines": 855,
+   "count": {
+    "C": 426,
+    "R": 3,
+    "S": 108,
+    "H": 316
+   },
+   "max_level": 13,
+   "max_symmetries": 9,
+   "seconds_search": 27.3,
+   "cpu_seconds_search": 87.4,
+   "tasks": 41,
+   "seconds_search_all_tries": 27.4,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 426,
+      "R": 3,
+      "S": 108,
+      "H": 316
+     },
+     "fits": true
+    }
+   ],
+   "used": 183,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.7,
+    "configurations": 183
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 427,
+    "seconds": 20.4
+   }
+  },
+  "11": {
+   "closed": true,
+   "lines": 185,
+   "count": {
+    "C": 91,
+    "R": 0,
+    "S": 21,
+    "H": 71
+   },
+   "max_level": 14,
+   "max_symmetries": 6,
+   "seconds_search": 45.4,
+   "cpu_seconds_search": 51.9,
+   "tasks": 10,
+   "seconds_search_all_tries": 45.4,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 91,
+      "R": 0,
+      "S": 21,
+      "H": 71
+     },
+     "fits": true
+    }
+   ],
+   "used": 57,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.2,
+    "configurations": 57
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 92,
+    "seconds": 5.5
+   }
+  },
+  "12": {
+   "closed": true,
+   "lines": 3,
+   "count": {
+    "C": 0,
+    "R": 0,
+    "S": 0,
+    "H": 1
+   },
+   "max_level": 0,
+   "max_symmetries": 0,
+   "seconds_search": 0.5,
+   "cpu_seconds_search": 0.5,
+   "tasks": 0,
+   "seconds_search_all_tries": 0.5,
+   "layout_tries": [
+    {
+     "wit_depth": null,
+     "tree": {
+      "C": 0,
+      "R": 0,
+      "S": 0,
+      "H": 1
+     },
+     "fits": true
+    }
+   ],
+   "used": 9,
+   "core_rejects": 0,
+   "reference": {
+    "verified": true,
+    "seconds": 0.0,
+    "configurations": 9
+   },
+   "check": {
+    "confirmed": true,
+    "failed": [],
+    "dispositions": 1,
+    "seconds": 0.6
+   }
+  },
+  "U_prime": 6929
+ },
+ "vergleich": {
+  "U_prime": 6929,
+  "U_prime_distinct": 6929,
+  "U_2822": 2822,
+  "U_2822_distinct": 2822,
+  "common": 2178,
+  "U_2822_in_L1": 2262,
+  "rings_U_prime": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 15,
+   "10": 62,
+   "11": 216,
+   "12": 717,
+   "13": 1598,
+   "14": 2318,
+   "15": 1996
+  },
+  "rings_U_2822": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 15,
+   "10": 58,
+   "11": 184,
+   "12": 473,
+   "13": 740,
+   "14": 745,
+   "15": 439,
+   "16": 161
+  },
+  "rings_common": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 15,
+   "10": 58,
+   "11": 184,
+   "12": 451,
+   "13": 631,
+   "14": 561,
+   "15": 271
+  },
+  "inner_U_prime": {
+   "4": 2,
+   "5": 4,
+   "6": 15,
+   "7": 65,
+   "8": 296,
+   "9": 1135,
+   "10": 2515,
+   "11": 2220,
+   "12": 596,
+   "13": 77,
+   "14": 4
+  },
+  "inner_U_2822": {
+   "4": 2,
+   "5": 4,
+   "6": 15,
+   "7": 63,
+   "8": 252,
+   "9": 635,
+   "10": 877,
+   "11": 683,
+   "12": 256,
+   "13": 34,
+   "14": 1
+  },
+  "max_degree_U_prime": 11,
+  "max_degree_U_2822": 11
+ },
+ "einzelpruefung": {
+  "configurations": 6929,
+  "fastred_checked": 6929,
+  "fastred_reducible": 6929,
+  "naive_checked": 2875,
+  "naive_reducible": 2875,
+  "naive_agrees": 2875,
+  "naive_by_ring": {
+   "6": 1,
+   "7": 1,
+   "8": 5,
+   "9": 15,
+   "10": 62,
+   "11": 216,
+   "12": 717,
+   "13": 1598,
+   "14": 200,
+   "15": 60
+  },
+  "seconds_fastred": 268.3,
+  "seconds_naive": 4755.2,
+  "max_seconds_naive": 97.6
+ },
+ "fenster": {
+  "outlets": 84,
+  "outlet_positions_in_window": true,
+  "check_bound_spoke1": true,
+  "skeleton_tests_spoke1": 56,
+  "touched_positions": [
+   1,
+   2,
+   3,
+   11,
+   12,
+   13,
+   14,
+   23,
+   24,
+   25,
+   26,
+   36,
+   37
+  ],
+  "image_positions": [
+   1,
+   2,
+   3,
+   11,
+   12,
+   13,
+   14,
+   23,
+   24,
+   25,
+   26,
+   36,
+   37
+  ],
+  "touched_in_window": true,
+  "images_in_window": true,
+  "hub_in_image": false,
+  "passed": true
+ },
+ "negativ": {
+  "88": {
+   "closed": true,
+   "reference": false,
+   "check": true,
+   "reference_with_sublist": true,
+   "reference_note": "reference=False stammt vom Lesen der ganzen Liste L1 (mehr als 4000 Konfigurationen)",
+   "script_identical_to_final": false
+  },
+  "187": {
+   "closed": false,
+   "open": {
+    "reason": "kein Schnitt",
+    "axle": {
+     "1": [
+      6,
+      6
+     ],
+     "2": [
+      6,
+      6
+     ],
+     "3": [
+      6,
+      6
+     ],
+     "4": [
+      7,
+      7
+     ],
+     "5": [
+      7,
+      7
+     ],
+     "6": [
+      7,
+      7
+     ],
+     "7": [
+      7,
+      7
+     ],
+     "8": [
+      5,
+      5
+     ],
+     "9": [
+      5,
+      5
+     ],
+     "10": [
+      5,
+      5
+     ],
+     "11": [
+      6,
+      6
+     ],
+     "12": [
+      6,
+      6
+     ],
+     "13": [
+      5,
+      5
+     ],
+     "14": [
+      5,
+      5
+     ],
+     "15": [
+      6,
+      6
+     ],
+     "16": [
+      6,
+      6
+     ],
+     "17": [
+      9,
+      12
+     ],
+     "18": [
+      9,
+      12
+     ],
+     "19": [
+      6,
+      6
+     ],
+     "20": [
+      5,
+      5
+     ],
+     "21": [
+      5,
+      5
+     ],
+     "25": [
+      5,
+      5
+     ],
+     "26": [
+      5,
+      5
+     ],
+     "27": [
+      9,
+      12
+     ],
+     "28": [
+      9,
+      12
+     ]
+    },
+    "forced_charge": 1,
+    "upper_bound": 1
+   },
+   "verify": {
+    "determined": true,
+    "outlets_decided": true,
+    "charge": 1,
+    "config_found": false,
+    "genuine": true
+   }
+  },
+  "271": {
+   "closed": false,
+   "open": {
+    "reason": "kein Schnitt",
+    "axle": {
+     "1": [
+      6,
+      6
+     ],
+     "2": [
+      6,
+      6
+     ],
+     "3": [
+      7,
+      7
+     ],
+     "4": [
+      6,
+      6
+     ],
+     "5": [
+      6,
+      6
+     ],
+     "6": [
+      7,
+      7
+     ],
+     "7": [
+      7,
+      7
+     ],
+     "8": [
+      5,
+      5
+     ],
+     "9": [
+      7,
+      7
+     ],
+     "10": [
+      7,
+      7
+     ],
+     "11": [
+      5,
+      5
+     ],
+     "12": [
+      7,
+      7
+     ],
+     "13": [
+      5,
+      5
+     ],
+     "14": [
+      7,
+      7
+     ],
+     "15": [
+      5,
+      5
+     ],
+     "16": [
+      6,
+      6
+     ],
+     "17": [
+      6,
+      6
+     ],
+     "18": [
+      6,
+      6
+     ],
+     "19": [
+      5,
+      5
+     ],
+     "20": [
+      9,
+      12
+     ],
+     "21": [
+      5,
+      5
+     ],
+     "24": [
+      7,
+      7
+     ],
+     "27": [
+      5,
+      5
+     ],
+     "28": [
+      9,
+      12
+     ]
+    },
+    "forced_charge": 1,
+    "upper_bound": 1
+   },
+   "verify": {
+    "determined": true,
+    "outlets_decided": true,
+    "charge": 1,
+    "config_found": false,
+    "genuine": true
+   }
+  }
+ },
+ "vergleich_v17": {
+  "V17_U_prime": 6044,
+  "V17_U_prime_ring_bis_15": 5398,
+  "common_with_U_doppelstrich": 4984
+ }
+}

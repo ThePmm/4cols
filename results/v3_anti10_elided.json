@@ -1,0 +1,165 @@
+{
+ "K": 10,
+ "time_limit": 570.0,
+ "counts": {
+  "3": 1,
+  "4": 2,
+  "5": 3,
+  "6": 14,
+  "7": 56,
+  "8": 768,
+  "9": 14139
+ },
+ "complete": true,
+ "empty_reached": false,
+ "pops": 14983,
+ "inserted": 14983,
+ "removed": 0,
+ "rounds": 23,
+ "workers": 12,
+ "seconds": 348.226380109787,
+ "min_size": {
+  "3": 1,
+  "4": 2,
+  "5": 4,
+  "6": 8,
+  "7": 16,
+  "8": 32,
+  "9": 64
+ },
+ "max_size": {
+  "3": 1,
+  "4": 3,
+  "5": 5,
+  "6": 20,
+  "7": 66,
+  "8": 211,
+  "9": 659
+ },
+ "sets_of_min_size": {
+  "3": 1,
+  "4": 1,
+  "5": 1,
+  "6": 3,
+  "7": 4,
+  "8": 12,
+  "9": 27
+ },
+ "psi_min": {
+  "3": 24,
+  "4": 48,
+  "5": 96,
+  "6": 192,
+  "7": 384,
+  "8": 768,
+  "9": 1536
+ },
+ "psi_bound": {
+  "3": 24,
+  "4": 48,
+  "5": 96,
+  "6": 192,
+  "7": 384,
+  "8": 768,
+  "9": 1536
+ },
+ "sets_below_psi_bound": {
+  "3": 0,
+  "4": 0,
+  "5": 0,
+  "6": 0,
+  "7": 0,
+  "8": 0,
+  "9": 0
+ },
+ "elide_top": true,
+ "compare_with_K_minus_1": {
+  "3": {
+   "prev": 1,
+   "now": 1,
+   "kept": 1,
+   "dropped": 0,
+   "new": 0
+  },
+  "4": {
+   "prev": 2,
+   "now": 2,
+   "kept": 2,
+   "dropped": 0,
+   "new": 0
+  },
+  "5": {
+   "prev": 3,
+   "now": 3,
+   "kept": 3,
+   "dropped": 0,
+   "new": 0
+  },
+  "6": {
+   "prev": 14,
+   "now": 14,
+   "kept": 14,
+   "dropped": 0,
+   "new": 0
+  },
+  "7": {
+   "prev": 56,
+   "now": 56,
+   "kept": 56,
+   "dropped": 0,
+   "new": 0
+  },
+  "8": {
+   "prev": 746,
+   "now": 768,
+   "kept": 746,
+   "dropped": 0,
+   "new": 22
+  },
+  "9": {
+   "prev": 4453,
+   "now": 14139,
+   "kept": 4453,
+   "dropped": 0,
+   "new": 9686
+  }
+ },
+ "pairwise": {
+  "4": {
+   "sets_checked": 2,
+   "rows": 3,
+   "min_intersection": 1,
+   "violations": 0
+  },
+  "5": {
+   "sets_checked": 3,
+   "rows": 11,
+   "min_intersection": 1,
+   "violations": 0
+  },
+  "6": {
+   "sets_checked": 14,
+   "rows": 61,
+   "min_intersection": 1,
+   "violations": 0
+  },
+  "7": {
+   "sets_checked": 56,
+   "rows": 568,
+   "min_intersection": 1,
+   "violations": 0
+  },
+  "8": {
+   "sets_checked": 400,
+   "rows": 10480,
+   "min_intersection": 1,
+   "violations": 0
+  },
+  "9": {
+   "sets_checked": 400,
+   "rows": 248740,
+   "min_intersection": 1,
+   "violations": 0
+  }
+ }
+}

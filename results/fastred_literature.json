@@ -1,0 +1,134 @@
+{
+ "rsst_633": {
+  "configurations": 633,
+  "d_reducible": 249,
+  "per_ring": {
+   "6": {
+    "count": 1,
+    "d_reducible": 1,
+    "ms_median": 0.01,
+    "ms_max": 0.01
+   },
+   "7": {
+    "count": 1,
+    "d_reducible": 1,
+    "ms_median": 0.01,
+    "ms_max": 0.01
+   },
+   "8": {
+    "count": 5,
+    "d_reducible": 4,
+    "ms_median": 0.03,
+    "ms_max": 0.03
+   },
+   "9": {
+    "count": 8,
+    "d_reducible": 7,
+    "ms_median": 0.04,
+    "ms_max": 0.06
+   },
+   "10": {
+    "count": 31,
+    "d_reducible": 21,
+    "ms_median": 0.12,
+    "ms_max": 0.18
+   },
+   "11": {
+    "count": 81,
+    "d_reducible": 44,
+    "ms_median": 0.36,
+    "ms_max": 1.28
+   },
+   "12": {
+    "count": 175,
+    "d_reducible": 93,
+    "ms_median": 1.25,
+    "ms_max": 3.32
+   },
+   "13": {
+    "count": 194,
+    "d_reducible": 52,
+    "ms_median": 5.49,
+    "ms_max": 12.24
+   },
+   "14": {
+    "count": 137,
+    "d_reducible": 26,
+    "ms_median": 20.13,
+    "ms_max": 70.47
+   }
+  }
+ },
+ "steinberger_2822": {
+  "configurations": 2822,
+  "d_reducible": 2822,
+  "per_ring": {
+   "6": {
+    "count": 1,
+    "d_reducible": 1,
+    "ms_median": 0.01,
+    "ms_max": 0.01
+   },
+   "7": {
+    "count": 1,
+    "d_reducible": 1,
+    "ms_median": 0.01,
+    "ms_max": 0.01
+   },
+   "8": {
+    "count": 5,
+    "d_reducible": 5,
+    "ms_median": 0.02,
+    "ms_max": 0.03
+   },
+   "9": {
+    "count": 15,
+    "d_reducible": 15,
+    "ms_median": 0.05,
+    "ms_max": 0.08
+   },
+   "10": {
+    "count": 58,
+    "d_reducible": 58,
+    "ms_median": 0.12,
+    "ms_max": 0.42
+   },
+   "11": {
+    "count": 184,
+    "d_reducible": 184,
+    "ms_median": 0.31,
+    "ms_max": 0.78
+   },
+   "12": {
+    "count": 473,
+    "d_reducible": 473,
+    "ms_median": 0.94,
+    "ms_max": 5.82
+   },
+   "13": {
+    "count": 740,
+    "d_reducible": 740,
+    "ms_median": 3.27,
+    "ms_max": 7.37
+   },
+   "14": {
+    "count": 745,
+    "d_reducible": 745,
+    "ms_median": 11.78,
+    "ms_max": 26.49
+   },
+   "15": {
+    "count": 439,
+    "d_reducible": 439,
+    "ms_median": 46.82,
+    "ms_max": 86.04
+   },
+   "16": {
+    "count": 161,
+    "d_reducible": 161,
+    "ms_median": 175.24,
+    "ms_max": 325.1
+   }
+  }
+ }
+}

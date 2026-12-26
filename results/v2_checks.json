@@ -1,0 +1,26 @@
+{
+ "seed": 20,
+ "kontrollfaelle": 7,
+ "brown_faelle": 21,
+ "keine_duplikate": {
+  "hashwerte": 3210,
+  "volle_isomorphietests": 0
+ },
+ "phi_backtracking_stichprobe": {
+  "5": 6,
+  "6": 10,
+  "7": 10,
+  "8": 10,
+  "9": 10,
+  "10": 10
+ },
+ "phi_operatoren_alle_scheiben": 3198,
+ "d_reduzierbarkeit_zweite_implementierung": {
+  "5": 6,
+  "6": 30,
+  "7": 92,
+  "8": 302,
+  "9": 200,
+  "10": 60
+ }
+}
